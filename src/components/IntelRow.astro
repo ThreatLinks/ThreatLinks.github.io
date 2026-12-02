@@ -1,0 +1,92 @@
+---
+/** One ransomware group or dark web site: its name, exposure and every known address. */
+import type { Lang } from '../schemas/catalog';
+import { exposure, network, type Exposure } from '../lib/intel-filter';
+import ExposureStrip from './ExposureStrip.astro';
+import AddressLine from './AddressLine.astro';
+
+interface Props {
+  name: string;
+  /** A safe page about the row (a tracker profile), linked from the name. */
+  profile?: string | undefined;
+  adversary: boolean;
+  addresses: { url: string; online: boolean; kind?: string | undefined }[];
+  lang: Lang;
+}
+
+const { name, profile, adversary, addresses, lang } = Astro.props;
+const level = Math.max(...addresses.map((a) => exposure(a.url, adversary))) as Exposure;
+const networks = [...new Set(addresses.map((a) => network(a.url)))];
+---
+
+<li
+  class="row"
+  data-row
+  data-name={name}
+  data-addresses={addresses.map((a) => a.url).join(' ')}
+  data-online={String(addresses.some((a) => a.online))}
+  data-networks={networks.join(' ')}
+>
+  <div class="who">
+    {profile ? (
+      <a class="name" href={profile} rel="noopener noreferrer">
+        {name}
+      </a>
+    ) : (
+      <span class="name">{name}</span>
+    )}
+    <ExposureStrip level={level} lang={lang} />
+  </div>
+  <div class="where">
+    {addresses.map((a) => (
+      <AddressLine url={a.url} online={a.online} kind={a.kind} owner={name} lang={lang} />
+    ))}
+  </div>
+</li>
+
+<style>
+  .row {
+    display: grid;
+    gap: var(--space-3);
+    padding-block: var(--space-4);
+    border-top: 1px solid var(--rule);
+  }
+
+  .row[hidden] {
+    display: none;
+  }
+
+  .who {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-4);
+  }
+
+  .name {
+    font-weight: var(--weight-strong);
+    overflow-wrap: anywhere;
+  }
+
+  a.name {
+    text-decoration-color: var(--rule-strong);
+  }
+
+  .where {
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  @media (min-width: 64rem) {
+    .row {
+      grid-template-columns: 10rem minmax(0, 1fr);
+      gap: var(--space-5);
+      align-items: start;
+    }
+    .who {
+      flex-direction: column;
+      align-items: start;
+    }
+  }
+</style>

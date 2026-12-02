@@ -1,0 +1,93 @@
+---
+import IndexedPage from './IndexedPage.astro';
+import CategoryEntry from './CategoryEntry.astro';
+import FilterBar from './FilterBar.astro';
+import { catalog, resourcesIn } from '../lib/catalog';
+import { ROUTES, UI } from '../lib/i18n';
+import { url } from '../lib/paths';
+import type { Lang } from '../schemas/catalog';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = UI[lang];
+const entries = catalog.categories.map((c) => ({
+  category: c,
+  resources: resourcesIn(catalog, c.id),
+}));
+const total = catalog.resources.length;
+const checked = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-US', {
+  dateStyle: 'long',
+  timeZone: 'UTC',
+}).format(new Date(catalog.checkedOn));
+---
+
+<IndexedPage
+  lang={lang}
+  route="home"
+  title={t.homeTitle}
+  description={t.homeDescription(total)}
+  h1={t.h1}
+  indexLabel={t.categories}
+  index={entries.map((e) => ({
+    id: e.category.id,
+    label: e.category.code,
+    count: e.resources.length,
+  }))}
+  counts={{ one: t.count(1), many: t.count(2).replace('2', '{n}'), zero: t.count(0) }}
+  emptyText={t.empty}
+>
+  <p slot="intro">
+    {t.intro(total)} <a href={url(ROUTES.opsec[lang])}>{t.introLink}</a>.
+  </p>
+  <p slot="intro" class="meta">
+    {t.toolsChecked(checked)} {t.export}: <a href={url('/data/catalog.json')}>JSON</a>,{' '}
+    <a href={url('/data/catalog.csv')}>CSV</a>.
+  </p>
+  <FilterBar slot="filters" total={total} lang={lang} />
+  {entries.map((e) => (
+    <CategoryEntry {...e} lang={lang} />
+  ))}
+</IndexedPage>
+
+<script>
+  import { mountFilter } from '../scripts/filter-ui';
+  import { matches, readState, writeState, type FilterState } from '../lib/filter';
+  import type { Cost, Input } from '../schemas/catalog';
+
+  mountFilter<FilterState>({
+    fromForm(form) {
+      const d = new FormData(form);
+      return {
+        input: (d.get('tenho') as Input) || null,
+        cost: (d.get('custo') as Cost) || null,
+        noAccount: d.get('conta') === 'nao',
+        query: String(d.get('q') ?? ''),
+      };
+    },
+    toForm(form, s) {
+      (form.elements.namedItem('q') as HTMLInputElement).value = s.query;
+      (form.elements.namedItem('conta') as HTMLInputElement).checked = s.noAccount;
+      form.querySelector<HTMLInputElement>(`[name=tenho][value="${s.input ?? ''}"]`)!.checked =
+        true;
+      form.querySelector<HTMLInputElement>(`[name=custo][value="${s.cost ?? ''}"]`)!.checked = true;
+    },
+    read: readState,
+    write: writeState,
+    matches(row, s) {
+      const d = row.dataset;
+      return matches(
+        {
+          name: d.name!,
+          summary: d.summary!,
+          cost: d.cost as Cost,
+          account: d.account === 'true',
+          inputs: (d.inputs ? d.inputs.split(' ') : []) as Input[],
+        },
+        s,
+      );
+    },
+  });
+</script>

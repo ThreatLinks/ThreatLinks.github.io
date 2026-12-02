@@ -1,0 +1,102 @@
+/* Design tokens. Rationale and contrast targets: docs/design/brief.md */
+
+:root {
+  /* Interface and data: the reader's own system face, zero download. */
+  --font-ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  /* Onion addresses and hashes: IBM Plex Mono keeps 0/O and 1/l apart in 56-character strings. */
+  --font-addr: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --type-label: 0.8125rem;
+  --type-data: 0.875rem;
+  --type-body: 1rem;
+  --type-prose: 1.0625rem;
+  --type-h3: 1.25rem;
+  --type-h2: 1.5rem;
+  --type-h1: clamp(1.875rem, 1.35rem + 2.1vw, 2.75rem);
+  --weight-regular: 400;
+  --weight-strong: 600;
+  --weight-display: 700;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+
+  --measure: 64ch;
+  --page-max: 76rem;
+  --index-width: 10rem;
+
+  --radius-control: 3px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --duration-ui: 140ms;
+
+  /* Light: cool paper and graphite ink; the logo's teal marks action and its green the brand. */
+  --canvas: oklch(0.985 0.003 190);
+  --raised: oklch(0.96 0.005 190);
+  --ink: oklch(0.21 0.01 200);
+  --ink-2: oklch(0.46 0.012 200);
+  --rule: oklch(0.9 0.006 200);
+  --rule-strong: oklch(0.76 0.01 200);
+  --level-on: oklch(0.32 0.012 200);
+  --level-off: oklch(0.88 0.006 200);
+  --signal: oklch(0.5 0.08 205);
+  --signal-hover: oklch(0.42 0.07 205);
+  --on-signal: oklch(0.99 0.003 190);
+  --brand-teal: oklch(0.52 0.08 205);
+  --brand-green: oklch(0.47 0.06 165);
+  --wash: oklch(0.95 0.02 200);
+  --selection: oklch(0.87 0.05 200);
+  --up: oklch(0.5 0.11 150);
+  /* The line-art symbol is drawn for a dark ground; on paper it is darkened to keep its contrast. */
+  --symbol-filter: brightness(0.72) saturate(1.3);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --canvas: oklch(0.175 0.004 160);
+    --raised: oklch(0.21 0.006 170);
+    --ink: oklch(0.93 0.008 190);
+    --ink-2: oklch(0.74 0.012 190);
+    --rule: oklch(0.29 0.008 180);
+    --rule-strong: oklch(0.44 0.012 190);
+    --level-on: oklch(0.84 0.012 190);
+    --level-off: oklch(0.32 0.008 180);
+    --signal: oklch(0.72 0.09 202);
+    --signal-hover: oklch(0.8 0.08 200);
+    --on-signal: oklch(0.175 0.004 160);
+    --brand-teal: oklch(0.66 0.08 203);
+    --brand-green: oklch(0.6 0.07 165);
+    --wash: oklch(0.24 0.025 200);
+    --selection: oklch(0.38 0.06 200);
+    --up: oklch(0.78 0.13 150);
+    --symbol-filter: none;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --canvas: oklch(0.175 0.004 160);
+  --raised: oklch(0.21 0.006 170);
+  --ink: oklch(0.93 0.008 190);
+  --ink-2: oklch(0.74 0.012 190);
+  --rule: oklch(0.29 0.008 180);
+  --rule-strong: oklch(0.44 0.012 190);
+  --level-on: oklch(0.84 0.012 190);
+  --level-off: oklch(0.32 0.008 180);
+  --signal: oklch(0.72 0.09 202);
+  --signal-hover: oklch(0.8 0.08 200);
+  --on-signal: oklch(0.175 0.004 160);
+  --brand-teal: oklch(0.66 0.08 203);
+  --brand-green: oklch(0.6 0.07 165);
+  --wash: oklch(0.24 0.025 200);
+  --selection: oklch(0.38 0.06 200);
+  --up: oklch(0.78 0.13 150);
+  --symbol-filter: none;
+  color-scheme: dark;
+}

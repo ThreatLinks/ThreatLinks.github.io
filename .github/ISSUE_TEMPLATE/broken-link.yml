@@ -1,0 +1,23 @@
+name: Report a broken link
+description: A link that is dead, moved, paywalled or described wrongly.
+title: 'Broken: '
+labels: [broken-link]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: The link on ThreatLinks
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong
+      options:
+        [Dead link, Moved to a new address, Now paid or needs an account, Description is wrong]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (new address, what changed)

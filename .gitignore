@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+coverage/
+.env*
+!.env.example
+.DS_Store
+*.log
+*.local.*
+
+# Local agent config (not versioned)
+CLAUDE.md
+.claude/
+
+# High-resolution brand originals; the optimized copies in docs/brand/ and public/ are versioned
+docs/brand/source/

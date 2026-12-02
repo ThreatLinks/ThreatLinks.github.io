@@ -1,0 +1,2079 @@
+{
+  "checkedOn": "2026-12-02",
+  "categories": [
+    {
+      "id": "ransomware",
+      "code": "RANSOM",
+      "title": {
+        "pt": "Ransomware",
+        "en": "Ransomware"
+      },
+      "summary": {
+        "pt": "Quem está extorquindo quem: vítimas publicadas, grupos ativos, negociações vazadas e ferramentas usadas em cada intrusão.",
+        "en": "Who is extorting whom: published victims, active groups, leaked negotiations and the tools used in each intrusion."
+      }
+    },
+    {
+      "id": "darkweb",
+      "code": "TOR",
+      "title": {
+        "pt": "Acessar e pesquisar a dark web",
+        "en": "Access and search the dark web"
+      },
+      "summary": {
+        "pt": "O navegador, o sistema e os buscadores para chegar a serviços onion. Endereços de fóruns e sites de vazamento ficam nas páginas próprias.",
+        "en": "The browser, the system and the search engines to reach onion services. Forum and leak site addresses have their own pages."
+      }
+    },
+    {
+      "id": "ioc",
+      "code": "IOC",
+      "title": {
+        "pt": "Indicadores e infraestrutura",
+        "en": "Indicators and infrastructure"
+      },
+      "summary": {
+        "pt": "Reputação de IP, domínio, URL e hash, DNS passivo e certificados. O primeiro passo para pivotar a partir de um indicador.",
+        "en": "Reputation for IPs, domains, URLs and hashes, passive DNS and certificates. The first step to pivot from an indicator."
+      }
+    },
+    {
+      "id": "malware",
+      "code": "MALWARE",
+      "title": {
+        "pt": "Malware e sandboxes",
+        "en": "Malware and sandboxes"
+      },
+      "summary": {
+        "pt": "Amostras, famílias e análise dinâmica. Use contas separadas e lembre que envios a sandboxes públicas ficam visíveis para outros.",
+        "en": "Samples, families and dynamic analysis. Use separate accounts, and remember that submissions to public sandboxes are visible to others."
+      }
+    },
+    {
+      "id": "scan",
+      "code": "SCAN",
+      "title": {
+        "pt": "Superfície exposta na internet",
+        "en": "Internet-facing attack surface"
+      },
+      "summary": {
+        "pt": "Buscadores que varrem a internet inteira: serviços, banners, certificados e painéis expostos, úteis para achar infraestrutura de C2.",
+        "en": "Search engines that scan the whole internet: services, banners, certificates and exposed panels, useful for finding C2 infrastructure."
+      }
+    },
+    {
+      "id": "vuln",
+      "code": "VULN",
+      "title": {
+        "pt": "Vulnerabilidades e exploits",
+        "en": "Vulnerabilities and exploits"
+      },
+      "summary": {
+        "pt": "CVEs, o que está sendo explorado de fato e a probabilidade de exploração. Para priorizar e para ligar campanhas a falhas.",
+        "en": "CVEs, what is actually being exploited and how likely exploitation is. For prioritizing and for tying campaigns to flaws."
+      }
+    },
+    {
+      "id": "ttp",
+      "code": "TTP",
+      "title": {
+        "pt": "Táticas, técnicas e atores",
+        "en": "Tactics, techniques and actors"
+      },
+      "summary": {
+        "pt": "Frameworks e enciclopédias para descrever como um ator opera e mapear o que você viu a técnicas conhecidas.",
+        "en": "Frameworks and encyclopedias to describe how an actor operates and map what you saw to known techniques."
+      }
+    },
+    {
+      "id": "leaks",
+      "code": "LEAK",
+      "title": {
+        "pt": "Vazamentos e infostealers",
+        "en": "Leaks and infostealers"
+      },
+      "summary": {
+        "pt": "Bases para conferir se e-mails, domínios ou credenciais apareceram em vazamentos e logs de infostealer.",
+        "en": "Databases to check whether emails, domains or credentials have shown up in breaches and infostealer logs."
+      }
+    },
+    {
+      "id": "socmint",
+      "code": "SOCMINT",
+      "title": {
+        "pt": "Pessoas, usernames e redes sociais",
+        "en": "People, usernames and social media"
+      },
+      "summary": {
+        "pt": "Ferramentas para seguir um apelido ou e-mail por centenas de sites e para investigar canais e perfis.",
+        "en": "Tools to follow a handle or email across hundreds of sites and to investigate channels and profiles."
+      }
+    },
+    {
+      "id": "dork",
+      "code": "DORK",
+      "title": {
+        "pt": "Dorks, arquivos e código",
+        "en": "Dorks, archives and code"
+      },
+      "summary": {
+        "pt": "Operadores de busca, páginas que saíram do ar e código público. Onde aparecem painéis, chaves e documentos esquecidos.",
+        "en": "Search operators, pages that went offline and public code. Where forgotten panels, keys and documents turn up."
+      }
+    },
+    {
+      "id": "finint",
+      "code": "FININT",
+      "title": {
+        "pt": "Criptomoedas",
+        "en": "Cryptocurrency"
+      },
+      "summary": {
+        "pt": "Exploradores de blockchain, rastreamento de carteiras e listas de sanções para seguir o pagamento de um resgate.",
+        "en": "Blockchain explorers, wallet tracing and sanctions lists to follow a ransom payment."
+      }
+    },
+    {
+      "id": "feeds",
+      "code": "FEED",
+      "title": {
+        "pt": "Feeds de indicadores",
+        "en": "Indicator feeds"
+      },
+      "summary": {
+        "pt": "Listas públicas de IPs, domínios, URLs e certificados maliciosos para bloquear, enriquecer e alimentar o SIEM. Leia os termos de uso de cada uma.",
+        "en": "Public lists of malicious IPs, domains, URLs and certificates to block, enrich and feed your SIEM. Read each one's terms of use."
+      }
+    },
+    {
+      "id": "reports",
+      "code": "REPORT",
+      "title": {
+        "pt": "Relatórios e notícias",
+        "en": "Reports and news"
+      },
+      "summary": {
+        "pt": "Fontes primárias de inteligência: relatórios de intrusão, alertas de governo, blogs de pesquisa e arquivos de relatórios antigos.",
+        "en": "Primary intelligence sources: intrusion reports, government alerts, research blogs and archives of older reports."
+      }
+    },
+    {
+      "id": "platforms",
+      "code": "TIP",
+      "title": {
+        "pt": "Plataformas e ferramentas",
+        "en": "Platforms and tools"
+      },
+      "summary": {
+        "pt": "Para guardar, cruzar e compartilhar o que você coletou: plataformas de inteligência, automação e utilitários de análise.",
+        "en": "To store, correlate and share what you collected: intelligence platforms, automation and analysis utilities."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "id": "ransomware-live",
+      "name": "ransomware.live",
+      "url": "https://www.ransomware.live/",
+      "category": "ransomware",
+      "format": "tracker",
+      "summary": {
+        "pt": "Vítimas publicadas por grupo e por país, perfis com endereços de vazamento e TTPs, e API. Atualizado várias vezes por dia.",
+        "en": "Published victims by group and country, profiles with leak site addresses and TTPs, and an API. Updated several times a day."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ransomlook",
+      "name": "RansomLook",
+      "url": "https://www.ransomlook.io/",
+      "category": "ransomware",
+      "format": "tracker",
+      "summary": {
+        "pt": "Rastreador aberto de grupos, posts de vazamento e fóruns, com histórico de disponibilidade de cada endereço onion.",
+        "en": "Open tracker of groups, leak posts and forums, with an availability history for each onion address."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ransomfeed",
+      "name": "Ransomfeed",
+      "url": "https://ransomfeed.it/",
+      "category": "ransomware",
+      "format": "feed",
+      "summary": {
+        "pt": "Feed de reivindicações de ataques com estatísticas por setor e país. Mantido por pesquisadores italianos.",
+        "en": "Feed of attack claims with statistics by sector and country. Run by Italian researchers."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ransomchats",
+      "name": "Ransomchats",
+      "url": "https://github.com/Casualtek/Ransomchats",
+      "category": "ransomware",
+      "format": "library",
+      "summary": {
+        "pt": "Transcrições de negociações reais entre vítimas e grupos de ransomware. Mostra valores pedidos, prazos e táticas de pressão.",
+        "en": "Transcripts of real negotiations between victims and ransomware groups. Shows asking prices, deadlines and pressure tactics."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ransomware-tool-matrix",
+      "name": "Ransomware Tool Matrix",
+      "url": "https://github.com/BushidoUK/Ransomware-Tool-Matrix",
+      "category": "ransomware",
+      "format": "library",
+      "summary": {
+        "pt": "Ferramentas que cada grupo de ransomware usa em cada fase, tiradas de relatórios públicos. Bom para caça e detecção.",
+        "en": "The tools each ransomware group uses in each phase, taken from public reports. Good for hunting and detection."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "id-ransomware",
+      "name": "ID Ransomware",
+      "url": "https://id-ransomware.malwarehunterteam.com/",
+      "category": "ransomware",
+      "format": "lookup",
+      "summary": {
+        "pt": "Identifica a família a partir da nota de resgate ou de um arquivo cifrado e diz se existe decifrador.",
+        "en": "Identifies the family from the ransom note or an encrypted file and tells you whether a decryptor exists."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file"]
+    },
+    {
+      "id": "no-more-ransom",
+      "name": "No More Ransom",
+      "url": "https://www.nomoreransom.org/",
+      "category": "ransomware",
+      "format": "library",
+      "summary": {
+        "pt": "Decifradores gratuitos publicados pela Europol e por empresas de segurança, organizados por família.",
+        "en": "Free decryptors published by Europol and security companies, organized by family."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ransomwhere",
+      "name": "Ransomwhere",
+      "url": "https://ransomwhe.re/",
+      "category": "ransomware",
+      "format": "database",
+      "summary": {
+        "pt": "Pagamentos de resgate em Bitcoin por família, a partir de endereços enviados por vítimas e pesquisadores.",
+        "en": "Bitcoin ransom payments by family, from addresses submitted by victims and researchers."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "tor-browser",
+      "name": "Tor Browser",
+      "url": "https://www.torproject.org/download/",
+      "category": "darkweb",
+      "format": "tool",
+      "summary": {
+        "pt": "O navegador oficial do Tor Project. Baixe só daqui e confira a assinatura; versões falsas circulam com malware.",
+        "en": "The official browser from the Tor Project. Download it only from here and check the signature; fake builds carry malware."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "tails",
+      "name": "Tails",
+      "url": "https://tails.net/",
+      "category": "darkweb",
+      "format": "tool",
+      "summary": {
+        "pt": "Sistema que roda de um pendrive, passa tudo pelo Tor e não guarda nada ao desligar. Útil para visitas pontuais.",
+        "en": "A system that runs from a USB stick, routes everything through Tor and keeps nothing on shutdown. Useful for one-off visits."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "whonix",
+      "name": "Whonix",
+      "url": "https://www.whonix.org/",
+      "category": "darkweb",
+      "format": "tool",
+      "summary": {
+        "pt": "Duas máquinas virtuais: uma só fala com o Tor e a outra só fala com a primeira. Bom isolamento para pesquisa contínua.",
+        "en": "Two virtual machines: one only talks to Tor and the other only talks to the first. Good isolation for ongoing research."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ahmia",
+      "name": "Ahmia",
+      "url": "https://ahmia.fi/",
+      "category": "darkweb",
+      "format": "search",
+      "summary": {
+        "pt": "Buscador de serviços onion acessível pela web comum, que filtra conteúdo de abuso infantil.",
+        "en": "Search engine for onion services that works from the regular web and filters out child abuse material."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "dark-fail",
+      "name": "dark.fail",
+      "url": "https://dark.fail/",
+      "category": "darkweb",
+      "format": "tracker",
+      "summary": {
+        "pt": "Lista endereços onion de mercados e serviços conhecidos, com assinatura PGP para conferir se são legítimos.",
+        "en": "Lists onion addresses of known markets and services, with PGP signatures so you can check they are genuine."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "deepdarkcti",
+      "name": "deepdarkCTI",
+      "url": "https://github.com/fastfire/deepdarkCTI",
+      "category": "darkweb",
+      "format": "library",
+      "summary": {
+        "pt": "Lista mantida pela comunidade de fóruns, mercados, canais do Telegram e sites de ransomware, com status online.",
+        "en": "Community list of forums, markets, Telegram channels and ransomware sites, with online status."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "onionsearch",
+      "name": "OnionSearch",
+      "url": "https://github.com/megadose/OnionSearch",
+      "category": "darkweb",
+      "format": "tool",
+      "summary": {
+        "pt": "Script que consulta vários buscadores onion de uma vez e junta os resultados em CSV.",
+        "en": "Script that queries several onion search engines at once and merges the results into a CSV."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "virustotal",
+      "name": "VirusTotal",
+      "url": "https://www.virustotal.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Hash, URL, domínio e IP contra dezenas de antivírus, com relações entre indicadores. Arquivos enviados ficam públicos.",
+        "en": "Hashes, URLs, domains and IPs against dozens of antivirus engines, with links between indicators. Uploaded files become public."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip", "domain", "url", "hash", "file"]
+    },
+    {
+      "id": "abuseipdb",
+      "name": "AbuseIPDB",
+      "url": "https://www.abuseipdb.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Denúncias de IPs maliciosos feitas pela comunidade: força bruta, varreduras, spam. Mostra quem reportou e quando.",
+        "en": "Community reports of malicious IPs: brute force, scanning, spam. Shows who reported them and when."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "otx",
+      "name": "AlienVault OTX",
+      "url": "https://otx.alienvault.com/",
+      "category": "ioc",
+      "format": "platform",
+      "summary": {
+        "pt": "Pulses com indicadores agrupados por campanha, publicados pela comunidade e pela LevelBlue.",
+        "en": "Pulses with indicators grouped by campaign, published by the community and LevelBlue."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain", "hash"]
+    },
+    {
+      "id": "threatfox",
+      "name": "ThreatFox",
+      "url": "https://threatfox.abuse.ch/",
+      "category": "ioc",
+      "format": "database",
+      "summary": {
+        "pt": "IOCs de malware compartilhados pela comunidade abuse.ch: C2, URLs de payload e hashes, com família e confiança.",
+        "en": "Malware IOCs shared by the abuse.ch community: C2s, payload URLs and hashes, with family and confidence."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain", "url", "hash"]
+    },
+    {
+      "id": "urlhaus",
+      "name": "URLhaus",
+      "url": "https://urlhaus.abuse.ch/",
+      "category": "ioc",
+      "format": "database",
+      "summary": {
+        "pt": "URLs usadas para distribuir malware, com status online e feeds prontos para bloqueio.",
+        "en": "URLs used to distribute malware, with online status and ready-to-use blocklist feeds."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "feodo",
+      "name": "Feodo Tracker",
+      "url": "https://feodotracker.abuse.ch/",
+      "category": "ioc",
+      "format": "tracker",
+      "summary": {
+        "pt": "Servidores de comando e controle de botnets como Emotet, QakBot e Dridex, com lista de bloqueio.",
+        "en": "Command and control servers for botnets such as Emotet, QakBot and Dridex, with a blocklist."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "greynoise",
+      "name": "GreyNoise",
+      "url": "https://viz.greynoise.io/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Separa quem varre a internet inteira do que mira você: diz se um IP é ruído de fundo, um serviço benigno ou ataque.",
+        "en": "Separates internet-wide scanning from traffic aimed at you: says whether an IP is background noise, a benign service or an attack."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "pulsedive",
+      "name": "Pulsedive",
+      "url": "https://pulsedive.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Enriquecimento de indicadores com risco, propriedades, feeds de origem e ameaças relacionadas.",
+        "en": "Indicator enrichment with risk, properties, source feeds and related threats."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip", "domain", "url"]
+    },
+    {
+      "id": "xforce",
+      "name": "IBM X-Force Exchange",
+      "url": "https://exchange.xforce.ibmcloud.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Reputação de IP, URL e hash e coleções de inteligência mantidas pela IBM.",
+        "en": "IP, URL and hash reputation and intelligence collections maintained by IBM."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain", "url"]
+    },
+    {
+      "id": "talos-reputation",
+      "name": "Talos Reputation Center",
+      "url": "https://talosintelligence.com/reputation_center",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Reputação de e-mail e web de IPs e domínios a partir da telemetria da Cisco.",
+        "en": "Email and web reputation for IPs and domains from Cisco telemetry."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "urlscan",
+      "name": "urlscan.io",
+      "url": "https://urlscan.io/",
+      "category": "ioc",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Abre a URL num navegador e mostra requisições, captura de tela e tecnologias. Varreduras públicas ficam visíveis a todos.",
+        "en": "Opens the URL in a browser and shows requests, a screenshot and technologies. Public scans are visible to everyone."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "ipinfo",
+      "name": "IPinfo",
+      "url": "https://ipinfo.io/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "ASN, provedor, geolocalização e detecção de VPN, proxy e hospedagem para um IP.",
+        "en": "ASN, provider, geolocation and VPN, proxy and hosting detection for an IP."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "securitytrails",
+      "name": "SecurityTrails",
+      "url": "https://securitytrails.com/",
+      "category": "ioc",
+      "format": "database",
+      "summary": {
+        "pt": "Histórico de DNS e WHOIS, subdomínios e domínios no mesmo IP. Bom para ver para onde a infraestrutura se mudou.",
+        "en": "DNS and WHOIS history, subdomains and domains on the same IP. Good for seeing where infrastructure moved."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "crtsh",
+      "name": "crt.sh",
+      "url": "https://crt.sh/",
+      "category": "ioc",
+      "format": "database",
+      "summary": {
+        "pt": "Busca nos logs de Certificate Transparency: todos os certificados emitidos para um domínio, inclusive subdomínios.",
+        "en": "Searches Certificate Transparency logs: every certificate issued for a domain, subdomains included."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "dnsdumpster",
+      "name": "DNSDumpster",
+      "url": "https://dnsdumpster.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Mapa de registros DNS, servidores de e-mail e hosts de um domínio, em grafo.",
+        "en": "A map of a domain's DNS records, mail servers and hosts, drawn as a graph."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "viewdns",
+      "name": "ViewDNS.info",
+      "url": "https://viewdns.info/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Reverse IP, reverse WHOIS, histórico de IP e outras consultas de DNS numa página só.",
+        "en": "Reverse IP, reverse WHOIS, IP history and other DNS lookups on one page."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "spamhaus",
+      "name": "Spamhaus IP and Domain Reputation",
+      "url": "https://check.spamhaus.org/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Diz se um IP ou domínio está nas listas de bloqueio da Spamhaus e por quê.",
+        "en": "Tells you whether an IP or domain is on Spamhaus blocklists and why."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "malwarebazaar",
+      "name": "MalwareBazaar",
+      "url": "https://bazaar.abuse.ch/",
+      "category": "malware",
+      "format": "database",
+      "summary": {
+        "pt": "Amostras de malware para baixar, com tags, regras YARA que batem e família. Do projeto abuse.ch.",
+        "en": "Malware samples to download, with tags, matching YARA rules and family. From the abuse.ch project."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["hash"]
+    },
+    {
+      "id": "yaraify",
+      "name": "YARAify",
+      "url": "https://yaraify.abuse.ch/",
+      "category": "malware",
+      "format": "tool",
+      "summary": {
+        "pt": "Roda milhares de regras YARA públicas contra um arquivo e permite caçar com regras próprias.",
+        "en": "Runs thousands of public YARA rules against a file and lets you hunt with your own rules."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["hash", "file"]
+    },
+    {
+      "id": "malpedia",
+      "name": "Malpedia",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/",
+      "category": "malware",
+      "format": "library",
+      "summary": {
+        "pt": "Enciclopédia de famílias de malware e atores, com referências a relatórios e regras YARA. Do Fraunhofer FKIE.",
+        "en": "Encyclopedia of malware families and actors, with links to reports and YARA rules. From Fraunhofer FKIE."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "hybrid-analysis",
+      "name": "Hybrid Analysis",
+      "url": "https://www.hybrid-analysis.com/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Sandbox pública da CrowdStrike com relatórios de comportamento e busca por relatórios de outros usuários.",
+        "en": "CrowdStrike's public sandbox with behavior reports and search across other users' reports."
+      },
+      "cost": "free",
+      "account": true,
+      "inputs": ["hash", "file"]
+    },
+    {
+      "id": "any-run",
+      "name": "ANY.RUN",
+      "url": "https://any.run/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Sandbox interativa: você clica, digita e acompanha processos e rede em tempo real. Análises gratuitas são públicas.",
+        "en": "Interactive sandbox: you click, type and watch processes and network in real time. Free analyses are public."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["file"]
+    },
+    {
+      "id": "triage",
+      "name": "Triage",
+      "url": "https://tria.ge/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Sandbox da Recorded Future que extrai configuração de dezenas de famílias, como C2 e chaves.",
+        "en": "Recorded Future's sandbox that extracts configuration from dozens of families, such as C2s and keys."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["hash", "file"]
+    },
+    {
+      "id": "joe-sandbox",
+      "name": "Joe Sandbox",
+      "url": "https://www.joesandbox.com/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Análise profunda de Windows, Linux, macOS e Android. A versão gratuita tem relatórios públicos.",
+        "en": "Deep analysis for Windows, Linux, macOS and Android. The free version has public reports."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["file"]
+    },
+    {
+      "id": "unpacme",
+      "name": "UnpacMe",
+      "url": "https://www.unpac.me/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Desempacota amostras automaticamente e devolve os payloads internos para análise.",
+        "en": "Unpacks samples automatically and returns the inner payloads for analysis."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["file"]
+    },
+    {
+      "id": "malshare",
+      "name": "MalShare",
+      "url": "https://malshare.com/",
+      "category": "malware",
+      "format": "database",
+      "summary": {
+        "pt": "Repositório de amostras mantido pela comunidade, com API para baixar por hash.",
+        "en": "Community sample repository with an API to download by hash."
+      },
+      "cost": "free",
+      "account": true,
+      "inputs": ["hash"]
+    },
+    {
+      "id": "virusshare",
+      "name": "VirusShare",
+      "url": "https://virusshare.com/",
+      "category": "malware",
+      "format": "database",
+      "summary": {
+        "pt": "Dezenas de milhões de amostras para pesquisa. Acesso por convite pedido no site.",
+        "en": "Tens of millions of samples for research. Access is by invitation, requested on the site."
+      },
+      "cost": "free",
+      "account": true,
+      "inputs": ["hash"]
+    },
+    {
+      "id": "vx-underground",
+      "name": "vx-underground",
+      "url": "https://vx-underground.org/",
+      "category": "malware",
+      "format": "library",
+      "summary": {
+        "pt": "Coleção de amostras, código-fonte vazado de malware e artigos técnicos, organizada por família e ano.",
+        "en": "Collection of samples, leaked malware source code and technical papers, organized by family and year."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "shodan",
+      "name": "Shodan",
+      "url": "https://www.shodan.io/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Buscador de dispositivos e serviços na internet por porta, banner, produto e país. Filtros avançados pedem conta.",
+        "en": "Search engine for internet devices and services by port, banner, product and country. Advanced filters need an account."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "censys",
+      "name": "Censys",
+      "url": "https://censys.com/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Hosts e certificados da internet inteira, com consulta estruturada. Forte para achar C2 por certificado.",
+        "en": "Hosts and certificates across the whole internet, with structured queries. Strong for finding C2s by certificate."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "fofa",
+      "name": "FOFA",
+      "url": "https://en.fofa.info/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Buscador chinês de ativos expostos, com boa cobertura na Ásia e hash de favicon e de corpo HTTP.",
+        "en": "Chinese search engine for exposed assets, with good coverage in Asia and favicon and HTTP body hashes."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "zoomeye",
+      "name": "ZoomEye",
+      "url": "https://www.zoomeye.ai/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Buscador de hosts e serviços da Knownsec, alternativa ao Shodan com outra cobertura.",
+        "en": "Knownsec's host and service search engine, a Shodan alternative with different coverage."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "netlas",
+      "name": "Netlas",
+      "url": "https://netlas.io/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Respostas de hosts, DNS, WHOIS e certificados numa só busca, com histórico.",
+        "en": "Host responses, DNS, WHOIS and certificates in one search, with history."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "leakix",
+      "name": "LeakIX",
+      "url": "https://leakix.net/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Serviços mal configurados e vazamentos expostos: bancos abertos, .git, painéis sem senha.",
+        "en": "Misconfigured services and exposed leaks: open databases, .git folders, panels without passwords."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "criminal-ip",
+      "name": "Criminal IP",
+      "url": "https://www.criminalip.io/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Busca de ativos com pontuação de risco e marcação de VPN, Tor e infraestrutura maliciosa.",
+        "en": "Asset search with risk scores and tagging of VPN, Tor and malicious infrastructure."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "onyphe",
+      "name": "ONYPHE",
+      "url": "https://www.onyphe.io/",
+      "category": "scan",
+      "format": "scanner",
+      "summary": {
+        "pt": "Motor francês de dados de exposição: serviços, vazamentos e informação de geolocalização e domínio.",
+        "en": "French exposure data engine: services, leaks, and geolocation and domain information."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "nvd",
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Base oficial de CVEs dos EUA com CVSS, CPE e referências.",
+        "en": "The official US CVE database with CVSS, CPE and references."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Vulnerabilidades com exploração confirmada, com data de inclusão e se foram usadas por ransomware.",
+        "en": "Vulnerabilities with confirmed exploitation, with date added and whether ransomware used them."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "cve-org",
+      "name": "CVE.org",
+      "url": "https://www.cve.org/",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "O programa CVE: registros oficiais e quem é a CNA responsável por cada um.",
+        "en": "The CVE program: official records and which CNA is responsible for each."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "epss",
+      "name": "EPSS",
+      "url": "https://www.first.org/epss/",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Probabilidade de cada CVE ser explorado nos próximos 30 dias, recalculada todo dia pelo FIRST.",
+        "en": "The probability that each CVE will be exploited in the next 30 days, recalculated daily by FIRST."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "exploit-db",
+      "name": "Exploit-DB",
+      "url": "https://www.exploit-db.com/",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Exploits públicos e provas de conceito ligados a CVEs, mantido pela OffSec.",
+        "en": "Public exploits and proofs of concept tied to CVEs, maintained by OffSec."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "vulners",
+      "name": "Vulners",
+      "url": "https://vulners.com/",
+      "category": "vuln",
+      "format": "search",
+      "summary": {
+        "pt": "Busca em CVEs, exploits, boletins de fabricantes e notícias ao mesmo tempo.",
+        "en": "Searches CVEs, exploits, vendor bulletins and news at the same time."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "github-advisories",
+      "name": "GitHub Advisory Database",
+      "url": "https://github.com/advisories",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Vulnerabilidades em pacotes de código aberto por ecossistema: npm, PyPI, Maven, Go e outros.",
+        "en": "Vulnerabilities in open source packages by ecosystem: npm, PyPI, Maven, Go and others."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "osv",
+      "name": "OSV",
+      "url": "https://osv.dev/",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Base aberta do Google que junta avisos de vários ecossistemas num formato só.",
+        "en": "Google's open database that merges advisories from many ecosystems into one format."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "mitre-attack",
+      "name": "MITRE ATT&CK",
+      "url": "https://attack.mitre.org/",
+      "category": "ttp",
+      "format": "framework",
+      "summary": {
+        "pt": "A referência para táticas e técnicas de adversários, com grupos, software e campanhas ligados a cada uma.",
+        "en": "The reference for adversary tactics and techniques, with groups, software and campaigns tied to each."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "attack-navigator",
+      "name": "ATT&CK Navigator",
+      "url": "https://mitre-attack.github.io/attack-navigator/",
+      "category": "ttp",
+      "format": "tool",
+      "summary": {
+        "pt": "Pinta a matriz ATT&CK com as técnicas de um ator ou da sua cobertura de detecção e exporta em camadas.",
+        "en": "Colors the ATT&CK matrix with an actor's techniques or your detection coverage and exports it as layers."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "d3fend",
+      "name": "MITRE D3FEND",
+      "url": "https://d3fend.mitre.org/",
+      "category": "ttp",
+      "format": "framework",
+      "summary": {
+        "pt": "O lado defensivo do ATT&CK: técnicas de contramedida ligadas às técnicas ofensivas.",
+        "en": "The defensive side of ATT&CK: countermeasure techniques linked to offensive techniques."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "etda-actors",
+      "name": "Threat Group Cards (ETDA)",
+      "url": "https://apt.etda.or.th/",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Enciclopédia de atores e ferramentas com todos os nomes dados por cada fornecedor e as operações conhecidas.",
+        "en": "Encyclopedia of actors and tools with every name each vendor uses and the known operations."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "misp-galaxy",
+      "name": "MISP Galaxy",
+      "url": "https://github.com/MISP/misp-galaxy",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Clusters de atores, ferramentas e famílias de ransomware em JSON, com sinônimos entre fornecedores.",
+        "en": "Clusters of actors, tools and ransomware families in JSON, with synonyms across vendors."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "sigma",
+      "name": "Sigma",
+      "url": "https://github.com/SigmaHQ/sigma",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Regras de detecção em formato aberto que convertem para a linguagem de cada SIEM.",
+        "en": "Detection rules in an open format that convert to each SIEM's query language."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "lolbas",
+      "name": "LOLBAS",
+      "url": "https://lolbas-project.github.io/",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Binários e scripts legítimos do Windows que atacantes usam para executar, baixar e persistir.",
+        "en": "Legitimate Windows binaries and scripts that attackers use to execute, download and persist."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "gtfobins",
+      "name": "GTFOBins",
+      "url": "https://gtfobins.github.io/",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "O equivalente para Unix: binários comuns que permitem escalar privilégio, ler arquivos ou abrir shells.",
+        "en": "The Unix equivalent: common binaries that allow privilege escalation, file reads or shells."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "loldrivers",
+      "name": "LOLDrivers",
+      "url": "https://www.loldrivers.io/",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Drivers vulneráveis e maliciosos usados para desligar EDR, com hashes e regras de detecção.",
+        "en": "Vulnerable and malicious drivers used to disable EDR, with hashes and detection rules."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "atomic-red-team",
+      "name": "Atomic Red Team",
+      "url": "https://github.com/redcanaryco/atomic-red-team",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Testes pequenos mapeados ao ATT&CK para validar se suas detecções disparam.",
+        "en": "Small tests mapped to ATT&CK to check whether your detections fire."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "hibp",
+      "name": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/",
+      "category": "leaks",
+      "format": "lookup",
+      "summary": {
+        "pt": "Diz em quais vazamentos públicos um e-mail apareceu. Monitorar um domínio inteiro pede verificação e plano pago acima de um limite.",
+        "en": "Tells you which public breaches an email appeared in. Monitoring a whole domain needs verification and a paid plan above a limit."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "email"]
+    },
+    {
+      "id": "hudson-rock",
+      "name": "Hudson Rock free tools",
+      "url": "https://www.hudsonrock.com/free-tools",
+      "category": "leaks",
+      "format": "lookup",
+      "summary": {
+        "pt": "Verifica se um e-mail ou domínio aparece em logs de infostealer e quantas máquinas infectadas há.",
+        "en": "Checks whether an email or domain shows up in infostealer logs and how many infected machines there are."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "email"]
+    },
+    {
+      "id": "intelx",
+      "name": "Intelligence X",
+      "url": "https://intelx.io/",
+      "category": "leaks",
+      "format": "search",
+      "summary": {
+        "pt": "Busca em vazamentos, pastes, dark web e histórico de documentos por e-mail, domínio, IP ou carteira.",
+        "en": "Searches leaks, pastes, the dark web and document history by email, domain, IP or wallet."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain", "email", "username", "wallet"]
+    },
+    {
+      "id": "dehashed",
+      "name": "DeHashed",
+      "url": "https://dehashed.com/",
+      "category": "leaks",
+      "format": "search",
+      "summary": {
+        "pt": "Busca em bases vazadas por e-mail, nome de usuário, IP, telefone e hash de senha.",
+        "en": "Searches leaked databases by email, username, IP, phone and password hash."
+      },
+      "cost": "paid",
+      "account": true,
+      "inputs": ["domain", "email", "username", "phone"]
+    },
+    {
+      "id": "leakcheck",
+      "name": "LeakCheck",
+      "url": "https://leakcheck.io/",
+      "category": "leaks",
+      "format": "search",
+      "summary": {
+        "pt": "Busca de credenciais vazadas por e-mail, usuário ou domínio, com origem do vazamento.",
+        "en": "Leaked credential search by email, username or domain, with the source of the breach."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["domain", "email", "username"]
+    },
+    {
+      "id": "whiteintel",
+      "name": "WhiteIntel",
+      "url": "https://whiteintel.io/",
+      "category": "leaks",
+      "format": "search",
+      "summary": {
+        "pt": "Monitoramento de credenciais de infostealer por domínio, com consulta gratuita limitada.",
+        "en": "Monitoring of infostealer credentials by domain, with limited free lookups."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "whatsmyname",
+      "name": "WhatsMyName",
+      "url": "https://whatsmyname.app/",
+      "category": "socmint",
+      "format": "search",
+      "summary": {
+        "pt": "Procura um nome de usuário em centenas de sites de uma vez, com lista de sites mantida pela comunidade.",
+        "en": "Looks up a username on hundreds of sites at once, with a community-maintained site list."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "sherlock",
+      "name": "Sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "category": "socmint",
+      "format": "tool",
+      "summary": {
+        "pt": "Linha de comando que caça um nome de usuário em mais de 400 redes sociais.",
+        "en": "Command-line tool that hunts a username across more than 400 social networks."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "maigret",
+      "name": "Maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "category": "socmint",
+      "format": "tool",
+      "summary": {
+        "pt": "Como o Sherlock, mas extrai dados dos perfis achados e gera relatório em PDF ou HTML.",
+        "en": "Like Sherlock, but it extracts data from the profiles it finds and writes a PDF or HTML report."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "holehe",
+      "name": "holehe",
+      "url": "https://github.com/megadose/holehe",
+      "category": "socmint",
+      "format": "tool",
+      "summary": {
+        "pt": "Descobre em quais sites um e-mail tem conta, usando a recuperação de senha, sem avisar o dono.",
+        "en": "Finds which sites an email has an account on, using password recovery, without alerting the owner."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["email"]
+    },
+    {
+      "id": "epieos",
+      "name": "Epieos",
+      "url": "https://epieos.com/",
+      "category": "socmint",
+      "format": "lookup",
+      "summary": {
+        "pt": "A partir de um e-mail ou telefone, mostra contas ligadas como Google e outros serviços.",
+        "en": "From an email or phone number, shows linked accounts such as Google and other services."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["email", "phone"]
+    },
+    {
+      "id": "osint-framework",
+      "name": "OSINT Framework",
+      "url": "https://osintframework.com/",
+      "category": "socmint",
+      "format": "library",
+      "summary": {
+        "pt": "Árvore clicável de ferramentas de OSINT organizadas pelo tipo de dado que você tem em mãos.",
+        "en": "A clickable tree of OSINT tools organized by the type of data you have in hand."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "bellingcat-toolkit",
+      "name": "Bellingcat Online Investigation Toolkit",
+      "url": "https://bellingcat.gitbook.io/toolkit",
+      "category": "socmint",
+      "format": "library",
+      "summary": {
+        "pt": "Ferramentas testadas pela Bellingcat com instruções de uso, limites e custo de cada uma.",
+        "en": "Tools tested by Bellingcat with instructions, limits and cost for each."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "tgstat",
+      "name": "TGStat",
+      "url": "https://tgstat.com/",
+      "category": "socmint",
+      "format": "search",
+      "summary": {
+        "pt": "Catálogo e busca de canais e grupos do Telegram, com estatísticas e menções.",
+        "en": "Catalog and search for Telegram channels and groups, with statistics and mentions."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "ghdb",
+      "name": "Google Hacking Database",
+      "url": "https://www.exploit-db.com/google-hacking-database",
+      "category": "dork",
+      "format": "library",
+      "summary": {
+        "pt": "Milhares de dorks prontos por categoria: arquivos sensíveis, painéis de login, mensagens de erro.",
+        "en": "Thousands of ready-made dorks by category: sensitive files, login panels, error messages."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "pagodo",
+      "name": "pagodo",
+      "url": "https://github.com/opsdisk/pagodo",
+      "category": "dork",
+      "format": "tool",
+      "summary": {
+        "pt": "Automatiza buscas da GHDB no Google contra um domínio, com pausas para não ser bloqueado.",
+        "en": "Automates GHDB searches on Google against a domain, with pauses to avoid being blocked."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "wayback",
+      "name": "Wayback Machine",
+      "url": "https://web.archive.org/",
+      "category": "dork",
+      "format": "database",
+      "summary": {
+        "pt": "Versões antigas de páginas e a lista de URLs já arquivadas de um domínio. Útil quando um site de vazamento sai do ar.",
+        "en": "Old versions of pages and the list of archived URLs for a domain. Useful when a leak site goes down."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "archive-today",
+      "name": "archive.today",
+      "url": "https://archive.ph/",
+      "category": "dork",
+      "format": "tool",
+      "summary": {
+        "pt": "Salva uma cópia fixa de uma página agora, como evidência que não muda depois.",
+        "en": "Saves a fixed copy of a page right now, as evidence that will not change later."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "grep-app",
+      "name": "grep.app",
+      "url": "https://grep.app/",
+      "category": "dork",
+      "format": "search",
+      "summary": {
+        "pt": "Busca por texto ou regex em meio milhão de repositórios públicos do GitHub. Bom para achar chaves e IOCs em código.",
+        "en": "Text or regex search across half a million public GitHub repositories. Good for finding keys and IOCs in code."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "publicwww",
+      "name": "PublicWWW",
+      "url": "https://publicwww.com/",
+      "category": "dork",
+      "format": "search",
+      "summary": {
+        "pt": "Busca no código-fonte de páginas: quem usa o mesmo script, ID de analytics ou snippet de skimmer.",
+        "en": "Searches page source code: who uses the same script, analytics ID or skimmer snippet."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "blockchair",
+      "name": "Blockchair",
+      "url": "https://blockchair.com/",
+      "category": "finint",
+      "format": "explorer",
+      "summary": {
+        "pt": "Explorador de mais de 40 blockchains com filtros avançados e exportação.",
+        "en": "Explorer for more than 40 blockchains with advanced filters and exports."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "mempool",
+      "name": "mempool.space",
+      "url": "https://mempool.space/",
+      "category": "finint",
+      "format": "explorer",
+      "summary": {
+        "pt": "Explorador de Bitcoin de código aberto, com transações pendentes e taxas em tempo real.",
+        "en": "Open source Bitcoin explorer, with pending transactions and fees in real time."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "etherscan",
+      "name": "Etherscan",
+      "url": "https://etherscan.io/",
+      "category": "finint",
+      "format": "explorer",
+      "summary": {
+        "pt": "Explorador de Ethereum com rótulos de endereços, contratos verificados e tokens.",
+        "en": "Ethereum explorer with address labels, verified contracts and tokens."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "tronscan",
+      "name": "Tronscan",
+      "url": "https://tronscan.org/",
+      "category": "finint",
+      "format": "explorer",
+      "summary": {
+        "pt": "Explorador da Tron, a rede onde circula boa parte do USDT usado em fraudes e lavagem.",
+        "en": "Explorer for Tron, the network where much of the USDT used in fraud and laundering moves."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "solscan",
+      "name": "Solscan",
+      "url": "https://solscan.io/",
+      "category": "finint",
+      "format": "explorer",
+      "summary": {
+        "pt": "Explorador da Solana com transferências de tokens e rótulos de contas.",
+        "en": "Solana explorer with token transfers and account labels."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "url": "https://www.breadcrumbs.app/",
+      "category": "finint",
+      "format": "tool",
+      "summary": {
+        "pt": "Rastreia fundos entre carteiras em grafo, para Bitcoin, Ethereum e outras redes.",
+        "en": "Traces funds between wallets as a graph, for Bitcoin, Ethereum and other networks."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "arkham",
+      "name": "Arkham Intelligence",
+      "url": "https://intel.arkm.com/",
+      "category": "finint",
+      "format": "tool",
+      "summary": {
+        "pt": "Rótulos de entidades em várias blockchains e visualização de fluxos entre elas.",
+        "en": "Entity labels across several blockchains and a view of the flows between them."
+      },
+      "cost": "free",
+      "account": true,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "metasleuth",
+      "name": "MetaSleuth",
+      "url": "https://metasleuth.io/",
+      "category": "finint",
+      "format": "tool",
+      "summary": {
+        "pt": "Rastreamento visual de fundos da BlockSec, com rótulos de golpes e mixers.",
+        "en": "BlockSec's visual fund tracing, with labels for scams and mixers."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "chainabuse",
+      "name": "Chainabuse",
+      "url": "https://www.chainabuse.com/",
+      "category": "finint",
+      "format": "database",
+      "summary": {
+        "pt": "Denúncias públicas de carteiras ligadas a golpes, ransomware e extorsão.",
+        "en": "Public reports of wallets tied to scams, ransomware and extortion."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "ofac-search",
+      "name": "OFAC Sanctions List Search",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "category": "finint",
+      "format": "search",
+      "summary": {
+        "pt": "Lista de sanções do Tesouro dos EUA, que inclui endereços de carteira de atores sancionados.",
+        "en": "The US Treasury sanctions list, which includes wallet addresses of sanctioned actors."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["wallet"]
+    },
+    {
+      "id": "osti-feeds",
+      "name": "Open Source Threat Intel Feeds",
+      "url": "https://github.com/Bert-JanP/Open-Source-Threat-Intel-Feeds",
+      "category": "feeds",
+      "format": "library",
+      "summary": {
+        "pt": "Catálogo de cerca de 170 feeds gratuitos por tipo de indicador, com status e exemplos de consulta KQL para Sentinel e Defender.",
+        "en": "Catalog of about 170 free feeds by indicator type, with status and KQL query examples for Sentinel and Defender."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "c2-tracker",
+      "name": "C2 Tracker",
+      "url": "https://github.com/montysecurity/C2-Tracker",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "IPs de servidores de Cobalt Strike, Sliver, Brute Ratel e outros C2, achados por consultas no Shodan e atualizados toda semana.",
+        "en": "IPs of Cobalt Strike, Sliver, Brute Ratel and other C2 servers, found through Shodan queries and updated weekly."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "sslbl",
+      "name": "SSLBL",
+      "url": "https://sslbl.abuse.ch/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Certificados SSL e impressões JA3 usados por botnets e malware, do abuse.ch.",
+        "en": "SSL certificates and JA3 fingerprints used by botnets and malware, from abuse.ch."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "spamhaus-drop",
+      "name": "Spamhaus DROP",
+      "url": "https://www.spamhaus.org/blocklists/do-not-route-or-peer/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Blocos de rede sequestrados ou controlados por criminosos, para descartar todo o tráfego deles na borda.",
+        "en": "Netblocks hijacked or run by criminals, for dropping all their traffic at the edge."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "ipsum",
+      "name": "IPsum",
+      "url": "https://github.com/stamparm/ipsum",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Lista diária de IPs maliciosos com a contagem de quantas outras listas citam cada um.",
+        "en": "Daily list of malicious IPs with a count of how many other lists name each one."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "tor-exits",
+      "name": "Tor bulk exit list",
+      "url": "https://check.torproject.org/torbulkexitlist",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Lista oficial dos nós de saída do Tor, para marcar acessos vindos da rede Tor nos seus logs.",
+        "en": "The official list of Tor exit nodes, for tagging access from the Tor network in your logs."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "blocklist-de",
+      "name": "Blocklist.de",
+      "url": "https://www.blocklist.de/en/index.html",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "IPs que atacaram servidores da comunidade nas últimas 48 horas, separados por serviço: SSH, e-mail, web.",
+        "en": "IPs that attacked community servers in the last 48 hours, split by service: SSH, mail, web."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "cins-army",
+      "name": "CINS Army",
+      "url": "https://cinsscore.com/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "IPs com má pontuação na rede de sensores Sentinel IPS, publicados como lista gratuita.",
+        "en": "IPs with poor scores on the Sentinel IPS sensor network, published as a free list."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "openphish",
+      "name": "OpenPhish",
+      "url": "https://openphish.com/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "URLs de phishing detectadas automaticamente, com feed gratuito e versão paga com marca e kit.",
+        "en": "Automatically detected phishing URLs, with a free feed and a paid version with brand and kit."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "phishtank",
+      "name": "PhishTank",
+      "url": "https://phishtank.org/",
+      "category": "feeds",
+      "format": "database",
+      "summary": {
+        "pt": "URLs de phishing enviadas e votadas pela comunidade, com consulta e download.",
+        "en": "Phishing URLs submitted and voted on by the community, with lookup and download."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "dfir-report",
+      "name": "The DFIR Report",
+      "url": "https://thedfirreport.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Intrusões reais contadas do acesso inicial ao ransomware, com linha do tempo, IOCs e regras.",
+        "en": "Real intrusions told from initial access to ransomware, with a timeline, IOCs and rules."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "orkl",
+      "name": "ORKL",
+      "url": "https://orkl.eu/",
+      "category": "reports",
+      "format": "library",
+      "summary": {
+        "pt": "Biblioteca pesquisável de relatórios de inteligência de vários fornecedores, com atores e ferramentas extraídos.",
+        "en": "Searchable library of intelligence reports from many vendors, with actors and tools extracted."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "aptnotes",
+      "name": "APTnotes",
+      "url": "https://github.com/aptnotes/data",
+      "category": "reports",
+      "format": "library",
+      "summary": {
+        "pt": "Arquivo de relatórios públicos sobre campanhas de APT desde 2008.",
+        "en": "Archive of public reports on APT campaigns since 2008."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "cisa-advisories",
+      "name": "CISA Cybersecurity Advisories",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "category": "reports",
+      "format": "feed",
+      "summary": {
+        "pt": "Alertas conjuntos #StopRansomware e outros avisos com TTPs e IOCs de governos.",
+        "en": "Joint #StopRansomware alerts and other advisories with TTPs and IOCs from governments."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "cert-br",
+      "name": "CERT.br",
+      "url": "https://www.cert.br/",
+      "category": "reports",
+      "format": "feed",
+      "summary": {
+        "pt": "Centro de resposta a incidentes do Brasil, com estatísticas, alertas e notificações a redes brasileiras.",
+        "en": "Brazil's incident response center, with statistics, alerts and notices to Brazilian networks."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Notícias rápidas sobre ransomware, vazamentos e vulnerabilidades, muitas vezes com prints de sites de vazamento.",
+        "en": "Fast news on ransomware, breaches and vulnerabilities, often with screenshots of leak sites."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "url": "https://therecord.media/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Jornalismo de cibersegurança da Recorded Future, com foco em atores estatais e crime organizado.",
+        "en": "Cybersecurity journalism from Recorded Future, focused on state actors and organized crime."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Investigações longas que identificam as pessoas por trás de fóruns, golpes e grupos.",
+        "en": "Long investigations that identify the people behind forums, scams and groups."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "unit42",
+      "name": "Unit 42",
+      "url": "https://unit42.paloaltonetworks.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Pesquisa de ameaças da Palo Alto Networks com IOCs e relatórios anuais de ransomware.",
+        "en": "Threat research from Palo Alto Networks with IOCs and yearly ransomware reports."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "talos-blog",
+      "name": "Cisco Talos blog",
+      "url": "https://blog.talosintelligence.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Análises de campanhas e malware, e o boletim semanal de ameaças.",
+        "en": "Campaign and malware analysis, and the weekly threat roundup."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "securelist",
+      "name": "Securelist",
+      "url": "https://securelist.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Pesquisa da Kaspersky, com boa cobertura de atores da Ásia, do Oriente Médio e da América Latina.",
+        "en": "Kaspersky research, with good coverage of actors in Asia, the Middle East and Latin America."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "welivesecurity",
+      "name": "WeLiveSecurity",
+      "url": "https://www.welivesecurity.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Pesquisa da ESET, incluindo malware bancário brasileiro e latino-americano.",
+        "en": "ESET research, including Brazilian and Latin American banking malware."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "google-ti-blog",
+      "name": "Google Threat Intelligence blog",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Pesquisa da Mandiant e do Google Threat Intelligence Group sobre APTs, ransomware e zero-days.",
+        "en": "Research from Mandiant and the Google Threat Intelligence Group on APTs, ransomware and zero-days."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "microsoft-ti-blog",
+      "name": "Microsoft Threat Intelligence",
+      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Relatórios da Microsoft sobre atores, com a nomenclatura de clima (Storm, Typhoon, Blizzard).",
+        "en": "Microsoft's reports on actors, using its weather naming (Storm, Typhoon, Blizzard)."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "stix",
+      "name": "STIX and TAXII",
+      "url": "https://oasis-open.github.io/cti-documentation/",
+      "category": "platforms",
+      "format": "framework",
+      "summary": {
+        "pt": "Os padrões da OASIS para descrever (STIX) e trocar (TAXII) inteligência de ameaças entre plataformas.",
+        "en": "The OASIS standards for describing (STIX) and exchanging (TAXII) threat intelligence between platforms."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "tlp",
+      "name": "Traffic Light Protocol",
+      "url": "https://www.first.org/tlp/",
+      "category": "platforms",
+      "format": "framework",
+      "summary": {
+        "pt": "A definição oficial do TLP 2.0 pelo FIRST: o que cada cor permite compartilhar e com quem.",
+        "en": "FIRST's official TLP 2.0 definition: what each color allows you to share and with whom."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "bushido-cti-tools",
+      "name": "Open-source tools for CTI",
+      "url": "https://github.com/BushidoUK/Open-source-tools-for-CTI",
+      "category": "platforms",
+      "format": "library",
+      "summary": {
+        "pt": "Coleção de ferramentas abertas para CTI por tema, de inteligência de ransomware a OPSEC e certificações.",
+        "en": "Collection of open tools for CTI by topic, from ransomware intelligence to OPSEC and certifications."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "misp",
+      "name": "MISP",
+      "url": "https://www.misp-project.org/",
+      "category": "platforms",
+      "format": "platform",
+      "summary": {
+        "pt": "Plataforma aberta para guardar e compartilhar IOCs e eventos entre organizações, padrão em CSIRTs e ISACs.",
+        "en": "Open platform for storing and sharing IOCs and events across organizations, standard in CSIRTs and ISACs."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "opencti",
+      "name": "OpenCTI",
+      "url": "https://github.com/OpenCTI-Platform/opencti",
+      "category": "platforms",
+      "format": "platform",
+      "summary": {
+        "pt": "Plataforma de inteligência baseada em STIX 2.1, com grafo de relações e conectores para dezenas de fontes.",
+        "en": "STIX 2.1 intelligence platform, with a relationship graph and connectors for dozens of sources."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "intelowl",
+      "name": "IntelOwl",
+      "url": "https://github.com/intelowlproject/IntelOwl",
+      "category": "platforms",
+      "format": "platform",
+      "summary": {
+        "pt": "Envia um indicador ou arquivo para dezenas de analisadores e serviços de uma vez e junta os resultados.",
+        "en": "Sends an indicator or file to dozens of analyzers and services at once and merges the results."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain", "url", "hash", "file"]
+    },
+    {
+      "id": "thehive",
+      "name": "TheHive",
+      "url": "https://strangebee.com/thehive/",
+      "category": "platforms",
+      "format": "platform",
+      "summary": {
+        "pt": "Gestão de casos para resposta a incidentes, integrada ao MISP e ao Cortex.",
+        "en": "Case management for incident response, integrated with MISP and Cortex."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": []
+    },
+    {
+      "id": "spiderfoot",
+      "name": "SpiderFoot",
+      "url": "https://github.com/smicallef/spiderfoot",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Automação de OSINT com mais de 200 módulos que partem de um domínio, IP, e-mail ou nome.",
+        "en": "OSINT automation with more than 200 modules that start from a domain, IP, email or name."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain", "email", "username"]
+    },
+    {
+      "id": "theharvester",
+      "name": "theHarvester",
+      "url": "https://github.com/laramies/theHarvester",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Coleta e-mails, subdomínios, hosts e nomes de funcionários de fontes públicas para um domínio.",
+        "en": "Collects emails, subdomains, hosts and employee names from public sources for a domain."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "maltego",
+      "name": "Maltego",
+      "url": "https://www.maltego.com/",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Investigação em grafo com transforms que consultam dezenas de fontes de dados.",
+        "en": "Graph-based investigation with transforms that query dozens of data sources."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain", "email"]
+    },
+    {
+      "id": "cyberchef",
+      "name": "CyberChef",
+      "url": "https://gchq.github.io/CyberChef/",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Decodifica, desofusca e converte dados no navegador: Base64, XOR, gzip, defang de IOCs e centenas de outras operações.",
+        "en": "Decodes, deobfuscates and converts data in the browser: Base64, XOR, gzip, IOC defanging and hundreds of other operations."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file"]
+    },
+    {
+      "id": "yara",
+      "name": "YARA",
+      "url": "https://virustotal.github.io/yara/",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Linguagem de regras para identificar e classificar malware por padrões de texto e bytes.",
+        "en": "Rule language for identifying and classifying malware by text and byte patterns."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file"]
+    },
+    {
+      "id": "awesome-ti",
+      "name": "Awesome Threat Intelligence",
+      "url": "https://github.com/hslatman/awesome-threat-intelligence",
+      "category": "platforms",
+      "format": "library",
+      "summary": {
+        "pt": "Lista grande de fontes, formatos, plataformas e leituras de inteligência de ameaças.",
+        "en": "A long list of threat intelligence sources, formats, platforms and reading."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+---
+import type { Category, Lang, Resource } from '../schemas/catalog';
+import ResourceRow from './ResourceRow.astro';
+import SectionHead from './SectionHead.astro';
+
+interface Props {
+  category: Category;
+  resources: Resource[];
+  lang: Lang;
+}
+
+const { category: c, resources, lang } = Astro.props;
+---
+
+<section class="entry" id={c.id} aria-labelledby={`h-${c.id}`} data-entry>
+  <SectionHead id={c.id} code={c.code} title={c.title[lang]} summary={c.summary[lang]} />
+  <ul>
+    {resources.map((r) => (
+      <ResourceRow resource={r} lang={lang} />
+    ))}
+  </ul>
+</section>
+
+<style>
+  .entry {
+    padding-top: var(--space-7);
+  }
+
+  .entry[hidden] {
+    display: none;
+  }
+
+  ul {
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--rule);
+  }
+</style>

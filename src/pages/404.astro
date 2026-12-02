@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../lib/paths';
+import { ROUTES } from '../lib/i18n';
+---
+
+<BaseLayout
+  title="Página não encontrada | ThreatLinks"
+  description="Esta página não existe."
+  lang="pt"
+>
+  <div class="wrap missing">
+    <h1>Página não encontrada</h1>
+    <p>
+      O endereço pode ter mudado. <a href={url(ROUTES.home.pt)}>Volte para as ferramentas</a>.
+    </p>
+    <p lang="en">
+      Page not found. The address may have changed.{' '}
+      <a href={url(ROUTES.home.en)}>Go to the tools</a>.
+    </p>
+  </div>
+</BaseLayout>
+
+<style>
+  .missing {
+    padding-block: var(--space-8);
+  }
+  h1 {
+    font-weight: var(--weight-display);
+    font-size: var(--type-h1);
+  }
+  p {
+    margin-top: var(--space-4);
+    color: var(--ink-2);
+  }
+</style>

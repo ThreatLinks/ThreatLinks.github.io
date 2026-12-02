@@ -1,0 +1,55 @@
+---
+import type { Lang } from '../schemas/catalog';
+import { NETWORKS } from '../lib/intel-filter';
+import { NETWORK_LABEL, UI } from '../lib/i18n';
+
+interface Props {
+  label: string;
+  /** The total, already worded ("163 grupos"). */
+  countText: string;
+  lang: Lang;
+}
+
+const { label, countText, lang } = Astro.props;
+const t = UI[lang];
+---
+
+<form class="filters" role="search" aria-label={label} data-filters>
+  <fieldset>
+    <legend>{t.status}</legend>
+    <div class="options">
+      <label>
+        <input type="checkbox" name="status" value="online" />
+        <span>{t.onlineOnly}</span>
+      </label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>{t.network}</legend>
+    <div class="options">
+      <label>
+        <input type="radio" name="rede" value="" checked />
+        <span>{t.all}</span>
+      </label>
+      {NETWORKS.map((n) => (
+        <label>
+          <input type="radio" name="rede" value={n} />
+          <span>{NETWORK_LABEL[lang][n]}</span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+  <label class="query">
+    <span class="sr-only">{t.queryIntel}</span>
+    <input
+      type="search"
+      name="q"
+      placeholder={t.queryIntel}
+      autocomplete="off"
+      spellcheck="false"
+    />
+  </label>
+  <p class="count" aria-live="polite" data-count>
+    {countText}
+  </p>
+</form>

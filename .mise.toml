@@ -1,0 +1,27 @@
+[tools]
+node = "24"
+pnpm = "10.21.0"
+
+[tasks.dev]
+run = "pnpm dev"
+
+[tasks.check]
+description = "Definition of done: format, types, data schemas and tests"
+run = "pnpm check"
+
+[tasks."check:all"]
+run = ["pnpm check", "pnpm build"]
+
+[tasks.fix]
+run = "pnpm format"
+
+[tasks.test]
+run = "pnpm test"
+
+[tasks.sync]
+description = "Refresh the ransomware and dark web snapshots from their public sources"
+run = "pnpm sync"
+
+[tasks.links]
+description = "Open every catalog link and list the ones that fail"
+run = "pnpm links"

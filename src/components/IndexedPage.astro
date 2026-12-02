@@ -1,0 +1,192 @@
+---
+/**
+ * The frame shared by the tools, ransomware and dark web pages: heading and intro, a filter bar
+ * (slot "filters"), a side index of sections and the sections themselves (default slot).
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { UI, type RouteKey } from '../lib/i18n';
+import type { Lang } from '../schemas/catalog';
+
+interface Props {
+  lang: Lang;
+  route: RouteKey;
+  title: string;
+  description: string;
+  h1: string;
+  indexLabel: string;
+  index: { id: string; label: string; count: number }[];
+  /** Count labels for the live total; `many` holds "{n}". */
+  counts: { one: string; many: string; zero: string };
+  emptyText: string;
+  /** Short labels (A to Z) laid out as a grid instead of a column. */
+  compact?: boolean;
+}
+
+const { lang, route, title, description, h1, indexLabel, index, counts, emptyText, compact } =
+  Astro.props;
+const t = UI[lang];
+---
+
+<BaseLayout title={title} description={description} lang={lang} route={route}>
+  <div class="wrap">
+    <div class="intro">
+      <h1>{h1}</h1>
+      <slot name="intro" />
+    </div>
+
+    <slot name="filters" />
+
+    <div class="layout" data-counts={JSON.stringify(counts)}>
+      <nav class:list={['side-index', { compact }]} aria-label={indexLabel}>
+        <ol>
+          {index.map((i) => (
+            <li data-index={i.id}>
+              <a href={`#${i.id}`}>
+                <span class="label">{i.label}</span>
+                <span class="n" data-index-count>
+                  {i.count}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+
+      <div class="entries">
+        <slot />
+        <div class="empty" hidden data-empty>
+          <p>{emptyText}</p>
+          <button type="button" data-reset>
+            {t.reset}
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .intro {
+    padding-block: var(--space-7) var(--space-6);
+  }
+
+  h1 {
+    font-weight: var(--weight-display);
+    font-size: var(--type-h1);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    max-width: 22ch;
+  }
+
+  .intro :global(p) {
+    margin-top: var(--space-4);
+    max-width: var(--measure);
+    font-size: var(--type-prose);
+    color: var(--ink-2);
+  }
+
+  .intro :global(p.meta) {
+    margin-top: var(--space-2);
+    font-size: var(--type-data);
+  }
+
+  .intro :global(a) {
+    color: var(--ink);
+  }
+
+  .layout {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  .side-index {
+    min-width: 0;
+  }
+
+  .side-index ol {
+    display: flex;
+    gap: var(--space-1) var(--space-4);
+    margin: 0;
+    padding: var(--space-4) 0 0;
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .side-index a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-2);
+    padding-block: var(--space-1);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .side-index .label {
+    font-weight: var(--weight-strong);
+  }
+
+  .side-index a:hover .label {
+    color: var(--signal-hover);
+  }
+
+  .side-index .n {
+    color: var(--ink-2);
+    font-size: var(--type-label);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .side-index [data-off] {
+    opacity: 0.45;
+  }
+
+  .empty {
+    padding-block: var(--space-7);
+    display: grid;
+    justify-items: start;
+    gap: var(--space-3);
+  }
+
+  .empty[hidden] {
+    display: none;
+  }
+
+  .empty button {
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--signal);
+    border-radius: var(--radius-control);
+    background: var(--signal);
+    color: var(--on-signal);
+    font: inherit;
+    cursor: pointer;
+    transition: background-color var(--duration-ui) var(--ease-out);
+  }
+
+  .empty button:hover {
+    background: var(--signal-hover);
+    border-color: var(--signal-hover);
+  }
+
+  @media (min-width: 64rem) {
+    .layout {
+      grid-template-columns: var(--index-width) minmax(0, 1fr);
+      gap: var(--space-7);
+    }
+    .side-index ol {
+      position: sticky;
+      top: 0;
+      flex-direction: column;
+      padding-top: var(--space-7);
+      overflow: visible;
+    }
+    .side-index.compact ol {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-1) var(--space-3);
+    }
+    .side-index.compact a {
+      justify-content: start;
+    }
+  }
+</style>

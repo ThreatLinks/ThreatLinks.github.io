@@ -1,0 +1,2921 @@
+{
+  "source": {
+    "label": "deepdarkCTI",
+    "href": "https://github.com/fastfire/deepdarkCTI"
+  },
+  "checkedOn": "2026-12-02",
+  "sites": [
+    {
+      "id": "0x00sec-0x00sec",
+      "name": "0x00sec",
+      "url": "https://0x00sec.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "4cheat-4cheat",
+      "name": "4cheat",
+      "url": "https://4cheat.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "589forum-589forum",
+      "name": "589forum",
+      "url": "https://589forum.org/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "abiko-abikoifa",
+      "name": "Abiko",
+      "url": "http://abikoifawyrftqivkhfxiwdjcdzybumpqrbowtudtwhrhpnykfonyzid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "againstthewest-giphvoit",
+      "name": "Againstthewest",
+      "url": "http://giphvoitymatg4cv7bxqh5dz6sn6bfscywoat4qtslztkomf5lavrayd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ahmia-juhanurm",
+      "name": "Ahmia",
+      "url": "http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "alligator-alligato",
+      "name": "Alligator",
+      "url": "https://alligator.cash/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "alphv-forum-alphv",
+      "name": "ALPHV Forum",
+      "url": "https://alphv.pro/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "altenen-deep-altenens",
+      "name": "ALTENEN (Deep)",
+      "url": "https://altenens.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "amnesia-amnesia7",
+      "name": "Amnesia",
+      "url": "http://amnesia7u5odx5xbwtpnqk3edybgud5bmiagu75bnqx2crntw5kry7ad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "antichat-forum",
+      "name": "Antichat",
+      "url": "https://forum.antichat.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "antimigalki-antimiga",
+      "name": "Antimigalki",
+      "url": "https://antimigalki.space/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "arbitraj-arbitraj",
+      "name": "Arbitraj",
+      "url": "https://arbitraj-forum.ru/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ascarding-ascardin",
+      "name": "Ascarding",
+      "url": "https://ascarding.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "astropid-astropid",
+      "name": "Astropid",
+      "url": "https://astropid.net/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "batchforums-batchfor",
+      "name": "Batchforums",
+      "url": "https://batchforums.site/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bdf-club-bdfclub",
+      "name": "Bdf Club",
+      "url": "https://bdfclub.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "best-carding-world-bestteer",
+      "name": "Best Carding World",
+      "url": "http://bestteermb42clir6ux7xm76d4jjodh3fpahjqgbddbmfrgp4skg2wqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bfd-forum-bfdxjkv5",
+      "name": "BFD Forum",
+      "url": "http://bfdxjkv5e2z3ilrifzbnvxxvhbzsj67akjpj3zc6smzr4vv6oz565gyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bhc-forums-bhcforum",
+      "name": "BHC Forums",
+      "url": "https://bhcforums.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bhf-bhf",
+      "name": "BHF",
+      "url": "https://bhf.ee/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "bhf-bhf-2",
+      "name": "BHF",
+      "url": "https://bhf.im/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "bhf-bhf-3",
+      "name": "BHF",
+      "url": "https://bhf.io/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "bhf-bhf-4",
+      "name": "BHF",
+      "url": "https://bhf.pro/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bhf-bhf-5",
+      "name": "BHF",
+      "url": "https://bhf.gg/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bitcoinfo-ru-bitcoinf",
+      "name": "Bitcoinfo.ru",
+      "url": "http://bitcoinfor.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bits-media-forum",
+      "name": "Bits.media",
+      "url": "https://forum.bits.media/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bitten-forums-bittenlx",
+      "name": "Bitten Forums",
+      "url": "http://bittenlxkoanw3uqq6b7cszxdws76waznboekwrjbq4t4i2ybhenluqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "blackbiz-blackbiz",
+      "name": "Blackbiz",
+      "url": "https://blackbiz.top/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "blackbones-blackbon",
+      "name": "Blackbones",
+      "url": "https://blackbones.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "blackforums-blackfor",
+      "name": "Blackforums",
+      "url": "https://blackforums.me/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "blackforums-blackfor-2",
+      "name": "Blackforums",
+      "url": "https://blackforums.net/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "blackforums-blackfor-3",
+      "name": "Blackforums",
+      "url": "https://blackforums.ru/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "blackhacker-blackhac",
+      "name": "Blackhacker",
+      "url": "https://blackhacker.pw/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "blackhatpakistan-blackhat",
+      "name": "Blackhatpakistan",
+      "url": "https://blackhatpakistan.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "blackhatprotools-www",
+      "name": "Blackhatprotools",
+      "url": "https://www.blackhatprotools.info/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "blackhatworld-blackhat",
+      "name": "Blackhatworld",
+      "url": "https://blackhatworld.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "bobby-bobby64o",
+      "name": "Bobby",
+      "url": "http://bobby64o755x3gsuznts6hf6agxqjcz5bop6hs7ejorekbm7omes34ad.onion/index.php",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "bobby-the-dark-web-search-engine-bobby64o",
+      "name": "Bobby | The Dark Web Search Engine",
+      "url": "http://bobby64o755x3gsuznts6hf6agxqjcz5bop6hs7ejorekbm7omes34ad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "breach-board-breachbo",
+      "name": "Breach Board",
+      "url": "https://breachboard.zip/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-breachfo",
+      "name": "Breach Forums",
+      "url": "https://breachforums.ac/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-breachfo-2",
+      "name": "Breach Forums",
+      "url": "https://breachforums.sb/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-pwnforum",
+      "name": "Breach Forums",
+      "url": "https://pwnforums.lst/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-pwnforum-2",
+      "name": "Breach Forums",
+      "url": "https://pwnforums.ms/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-bf",
+      "name": "Breach Forums",
+      "url": "https://bf.st/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-dark-pwnfrm7r",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-breachdd",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://breachddyfwvcp4kzccos5oxtdbssmfbpv2kong6nxswlcge3u7zjgid.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-breached",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://breached4w3qphorxg2fwqkhpfnsyf65je72d2shli3fcfgorwdeymad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-breached-2",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://breachedu76kdyavc6szj6ppbplfqoz3pgrk3zw57my4vybgblpfeayd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-breached-3",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-ncf7birt",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://ncf7birtagvnoo73fnkxg2qayj5v76sijxlc65mvdewdruiwmkfofeyd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-breached-4",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://breachedmw4otc2lhx7nqe4wyxfhpvy32ooz26opvqkmmrbg73c7ooad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-dark-breachqr",
+      "name": "BREACH FORUMS (Dark)",
+      "url": "http://breachqr3dqbysbq5khaadg5ynnpxn2wrmw5y3rnzesun55l6lkq73yd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-deep-breachfo",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.bf/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-2",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.cx/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-3",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.ai/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-deep-breachfo-4",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.rs/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-deep-breachfo-5",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.is/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-6",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.st/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-7",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.sx/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-8",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.vc/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-9",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.info/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-10",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.jp/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-11",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.as/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-deep-breachfo-12",
+      "name": "BREACH FORUMS (Deep)",
+      "url": "https://breachforums.in/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-starting-from-01-07-25-by-hasan-breached",
+      "name": "BREACH FORUMS starting from 01/07/25 - by Hasan",
+      "url": "http://breached.ws/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-starting-from-01-07-25-by-hasan-breachy7",
+      "name": "BREACH FORUMS starting from 01/07/25 - by Hasan",
+      "url": "http://breachy72uc3rgraqpvfnb6dglhbcy7niqpmjdlseewzgpq4vifmmuyd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-starting-from-01-07-25-by-hasan-breachfo",
+      "name": "BREACH FORUMS starting from 01/07/25 - by Hasan",
+      "url": "https://breachforums.cz/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breach-forums-starting-from-16-01-26-by-hasan-breach5y",
+      "name": "BREACH FORUMS starting from 16/01/26 - by Hasan",
+      "url": "http://breach5yz2b5lepmq4gaqwcon3jippw3bislhvvdavem5git55sy2nid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breach-forums-starting-from-26-07-25-by-anastasia-shinyhu-breachfo",
+      "name": "BREACH FORUMS starting from 26/07/25 - by Anastasia (Shinyhu",
+      "url": "https://breachforums.hn/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breached-breached",
+      "name": "Breached",
+      "url": "https://breached.ws/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breached-dark-breached",
+      "name": "BREACHED (Dark)",
+      "url": "http://breached65xqh64s7xbkvqgg7bmj4nj7656hcb7x4g42x753r7zmejqd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breached-deep-breached",
+      "name": "BREACHED (Deep)",
+      "url": "https://breached.co/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breached-deep-breached-2",
+      "name": "BREACHED (Deep)",
+      "url": "https://breached.to/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breached-deep-breached-3",
+      "name": "BREACHED (Deep)",
+      "url": "https://breached.vc/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "breached-deep-breached-4",
+      "name": "BREACHED (Deep)",
+      "url": "https://breached.su/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "breachstars-breachst",
+      "name": "Breachstars",
+      "url": "https://breachstars.io/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "bttforum-btt-club",
+      "name": "Bttforum",
+      "url": "https://btt-club.top/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "carders-biz-carders",
+      "name": "Carders.biz",
+      "url": "https://carders.biz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "carding-forum-deep-cardingf",
+      "name": "CARDING FORUM (Deep)",
+      "url": "https://cardingforum.cx/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "cardmafia-cardmafi",
+      "name": "Cardmafia",
+      "url": "https://cardmafia.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cayenne-cayenne",
+      "name": "Cayenne",
+      "url": "https://cayenne.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cebulka-cebulka7",
+      "name": "Cebulka",
+      "url": "http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "center-club-center-c",
+      "name": "Center Club",
+      "url": "https://center-club.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "chitachok-chitacho",
+      "name": "Chitachok",
+      "url": "https://chitachok.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "comfybox-comfybox",
+      "name": "Comfybox",
+      "url": "https://comfybox.floofey.dog/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cookiepro-coockie",
+      "name": "Cookiepro",
+      "url": "https://coockie.pro/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cracked-cracked",
+      "name": "Cracked",
+      "url": "https://cracked.io/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "cracked-cracked-2",
+      "name": "Cracked",
+      "url": "https://cracked.sh/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cracking-cracking",
+      "name": "Cracking",
+      "url": "https://cracking.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cracking-king-cracking",
+      "name": "Cracking King",
+      "url": "https://crackingking.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "cracking-mafia-cracking",
+      "name": "Cracking Mafia",
+      "url": "https://crackingmafia.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cracking-pro-www",
+      "name": "Cracking Pro",
+      "url": "https://www.crackingpro.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cracking-x-cracking",
+      "name": "Cracking X",
+      "url": "https://crackingx.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "crax-pro-crax",
+      "name": "Crax Pro",
+      "url": "https://crax.pro/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "crax-pro-craxpro",
+      "name": "Crax Pro",
+      "url": "https://craxpro.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "crdclub-crdclub",
+      "name": "Crdclub",
+      "url": "https://crdclub.su/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "crdclub-dark-crdclub4",
+      "name": "CRDCLUB (Dark)",
+      "url": "http://crdclub4wraumez4.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "crdpro-crdpro",
+      "name": "Crdpro",
+      "url": "https://crdpro.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "crimenetwork-dark-cnw4acab",
+      "name": "CRIMENETWORK (Dark)",
+      "url": "http://cnw4acab23przeum6ios6pw63ivxxbrvpclz5yssflkos6ano6oq4fqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "crimenetwork-deep-crime",
+      "name": "CRIMENETWORK (Deep)",
+      "url": "http://crime.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "crimenow-crimenow",
+      "name": "Crimenow",
+      "url": "http://crimenow.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "crimestate-crimesta",
+      "name": "Crimestate",
+      "url": "https://crimestate.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cryptbb-cryptbbt",
+      "name": "Cryptbb",
+      "url": "http://cryptbbtg65gibadeeo2awe3j7s6evg7eklserehqr4w4e2bis5tebid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cryptocurrency-tech-forum",
+      "name": "Cryptocurrency.tech",
+      "url": "https://forum.cryptocurrency.tech/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cryptoff-forum",
+      "name": "Cryptoff",
+      "url": "https://forum.cryptoff.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cryptogid-cryptogi",
+      "name": "Cryptogid",
+      "url": "http://cryptogid.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cvv-board-cvvbrd",
+      "name": "Cvv_board",
+      "url": "https://cvvbrd.info/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "cybhack-cybhack",
+      "name": "Cybhack",
+      "url": "https://cybhack.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "d4rkforums-d4rkforu",
+      "name": "D4rkforums",
+      "url": "https://d4rkforums.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "damagelib-damaga37",
+      "name": "Damagelib",
+      "url": "http://damaga377vyvydeqeuigxvl6g5sbmipoxb5nne6gpj3sisbnslbhvrqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "danex-danexio6",
+      "name": "Danex",
+      "url": "http://danexio627wiswvlpt6ejyhpxl5gla5nt2tgvgm2apj2ofrgm44vbeyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "dangerousthings-forum",
+      "name": "Dangerousthings",
+      "url": "https://forum.dangerousthings.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dark-tor-darktorh",
+      "name": "Dark Tor",
+      "url": "http://darktorhvabc652txfc575oendhykqcllb7bh7jhhsjduocdlyzdbmqd.onion/hidden.html",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "dark2web-dark2web",
+      "name": "Dark2web",
+      "url": "https://dark2web.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkclub-darkclub",
+      "name": "Darkclub",
+      "url": "https://darkclub.pw/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkforest-dkforest",
+      "name": "Darkforest",
+      "url": "http://dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkforum-darkforu",
+      "name": "Darkforum",
+      "url": "https://darkforum.in/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforum-darkforu-2",
+      "name": "Darkforum",
+      "url": "https://darkforum.net/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-dark-qeei4m7a",
+      "name": "DARKFORUMS (Dark)",
+      "url": "http://qeei4m7a2tve6ityewnezvcnf647onsqbmdbmlcw4y5pr6uwwfwa35yd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-dark-darkfoxa",
+      "name": "DARKFORUMS (Dark)",
+      "url": "http://darkfoxaqhfpxkrbt7vxns2z2u2k72sgmqbzeorupaiottw3ecm2wgyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkforums-deep-darkforu",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.me/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-deep-darkforu-2",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.hn/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-deep-darkforu-3",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.io/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-deep-darkforu-4",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.st/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-deep-darkforu-5",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.ac/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-deep-darkforu-6",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.su/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkforums-deep-darkforu-7",
+      "name": "DARKFORUMS (Deep)",
+      "url": "https://darkforums.as/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkmarket-at-darkmark",
+      "name": "Darkmarket.at",
+      "url": "https://darkmarket.at/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkmarket-cx-darkmark",
+      "name": "Darkmarket.cx",
+      "url": "https://darkmarket.cx/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkmoney-darkmone",
+      "name": "Darkmoney",
+      "url": "https://darkmoney.lc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darknet-darknet",
+      "name": "Darknet",
+      "url": "https://darknet.ug/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darknet-army-dna777uc",
+      "name": "Darknet Army",
+      "url": "http://dna777ucpo4unwxrzw5mzs4iqm5qz3uepw3k5mvwbt7tnufryvsgy5yd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darknet-army-darknet7",
+      "name": "Darknet Army",
+      "url": "http://darknet77vonbqeatfsnawm5jtnoci5z22mxay6cizmoucgmz52mwyad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darknetworld-www",
+      "name": "Darknetworld",
+      "url": "https://www.darknetworld.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkpid-darkpid",
+      "name": "Darkpid",
+      "url": "https://darkpid.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkpro-darkpro",
+      "name": "Darkpro",
+      "url": "https://darkpro.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darksearch-darkschn",
+      "name": "DarkSearch",
+      "url": "http://darkschn4iw2hxvpv2vy2uoxwkvs2padb56t3h4wqztre6upoc5qwgid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "darkside-www",
+      "name": "Darkside",
+      "url": "https://www.dark-side.black/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "darkside-darksid3",
+      "name": "DarkSide",
+      "url": "http://darksid3f3ggicny772rvdmrcgfbtixsyjpdgm6unh5qci6r24ukg4qd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "darkweb-dwforumu",
+      "name": "Darkweb",
+      "url": "http://dwforumuugiyderhybcpfxmlmoawgq6z3w6hk45nrnem3p7kwszhybad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "darkwebdaily-clear-web-darkwebd",
+      "name": "DarkwebDaily Clear Web",
+      "url": "https://darkwebdaily.live/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "darkwebdaily-onion-dailydwu",
+      "name": "DarkwebDaily Onion",
+      "url": "http://dailydwusclfsu7fzwydc5emidexnesmdlzqmz2dxnx5x4thl42vj4qd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "darkzone-darkzone",
+      "name": "Darkzone",
+      "url": "https://darkzone.uk/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "datacloud-dataclou",
+      "name": "Datacloud",
+      "url": "https://datacloud.space/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dataforums-dataforu",
+      "name": "Dataforums",
+      "url": "https://dataforums.co/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dedicatet-dedicate",
+      "name": "Dedicatet",
+      "url": "https://dedicatet.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "deep-answers-deeptysp",
+      "name": "Deep Answers",
+      "url": "http://deeptyspkdq3nfvqvyzbkgwhtok4qoyhypsyiuo24wux4jnb6e3nyiqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "deep-search-search7t",
+      "name": "Deep Search",
+      "url": "http://search7tdrcvri22rieiwgi5g46qnwsesvnubqav2xakhezv4hjzkkad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "defcon-ezdhgsy2",
+      "name": "Defcon",
+      "url": "http://ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "demon-srcdemon",
+      "name": "Demon",
+      "url": "http://srcdemonm74icqjvejew6fprssuolyoc2usjdwflevbdpqoetw4x3ead.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "demonforums-demonfor",
+      "name": "Demonforums",
+      "url": "https://demonforums.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "doxbyte-doxbyte",
+      "name": "Doxbyte",
+      "url": "https://doxbyte.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "doxbyte-doxbyte-2",
+      "name": "Doxbyte",
+      "url": "https://doxbyte.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "doxbyte-doxbyte-3",
+      "name": "Doxbyte",
+      "url": "https://doxbyte.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "doxbyte-doxbyte3",
+      "name": "Doxbyte",
+      "url": "http://doxbyte3hunj2pi5euqhowpohjeh36mpbw5nflag4td7sd7bcrgxn6id.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "drdark-drdark",
+      "name": "Drdark",
+      "url": "https://drdark.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dread-dreadyto",
+      "name": "Dread",
+      "url": "http://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "dread-g66ol3eb",
+      "name": "Dread",
+      "url": "http://g66ol3eb5ujdckzqqfmjsbpdjufmjd5nsgdipvxmsh7rckzlhywlzlqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dublikat-club-at",
+      "name": "Dublikat.club",
+      "url": "https://at.dublikat.club/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dublikat-pro-my",
+      "name": "Dublikat.pro",
+      "url": "https://my.dublikat.pro/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "dumped-dumped",
+      "name": "Dumped",
+      "url": "https://dumped.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dumpforums-dark-cwtvplqg",
+      "name": "DUMPFORUMS (Dark)",
+      "url": "http://cwtvplqgymm3kbzj7g2qijhpau4tcco52qwvkm66k357svomp5bw5eqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dumpforums-deep-dumpforu",
+      "name": "DUMPFORUMS (Deep)",
+      "url": "https://dumpforums.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "duty-free-forum-deep-forum",
+      "name": "Duty Free Forum (Deep)",
+      "url": "https://forum.duty-free.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "dwf-tor-v2-dwforums",
+      "name": "DWF (Tor v2)",
+      "url": "http://dwforumsmrcqdnt3.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "eleaks-eleaks",
+      "name": "Eleaks",
+      "url": "https://eleaks.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "enclave-www",
+      "name": "Enclave",
+      "url": "https://www.enclave.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "endway-endway",
+      "name": "Endway",
+      "url": "https://endway.su/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "eternia-eternia",
+      "name": "Eternia",
+      "url": "https://eternia.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "evilarmy-evilarmy",
+      "name": "Evilarmy",
+      "url": "https://evilarmy.in/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "evilx-evilx",
+      "name": "Evilx",
+      "url": "https://evilx.su/forum/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "evilzone-evil-zon",
+      "name": "Evilzone",
+      "url": "https://evil-zone.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "evo-search-wbr4bzzx",
+      "name": "Evo Search",
+      "url": "http://wbr4bzzxbeidc6dwcqgwr3b6jl7ewtykooddsc5ztev3t3otnl45khyd.onion/evo/search.php",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "excavator-2fd6cemt",
+      "name": "Excavator",
+      "url": "http://2fd6cemt4gmccflhm6imvdfvli3nf7zn6rfrwpsy7uhxrgbypvwf5fad.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "exilio404-exiliow4",
+      "name": "Exilio404",
+      "url": "http://exiliow4ctlzrvaglkgwqnpxdlvrxmdgvuy2hkbzqoziebfim6q5hwid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "exodus-forum",
+      "name": "Exodus",
+      "url": "https://forum.exodusmarket.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "exploit-forums-exploitf",
+      "name": "Exploit Forums",
+      "url": "https://exploitforums.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "exploit-in-dark-exploiti",
+      "name": "EXPLOIT.IN (Dark)",
+      "url": "https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "exploit-in-deep-exploit",
+      "name": "EXPLOIT.IN (Deep)",
+      "url": "https://exploit.in/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "exploit-in-deep-exploit-2",
+      "name": "EXPLOIT.IN (Deep)",
+      "url": "https://exploit.biz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "exploits-ws-exploits",
+      "name": "Exploits.ws",
+      "url": "https://exploits.ws/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "ezcarder-ezcarder",
+      "name": "Ezcarder",
+      "url": "https://ezcarder.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "femboyforum-femboyfo",
+      "name": "Femboyforum",
+      "url": "https://femboyforum.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "findtor-findtorr",
+      "name": "FindTor",
+      "url": "http://findtorroveq5wdnipkaojfpqulxnkhblymc7aramjzajcvpptd4rjqd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "forumnox-dark-tyoeevaq",
+      "name": "FORUMNOX (Dark)",
+      "url": "http://tyoeevaqn6alon623bfm7r4e7z3so54ky6uvbqkza3fyun7g4cm24hyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "forumnox-deep-forumnox",
+      "name": "FORUMNOX (Deep)",
+      "url": "https://forumnox.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "forumteam-online-forumtea",
+      "name": "Forumteam.online",
+      "url": "https://forumteam.online/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "forumteam-top-forumtea",
+      "name": "Forumteam.top",
+      "url": "https://forumteam.top/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "fresh-onions-freshoni",
+      "name": "Fresh onions",
+      "url": "http://freshonifyfe4rmuh6qwpsexfhdrww7wnt5qmkoertwxmcuvm4woo4ad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "fssquad-fssquad",
+      "name": "Fssquad",
+      "url": "https://fssquad.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "funksec-ransomware-7ixfdvqb",
+      "name": "Funksec Ransomware",
+      "url": "http://7ixfdvqb4eaju5lzj4gg76kwlrxg4ugqpuog5oqkkmgfyn33h527oyyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "fyo-fyonions",
+      "name": "FYO",
+      "url": "http://fyonionsqkae65mfxsgvp3fu4q2aegdrz3dh5ocjlbjrfybpqywgshad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "g0d-one-market-www",
+      "name": "G0d.one Market",
+      "url": "https://www.g0d.one/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "gdark-zb2jtkhn",
+      "name": "GDark",
+      "url": "http://zb2jtkhnbvhkya3d46twv3g7lkobi4s62tjffqmafjibixk6pmq75did.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "gerki-gerkipwh",
+      "name": "Gerki",
+      "url": "http://gerkipwhfuqeeizl.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "germania-germania",
+      "name": "Germania",
+      "url": "http://germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pibrpizad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "getrekt-getrekt",
+      "name": "Getrekt",
+      "url": "https://getrekt.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hackforums-hackforu",
+      "name": "Hackforums",
+      "url": "https://hackforums.net/index.php",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hackingfather-hackingf",
+      "name": "Hackingfather",
+      "url": "https://hackingfather.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hackonology-hackonol",
+      "name": "Hackonology",
+      "url": "https://hackonology.com/forum/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hacksnation-hacksnat",
+      "name": "Hacksnation",
+      "url": "https://hacksnation.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hacktown-hacktown",
+      "name": "Hacktown",
+      "url": "http://hacktowns3sba2xavxecm23aoocvzciaxirh3vekg2ovzdjgjxedfvqd.onion/HackTown.html",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hard-tm-hard-tm",
+      "name": "Hard Tm",
+      "url": "https://hard-tm.su/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "haystak-haystak5",
+      "name": "Haystak",
+      "url": "http://haystak5njsmn2hqkewecpaxetahtwhsbsa64jom2k22z5afxhnpxfid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "helium-fahue6hb",
+      "name": "Helium",
+      "url": "http://fahue6hb7odzns36vfoi2dqfvqvjq4btt7vo52a67jivmyz6a6h3vzqd.onion/login",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hidden-links-wclekwrf",
+      "name": "Hidden Links",
+      "url": "http://wclekwrf2aclunlmuikf2bopusjfv66jlhwtgbiycy5nw524r6ngioid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "hidden-reviews-u5lyidiw",
+      "name": "Hidden Reviews",
+      "url": "http://u5lyidiw4lpkonoctpqzxgyk6xop7w7w3oho4dzzsi272rwnjhyx7ayd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "hohekammer-hohekamm",
+      "name": "Hohekammer",
+      "url": "http://hohekammer.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "hologram-hologram",
+      "name": "Hologram",
+      "url": "http://hologramnkycaoyouxst54l64knvmossdapc5k5pmjb5hnrpcodncpad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "hoodle-nr2dvqdo",
+      "name": "Hoodle",
+      "url": "http://nr2dvqdot7yw6b5poyjb7tzot7fjrrweb2fhugvytbbio7ijkrvicuid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "hydra-hydrafor",
+      "name": "Hydra",
+      "url": "https://hydraforums.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "i2p-search-i2poulge",
+      "name": "I2P Search",
+      "url": "http://i2poulge3qyo33q4uazlda367okpkczn4rno2vjfetawoghciae6ygad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "iceberg-iceberge",
+      "name": "Iceberg",
+      "url": "http://iceberget6r64etudtzkyh5nanpdsqnkgav5fh72xtvry3jyu5u2r5qd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "ifud-ifud",
+      "name": "IFUD",
+      "url": "https://ifud.cx/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "in4bz-in4",
+      "name": "IN4BZ",
+      "url": "https://in4.bz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "incidious-incidiou",
+      "name": "Incidious",
+      "url": "https://incidious.se/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "infected-zone-infected",
+      "name": "Infected Zone",
+      "url": "https://infected-zone.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "infinity-infinity",
+      "name": "Infinity",
+      "url": "https://infinity.ink/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "intelforums-intelfor",
+      "name": "Intelforums",
+      "url": "https://intelforums.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "intelforums-dark-g5dvsobd",
+      "name": "INTELFORUMS (Dark)",
+      "url": "http://g5dvsobdytf36bla2rt6l7whv7yl3ewzc5dz2hkpl4r525tnyspa4ryd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "italian-darknet-community-3-0-dark-dhri7ogv",
+      "name": "ITALIAN DARKNET COMMUNITY 3.0 (Dark)",
+      "url": "http://dhri7ogvfpnflpkj3sc5x7umjl4gd26bkukzotbwdy76yjp5qvhjzmqd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "kcc-kcc",
+      "name": "KCC",
+      "url": "http://kcc.cat/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "kickass-o3nqszgv",
+      "name": "Kickass",
+      "url": "http://o3nqszgvtqwcc2mxqcqgeyulkh6spiv6yaahgu7znaphzmikfvpu5aad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "kilos-mlyusr6h",
+      "name": "Kilos",
+      "url": "http://mlyusr6htlxsyc7t2f4z53wdxh3win7q3qpxcrbam6jf3dmua7tnzuyd.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "kittyforums-kittyfor",
+      "name": "Kittyforums",
+      "url": "https://kittyforums.st/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "kkksecforum-forum",
+      "name": "Kkksecforum",
+      "url": "https://forum.kkksec.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "korovka-korovka",
+      "name": "Korovka",
+      "url": "http://korovka.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "korovka-korovka-2",
+      "name": "Korovka",
+      "url": "https://korovka.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "kraken-krakenai",
+      "name": "Kraken",
+      "url": "http://krakenai2gmgwwqyo7bcklv2lzcvhe7cxzzva2xpygyax5f33oqnxpad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "lampeduza-lampeduz",
+      "name": "Lampeduza",
+      "url": "https://lampeduza.la/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "lead-lab-leadlab",
+      "name": "Lead Lab",
+      "url": "https://leadlab.top/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leak-forum-leakforu",
+      "name": "Leak Forum",
+      "url": "https://leakforum.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leak-forum-leakforu-2",
+      "name": "Leak Forum",
+      "url": "https://leakforum.st/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leak-forums-leakforu",
+      "name": "Leak Forums",
+      "url": "https://leakforums.su/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "leak-forums-leakforu-2",
+      "name": "Leak Forums",
+      "url": "https://leakforums.cc/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "leakbase-leakbase",
+      "name": "Leakbase",
+      "url": "https://leakbase.cc/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "leakbase-leakbase-2",
+      "name": "Leakbase",
+      "url": "https://leakbase.io/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "leakbase-leakbase-3",
+      "name": "Leakbase",
+      "url": "https://leakbase.la/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leakbase-leakbase-4",
+      "name": "Leakbase",
+      "url": "https://leakbase.org/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "leakbase-leakbase-5",
+      "name": "Leakbase",
+      "url": "https://leakbase.bz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leaked-leaked",
+      "name": "Leaked",
+      "url": "https://leaked.at/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leaks-so-leaks",
+      "name": "Leaks.so",
+      "url": "https://leaks.so/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leaks-sx-leak",
+      "name": "Leaks.sx",
+      "url": "https://leak.sx/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leaky-pro-leaky",
+      "name": "Leaky.pro",
+      "url": "https://leaky.pro/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leech-leech",
+      "name": "Leech",
+      "url": "https://leech.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "leet-forums-leetforu",
+      "name": "Leet Forums",
+      "url": "https://leetforums.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "level23hacktools-level23h",
+      "name": "Level23hacktools",
+      "url": "https://level23hacktools.com/hackers",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "light-search-light323",
+      "name": "Light Search",
+      "url": "http://light3232dmbbnigk34aeg2ef3j3uvnwkqsymunadh3to3vg4gpyeyid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "linkpass-linkpass",
+      "name": "Linkpass",
+      "url": "https://linkpass.info/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "lolz-lolz",
+      "name": "LOLZ",
+      "url": "https://lolz.guru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "lowendtalk-lowendta",
+      "name": "Lowendtalk",
+      "url": "http://lowendtalk.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "mailpass-mailpass",
+      "name": "Mailpass",
+      "url": "https://mailpass.club/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "mastodon-masthead",
+      "name": "Mastodon",
+      "url": "https://masthead.social/auth/sign_in",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "megatop-megatop",
+      "name": "Megatop",
+      "url": "https://megatop.biz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "metager-metagerv",
+      "name": "MetaGer",
+      "url": "http://metagerv65pwclop2rsfzg4jwowpavpwd6grhhlvdgsswvo6ii4akgyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "mipped-mipped",
+      "name": "Mipped",
+      "url": "https://mipped.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "mmgp-mmgp",
+      "name": "MMGP",
+      "url": "https://mmgp.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "moneydark-moneymn",
+      "name": "Moneydark",
+      "url": "https://moneymn.club/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "nefarium-zcfl6nxp",
+      "name": "Nefarium",
+      "url": "http://zcfl6nxpefzmythaqbqi7s3fgjsb4tobp7stonwaqrhtza7yn3ztijid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "nextgen-forums-nextgenf",
+      "name": "Nextgen Forums",
+      "url": "https://nextgenforums.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "niflheim-top-niflheim",
+      "name": "Niflheim.top",
+      "url": "https://niflheim.top/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "niflheim-world-niflheim",
+      "name": "NIFLHEIM.World",
+      "url": "https://niflheim.world/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "niggaforums-blackforums-mirror-niggafor",
+      "name": "Niggaforums (Blackforums Mirror)",
+      "url": "https://niggaforums.me/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "niggaforums-blackforums-mirror-niggafor-2",
+      "name": "Niggaforums (Blackforums Mirror)",
+      "url": "https://niggaforums.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "nitter-3nzoldnx",
+      "name": "Nitter",
+      "url": "http://3nzoldnxplag42gqjs23xvghtzf6t6yzssrtytnntc6ppc7xxuoneoad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "nodo313-nodo313",
+      "name": "NODO313",
+      "url": "http://nodo313.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "nohidespace-nohide",
+      "name": "Nohidespace",
+      "url": "https://nohide.space/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "nulled-www",
+      "name": "Nulled",
+      "url": "https://www.nulled.to/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "nulled-www-2",
+      "name": "Nulled",
+      "url": "https://www.nulled.sh/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "nulledbb-nulledbb",
+      "name": "Nulledbb",
+      "url": "https://nulledbb.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "nulledx-nulledx",
+      "name": "Nulledx",
+      "url": "https://nulledx.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "ogusers-www",
+      "name": "Ogusers",
+      "url": "https://www.oguser.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "olvx-olvx",
+      "name": "OLVX",
+      "url": "https://olvx.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "omerta-omerta",
+      "name": "Omerta",
+      "url": "https://omerta.cc/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "omerta-omerta-2",
+      "name": "Omerta",
+      "url": "https://omerta.cx/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "omerta-omerta-3",
+      "name": "Omerta",
+      "url": "https://omerta.wf/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "omerta-omert",
+      "name": "Omerta",
+      "url": "https://omert.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "omniforums-onniforu",
+      "name": "Omniforums",
+      "url": "https://onniforums.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "onion-center-5qqrlc7h",
+      "name": "Onion Center",
+      "url": "http://5qqrlc7hw3tsgokkqifb33p3mrlpnleka2bjg7n46vih2synghb6ycid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "onion-index-oniondxj",
+      "name": "Onion Index",
+      "url": "http://oniondxjxs2mzjkbz7ldlflenh6huksestjsisc3usxht3wqgk6a62yd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "onion-land-3bbad7fa",
+      "name": "Onion Land",
+      "url": "http://3bbad7fauom4d6sgppalyqddsqbf5u5p56b5k5uk2zxsy3d6ey2jobad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "onion-links-tor3asju",
+      "name": "Onion Links",
+      "url": "http://tor3asjumtsjqjdgrorxjxa2jg2i4ky5qbvarlzwfcauyd4aapdbskyd.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "onionsearch-searchpx",
+      "name": "OnionSearch",
+      "url": "http://searchpxsd4vdpf35uk4ycgxolp732zhs7zr4qgftt6qvmgpo6mukbyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "openssource-openssou",
+      "name": "Openssource",
+      "url": "https://openssource.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "oss-onion-search-server-3fzh7yuu",
+      "name": "OSS - Onion Search Server",
+      "url": "http://3fzh7yuupdfyjhwt3ugzqqof6ulbcl27ecev33knxe3u7goi3vfn2qqd.onion/oss/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "our-realm-ci7lskss",
+      "name": "Our Realm",
+      "url": "http://ci7lskssaclenp2pf4rt72pptvayudy3u4nv3f6ihhnu224ik4dz7tad.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "ourrealm-orealmvx",
+      "name": "OurRealm",
+      "url": "http://orealmvxooetglfeguv2vp65a3rig2baq2ljc7jxxs4hsqsrcemkxcad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "patched-to-patched",
+      "name": "Patched.to",
+      "url": "https://patched.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "payload-sh-payload",
+      "name": "Payload.sh",
+      "url": "https://payload.sh/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "phish-pw-phish",
+      "name": "Phish.pw",
+      "url": "https://phish.pw/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "phobos-phobosxi",
+      "name": "Phobos",
+      "url": "http://phobosxilamwcg75xt22id7aywkzol6q6rfl2flipcqoc4e4ahima5id.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "phreaker-phreaker",
+      "name": "Phreaker",
+      "url": "https://phreaker.info/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "piratebuhta-s1",
+      "name": "Piratebuhta",
+      "url": "https://s1.piratebuhta.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "probiv-probiv",
+      "name": "Probiv",
+      "url": "https://probiv.one/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "procrd-procrd",
+      "name": "Procrd",
+      "url": "https://procrd.pw/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "project-sphere-psphere7",
+      "name": "Project Sphere",
+      "url": "http://psphere7gzibrekpbvzitrul46aol2ibvnexpfymcne3xx4uzwdwdaad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "prologic-prologic",
+      "name": "Prologic",
+      "url": "https://prologic.su/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "proton-proton",
+      "name": "Proton",
+      "url": "https://proton.sc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "pshack-pshack",
+      "name": "Pshack",
+      "url": "https://pshack.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "pwnforums-deep-pwnforum",
+      "name": "PWNFORUMS (Deep)",
+      "url": "https://pwnforums.st/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "pwnforums-deep-pwnforum-2",
+      "name": "PWNFORUMS (Deep)",
+      "url": "https://pwnforums.pw/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "raid-forums-raidforu",
+      "name": "Raid Forums",
+      "url": "https://raidforums.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "raid-forums-mirror-1-rf",
+      "name": "RAID FORUMS (Mirror 1)",
+      "url": "https://rf.ws/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "raid-forums-mirror-2-raid",
+      "name": "RAID FORUMS (Mirror 2)",
+      "url": "https://raid.lol/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "raid-forums-mirror-3-rfmirror",
+      "name": "RAID FORUMS (Mirror 3)",
+      "url": "https://rfmirror.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "raid-forums-2-raidforu",
+      "name": "Raid Forums 2",
+      "url": "https://raidforums2.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "raid-forums-two-raidforu",
+      "name": "Raid Forums Two",
+      "url": "https://raidforumstwo.com/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ramble-rambleee",
+      "name": "Ramble",
+      "url": "http://rambleeeqrhty6s5jgefdfdtc6tfgg4jj6svr4jpgk4wjtg3qshwbaad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "ramp-dark-rampjcdl",
+      "name": "RAMP (Dark)",
+      "url": "http://rampjcdlqvgkoz5oywutpo6ggl7g6tvddysustfl6qzhr5osr24xxqqd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ramp-deep-ramp4u",
+      "name": "RAMP (Deep)",
+      "url": "https://ramp4u.io/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ramp-old-ramp4u5i",
+      "name": "RAMP (Old)",
+      "url": "http://ramp4u5iz4xx75vmt6nk5xfrs5mrmtokzszqxhhkjqlk7pbwykaz7zid.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ramp-old-wavbeudo",
+      "name": "RAMP (Old)",
+      "url": "http://wavbeudogz6byhnardd2lkp2jafims3j7tj6k6qnywchn2csngvtffqd.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "ransomed-g6ocfx3b",
+      "name": "Ransomed",
+      "url": "http://g6ocfx3bb3pvdfawbgrbt3fqoht5t6dwc3hfmmueo76hz46qepidnxid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rebreached-rebreach",
+      "name": "Rebreached",
+      "url": "https://rebreached.vc/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "recon-recon222",
+      "name": "Recon",
+      "url": "http://recon222tttn4ob7ujdhbn3s4gjre7netvzybuvbq2bcqwltkiqinhad.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "rehubcom-dark-rehubg7w",
+      "name": "REHUBCOM (Dark)",
+      "url": "https://rehubg7wpn5vuwttbzqrzm5epq6ta5mqm6cbfpn7wtukaskzte3ehcyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rehubcom-deep-rehubcom",
+      "name": "REHUBCOM (Deep)",
+      "url": "https://rehubcom.pro/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rehubcom-deep-rehubcom-2",
+      "name": "REHUBCOM (Deep)",
+      "url": "https://rehubcom.ag/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rehubcom-deep-rehubcom-3",
+      "name": "REHUBCOM (Deep)",
+      "url": "https://rehubcom.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rehubcom-deep-damagela",
+      "name": "REHUBCOM (Deep)",
+      "url": "https://damagelab.in/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "reversing-reversin",
+      "name": "Reversing",
+      "url": "https://reversing.center/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rf-cheat-www",
+      "name": "Rf-Cheat",
+      "url": "https://www.rf-cheats.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rootsploit-rootsplo",
+      "name": "Rootsploit",
+      "url": "https://rootsploit.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rss-bridge-mo2s6juo",
+      "name": "RSS-Bridge",
+      "url": "http://mo2s6juoepmoob6d43mic7nctlp4gg66kkh7bdii3vwiwp626h6b2bqd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "runion-runionv3",
+      "name": "Runion",
+      "url": "http://runionv3do7jdylpx7ufc6qkmygehsiuichjcstpj4hb2ycqrnmp67ad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-dark-rutordee",
+      "name": "RUTOR (Dark)",
+      "url": "http://rutordeepkpafpudl22pbbhzm4llbgncunvgcc66kax55sc4mp4kxcid.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "rutor-dark-rutorbes",
+      "name": "RUTOR (Dark)",
+      "url": "http://rutorbesth5lhmj47qz4fi5i4x5zvh4fizruog6iw2l3q223jmnawvid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-dark-rutorclu",
+      "name": "RUTOR (Dark)",
+      "url": "http://rutorclubwiypaf63caqzlqwtcxqu5w6req6h7bjnvdlm4m7tddiwoyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-dark-rutordar",
+      "name": "RUTOR (Dark)",
+      "url": "http://rutordark63xripv2a3skfrgjonvr3rqawcdpj2zcbw3sigkn6l3xpad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-deep-darknet",
+      "name": "RUTOR (Deep)",
+      "url": "https://darknet.rutor.nl/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-surface-torrent-rutor",
+      "name": "RUTOR (Surface - torrent)",
+      "url": "http://rutor.info/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-surface-torrent-rutor-2",
+      "name": "RUTOR (Surface - torrent)",
+      "url": "http://rutor.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "rutor-surface-rutor",
+      "name": "RUTOR (Surface)",
+      "url": "http://rutor.ac/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "rutor-surface-rutor-2",
+      "name": "RUTOR (Surface)",
+      "url": "http://rutor.fr/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "rutor-surface-rutor-3",
+      "name": "RUTOR (Surface)",
+      "url": "http://rutor.gs/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "rutor-surface-rutor-4",
+      "name": "RUTOR (Surface)",
+      "url": "http://rutor.la/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "rutor-surface-rutor-5",
+      "name": "RUTOR (Surface)",
+      "url": "http://rutor.li/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "rutor-surface-rutor-6",
+      "name": "RUTOR (Surface)",
+      "url": "http://rutor.live/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "search-grams-grams64r",
+      "name": "Search Grams",
+      "url": "http://grams64rarzrk7rzdaz2fpb7lehcyi7zrrf5kd6w2uoamp7jw2aq6vyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "searx-z5vawdol",
+      "name": "SearX",
+      "url": "http://z5vawdol25vrmorm4yydmohsd4u6rdoj2sylvoi3e3nqvxkvpqul7bqd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "secret-forum-propaganda-qvwje7ed",
+      "name": "Secret Forum Propaganda",
+      "url": "http://qvwje7edtrfby6pfnm3q7o3lju22mfx3xsjyl3y33l66sbq3qcnlmvad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "sentor-e27slbec",
+      "name": "Sentor",
+      "url": "http://e27slbec2ykiyo26gfuovaehuzsydffbit5nlxid53kigw3pvz6uosqd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "seopirat-seopirat",
+      "name": "Seopirat",
+      "url": "https://seopirat.club/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "shadow-forum-w4ljqtyj",
+      "name": "Shadow Forum",
+      "url": "http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "sinful-sinfulsi",
+      "name": "Sinful",
+      "url": "https://sinfulsite.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "sinister-sinister",
+      "name": "Sinister",
+      "url": "https://sinister.ly/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "skyfraud-bcbm4y7y",
+      "name": "Skyfraud",
+      "url": "http://bcbm4y7yusdxthg3.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "skynetzone-biz-skynetzo",
+      "name": "Skynetzone.biz",
+      "url": "https://skynetzone.biz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "skynetzone-pw-skynetzo",
+      "name": "Skynetzone.pw",
+      "url": "https://skynetzone.pw/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "snow-bin-snowbin4",
+      "name": "Snow Bin",
+      "url": "http://snowbin45znsonv227ypgbuvpqyaoolxpdg3nhhfznahe3exif6z7tyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "snow-search-snowsrch",
+      "name": "Snow Search",
+      "url": "http://snowsrchzbc2xdkmgvimetleohpnnnscnsgwmvneizcb34ywwocahiyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "softxaker-forum",
+      "name": "Softxaker",
+      "url": "http://forum.softxaker.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "spear-spear",
+      "name": "Spear",
+      "url": "https://spear.cx/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "spear-spear4h2",
+      "name": "Spear",
+      "url": "http://spear4h2potiyk43oilufhuq2jqbioyaizcs7xttlyw75s5ykwxpxlid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "spyhackerz-spyhacke",
+      "name": "Spyhackerz",
+      "url": "https://spyhackerz.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "sqli-sqli",
+      "name": "SQLI",
+      "url": "https://sqli.cloud/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "st-market-st-marke",
+      "name": "St Market",
+      "url": "https://st-market.link/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "stealth-stealth5",
+      "name": "Stealth",
+      "url": "http://stealth5wfeiuvmtgd2s3m2nx2bb3ywdo2yiklof77xf6emkwjqo53yd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "stressed-forum-stressed",
+      "name": "Stressed Forum",
+      "url": "https://stressedforums.pw/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "styx-market-styxmark",
+      "name": "Styx Market",
+      "url": "https://styxmarket.vg/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "submarine-no6m4wzd",
+      "name": "Submarine",
+      "url": "http://no6m4wzdexe3auiupv2zwif7rm6qwxcyhslkcnzisxgeiw6pvjsgafad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "superbay-suprbayd",
+      "name": "Superbay",
+      "url": "http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "t1er0ne-jprrin6b",
+      "name": "T1er0ne",
+      "url": "http://jprrin6bqe3flvtpyxkt4zsmzc3u6vvn7ahgtcbul224w3xn4h3gawid.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "t1er0ne-tieronem",
+      "name": "T1er0ne",
+      "url": "http://tieronemkfevyizxcnt355agysp2iemvhon6iyclwrc7yuc7oszgzrid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "the-deep-searches-searchgf",
+      "name": "The Deep Searches",
+      "url": "http://searchgf7gdtauh7bhnbyed4ivxqmuoat3nm6zfrg3ymkq6mtnpye3ad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "the-good-life-thegoodl",
+      "name": "The Good Life",
+      "url": "https://thegoodlife.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "the-hub-thehubwa",
+      "name": "The Hub",
+      "url": "http://thehubwav7canwaq7trm6zl3tqvkf2kwbkgwvwonfssvgvtyrdy4u3yd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "the-java-sea-thejavas",
+      "name": "The Java Sea",
+      "url": "https://thejavasea.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "the-matrix-store-thematri",
+      "name": "The Matrix Store",
+      "url": "https://thematrixstore.at/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "the-matrix-store-thematri-2",
+      "name": "The Matrix Store",
+      "url": "https://thematrixstore.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "the-onions-bag-on62jjko",
+      "name": "The Onions Bag",
+      "url": "http://on62jjkocppf3alrznspngqt4v7emcyxcxz4r5cq5pwnajyshr2u4uqd.onion/onionbag/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "toolbase-toolba",
+      "name": "Toolbase",
+      "url": "https://toolba.se/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "tor66-tor66sew",
+      "name": "Tor66",
+      "url": "http://tor66sewebgixwhcqfnp5inzp5x5uohhdy3kvtnyfxc2e5mxiuh34iid.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "torbook-torbookp",
+      "name": "TorBook",
+      "url": "http://torbookp6ougjm42lzt4gzki3ozprktiekhqydwavp26d5m3ewjr3fad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "torch-torchqsx",
+      "name": "Torch",
+      "url": "http://torchqsxkllrj2eqaitp5xvcgfeg3g5dr3hr2wnuvnj76bbxkxfiwxqd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "torch-search-xmh57jrk",
+      "name": "Torch Search",
+      "url": "http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "torchlinks-torchlu7",
+      "name": "TorchLinks",
+      "url": "http://torchlu7soq4akgqojbby4fgfwsxyppjdlzry2qtn7lbghfalxurbjad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "tordex-tordexu7",
+      "name": "Tordex",
+      "url": "http://tordexu73joywapk2txdr54jed4imqledpcvcuf75qsas2gwdgksvnyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "torgle-iy3544gm",
+      "name": "Torgle",
+      "url": "http://iy3544gmoeclh5de6gez2256v6pjh4omhpqdh2wpeeppjtvqmjhkfwad.onion/torgle/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "torland-torlgu6z",
+      "name": "TorLanD",
+      "url": "http://torlgu6zhhtwe73fdu76uiswgnkfvukqfujofxjfo7vzoht2rndyhxyd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "tornet-global-search-xcprh4cj",
+      "name": "Tornet Global Search",
+      "url": "http://xcprh4cjas33jnxgs3zhakof6mctilfxigwjcsevdfap7vtyj57lmjad.onion/tgs/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "tornode-e6wzjohn",
+      "name": "Tornode",
+      "url": "http://e6wzjohnxejirqa2sgridvymv2jxhrqdfuyxvoxp3xpqh7kr4kbwpwad.onion/",
+      "kind": "search",
+      "online": false
+    },
+    {
+      "id": "trafa-net-trafa",
+      "name": "Trafa Net",
+      "url": "https://trafa.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "turkhackteam-www",
+      "name": "Turkhackteam",
+      "url": "https://www.turkhackteam.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "umbra-umbra",
+      "name": "Umbra",
+      "url": "https://umbra.by/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "v-h-guru-v-h",
+      "name": "V-H.guru",
+      "url": "https://v-h.guru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "vavilon-vavilon",
+      "name": "Vavilon",
+      "url": "https://vavilon.cc/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "vedenet-vedenet",
+      "name": "Vedenet",
+      "url": "https://vedenet.online/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "venus-venusose",
+      "name": "Venus",
+      "url": "http://venusoseaqnafjvzfmrcpcq6g47rhd7sa6nmzvaa4bj5rp6nm5jl7gad.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "verified-dark-verified",
+      "name": "VERIFIED (Dark)",
+      "url": "http://verified3vr2kdbnza6c3e5ak4z5xmtti4hx36dfg3kbi6pwekztvsqd.onion/index.php",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "verified-deep-ver",
+      "name": "VERIFIED (Deep)",
+      "url": "https://ver.sc/index.php",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "veryleaks-veryleak",
+      "name": "Veryleaks",
+      "url": "https://veryleaks.cz/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "visitor-uzowkytj",
+      "name": "VisiTOR",
+      "url": "http://uzowkytjk4da724giztttfly4rugfnbqkexecotfp5wjc2uhpykrpryd.onion/search/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "vlmi-vlmi",
+      "name": "VLMI",
+      "url": "https://vlmi.ws/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "voided-voided",
+      "name": "Voided",
+      "url": "https://voided.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "vormweb-volkancf",
+      "name": "VormWeb",
+      "url": "http://volkancfgpi4c7ghph6id2t7vcntenuly66qjt6oedwtjmyj4tkk5oqd.onion/",
+      "kind": "search",
+      "online": true
+    },
+    {
+      "id": "vsemmoney-vsemmone",
+      "name": "Vsemmoney",
+      "url": "https://vsemmoney.com/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "warriors-warriors",
+      "name": "Warriors",
+      "url": "https://warriors.to/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "wwhclub-wwh-club",
+      "name": "Wwhclub",
+      "url": "https://wwh-club.io/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xforums-xforums",
+      "name": "Xforums",
+      "url": "https://xforums.st/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xreactor-xreactor",
+      "name": "Xreactor",
+      "url": "https://xreactor.org/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xss-dark-xssac4uq",
+      "name": "XSS (Dark)",
+      "url": "http://xssac4uqtauxumkktnp3knz2ag7qcb3efmb66mokjg5fcqhzvilgwfid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xss-dark-xssforum",
+      "name": "XSS (Dark)",
+      "url": "http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xss-dark-xssforum-2",
+      "name": "XSS (Dark)",
+      "url": "http://xssforum7mmh3n56inuf2h73hvhnzobi7h2ytb3gvklrfqm7ut3xdnyd.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xss-deep-xss",
+      "name": "XSS (Deep)",
+      "url": "https://xss.ac/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xss-deep-xss-2",
+      "name": "XSS (Deep)",
+      "url": "https://xss.is/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "xss-deep-xss-3",
+      "name": "XSS (Deep)",
+      "url": "https://xss.pro/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xssf-dark-xssfnet2",
+      "name": "XSSF (Dark)",
+      "url": "https://xssfnet2env25nv16wnqn3vik4igq3igq3igq767igdik6jsad.onion/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "xssf-dark-xssfnet2-2",
+      "name": "XSSF (Dark)",
+      "url": "http://xssfnet2env65wnrlixkn4io3gzukirz7w767gdilk64iq6dg33jwsad.onion/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xssf-deep-xssf",
+      "name": "XSSF (Deep)",
+      "url": "https://xssf.net/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xssf-deep-xssf-2",
+      "name": "XSSF (Deep)",
+      "url": "https://xssf.is/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "xssf-deep-xssf-3",
+      "name": "XSSF (Deep)",
+      "url": "https://xssf.ru/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "youhack-youhack",
+      "name": "Youhack",
+      "url": "https://youhack.xyz/",
+      "kind": "forum",
+      "online": true
+    },
+    {
+      "id": "zdl-zdl",
+      "name": "ZDL",
+      "url": "https://zdl.pw/",
+      "kind": "forum",
+      "online": false
+    },
+    {
+      "id": "zismo-zismo",
+      "name": "Zismo",
+      "url": "https://zismo.biz/",
+      "kind": "forum",
+      "online": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+---
+import IndexedPage from './IndexedPage.astro';
+import IntelFilterBar from './IntelFilterBar.astro';
+import IntelNote from './IntelNote.astro';
+import IntelRow from './IntelRow.astro';
+import { groupsByLetter, ransomware } from '../lib/intel';
+import { LOCATION_LABEL, UI } from '../lib/i18n';
+import type { Lang } from '../schemas/catalog';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = UI[lang];
+const sections = groupsByLetter(ransomware);
+const total = ransomware.groups.length;
+const sectionId = (letter: string) => (letter === '#' ? 'num' : letter.toLowerCase());
+---
+
+<IndexedPage
+  lang={lang}
+  route="ransomware"
+  title={t.ransomwareTitle}
+  description={t.ransomwareDescription(total)}
+  h1={t.ransomwareH1}
+  indexLabel={t.groups}
+  index={sections.map((s) => ({
+    id: sectionId(s.letter),
+    label: s.letter,
+    count: s.groups.length,
+  }))}
+  counts={{
+    one: t.groupCount(1),
+    many: t.groupCount(2).replace('2', '{n}'),
+    zero: t.groupCount(0),
+  }}
+  emptyText={t.emptyIntel}
+  compact
+>
+  <Fragment slot="intro">
+    <p>{t.ransomwareIntro}</p>
+    <IntelNote
+      lang={lang}
+      checkedOn={ransomware.checkedOn}
+      source={ransomware.source}
+      data="/data/ransomware.json"
+    />
+  </Fragment>
+  <IntelFilterBar
+    slot="filters"
+    label={t.ransomwareH1}
+    countText={t.groupCount(total)}
+    lang={lang}
+  />
+  {sections.map((s) => (
+    <section class="letter" id={sectionId(s.letter)} aria-label={s.letter} data-entry>
+      <h2>{s.letter}</h2>
+      <ul>
+        {s.groups.map((g) => (
+          <IntelRow
+            name={g.name}
+            profile={g.profile}
+            adversary
+            addresses={g.locations.map((l) => ({
+              url: l.url,
+              online: l.online,
+              kind: LOCATION_LABEL[lang][l.type],
+            }))}
+            lang={lang}
+          />
+        ))}
+      </ul>
+    </section>
+  ))}
+</IndexedPage>
+
+<script>
+  import { mountIntelPage } from '../scripts/intel-page';
+  mountIntelPage();
+</script>
+
+<style>
+  .letter {
+    padding-top: var(--space-6);
+  }
+
+  .letter[hidden] {
+    display: none;
+  }
+
+  h2 {
+    font-size: var(--type-h2);
+    font-weight: var(--weight-display);
+  }
+
+  ul {
+    margin: var(--space-3) 0 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--rule);
+  }
+</style>

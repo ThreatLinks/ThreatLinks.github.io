@@ -1,0 +1,42 @@
+name: Suggest a link
+description: A CTI or OSINT tool that should be in the catalog.
+title: 'Suggest: '
+labels: [suggestion]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL (https)
+    validations:
+      required: true
+  - type: dropdown
+    id: discipline
+    attributes:
+      label: Discipline
+      options:
+        [RANSOM, TOR, IOC, MALWARE, SCAN, VULN, TTP, LEAK, SOCMINT, DORK, FININT, FEED, REPORT, TIP]
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost
+      options: [free, freemium, paid]
+    validations:
+      required: true
+  - type: dropdown
+    id: account
+    attributes:
+      label: Does the useful part need an account?
+      options: ['no', 'yes']
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it is for, in one or two sentences
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Leak site and forum addresses are not added by hand; they come from ransomware.live and deepdarkCTI. Sponsored entries are not accepted.

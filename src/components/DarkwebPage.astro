@@ -1,0 +1,90 @@
+---
+import IndexedPage from './IndexedPage.astro';
+import IntelFilterBar from './IntelFilterBar.astro';
+import IntelNote from './IntelNote.astro';
+import IntelRow from './IntelRow.astro';
+import SectionHead from './SectionHead.astro';
+import { darkweb, darkwebOf } from '../lib/intel';
+import { KIND_SUMMARY, KIND_TITLE, UI } from '../lib/i18n';
+import { DARKWEB_KINDS } from '../schemas/intel';
+import type { Lang } from '../schemas/catalog';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = UI[lang];
+const CODE = { forum: 'FORUM', search: 'SEARCH' } as const;
+const sections = DARKWEB_KINDS.map((kind) => ({ kind, sites: darkwebOf(kind) }));
+const total = darkweb.sites.length;
+---
+
+<IndexedPage
+  lang={lang}
+  route="darkweb"
+  title={t.darkwebTitle}
+  description={t.darkwebDescription(total)}
+  h1={t.darkwebH1}
+  indexLabel={t.sections}
+  index={sections.map((s) => ({ id: s.kind, label: CODE[s.kind], count: s.sites.length }))}
+  counts={{
+    one: t.siteCount(1),
+    many: t.siteCount(2).replace('2', '{n}'),
+    zero: t.siteCount(0),
+  }}
+  emptyText={t.emptyIntel}
+>
+  <Fragment slot="intro">
+    <p>{t.darkwebIntro}</p>
+    <IntelNote
+      lang={lang}
+      checkedOn={darkweb.checkedOn}
+      source={darkweb.source}
+      data="/data/darkweb.json"
+    />
+  </Fragment>
+  <IntelFilterBar slot="filters" label={t.darkwebH1} countText={t.siteCount(total)} lang={lang} />
+  {sections.map((s) => (
+    <section class="kind" id={s.kind} aria-labelledby={`h-${s.kind}`} data-entry>
+      <SectionHead
+        id={s.kind}
+        code={CODE[s.kind]}
+        title={KIND_TITLE[lang][s.kind]}
+        summary={KIND_SUMMARY[lang][s.kind]}
+      />
+      <ul>
+        {s.sites.map((site) => (
+          <IntelRow
+            name={site.name}
+            adversary={s.kind === 'forum'}
+            addresses={[{ url: site.url, online: site.online }]}
+            lang={lang}
+          />
+        ))}
+      </ul>
+    </section>
+  ))}
+</IndexedPage>
+
+<script>
+  import { mountIntelPage } from '../scripts/intel-page';
+  mountIntelPage();
+</script>
+
+<style>
+  .kind {
+    padding-top: var(--space-7);
+  }
+
+  .kind[hidden] {
+    display: none;
+  }
+
+  ul {
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--rule);
+  }
+</style>

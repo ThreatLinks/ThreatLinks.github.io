@@ -1,0 +1,235 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ROUTES } from '../lib/i18n';
+import { url } from '../lib/paths';
+import type { Lang } from '../schemas/catalog';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+
+interface Section {
+  id: string;
+  title: string;
+  body: string[];
+  list?: string[];
+}
+
+const T = {
+  pt: {
+    title: 'Guia de OPSEC para pesquisa na dark web | ThreatLinks',
+    description:
+      'Como visitar sites de vazamento de ransomware e fóruns criminosos sem se expor nem expor a sua organização: autorização, ambiente isolado, identidade, coleta e compartilhamento.',
+    h1: 'OPSEC antes de abrir um endereço onion',
+    lead: 'Monitorar sites de vazamento e fóruns é rotina em CTI, mas cada visita deixa rastro e cada arquivo baixado pode ser malware ou dado pessoal de terceiros. Este é o mínimo para fazer isso com segurança.',
+    back: 'Voltar para as ferramentas',
+    sections: [
+      {
+        id: 'autorizacao',
+        title: 'Tenha autorização por escrito',
+        body: [
+          'Combine com a sua organização o que você pode fazer: só observar, criar contas, conversar com atores ou baixar amostras. Cada passo tem risco jurídico diferente, e comprar dados ou acessos vazados pode ser crime mesmo com boa intenção.',
+          'No Brasil, a invasão de dispositivo é crime pela Lei 12.737/2012, e dados pessoais vazados continuam protegidos pela LGPD (Lei 13.709/2018). Em caso de dúvida, fale com o jurídico antes, não depois.',
+        ],
+      },
+      {
+        id: 'ambiente',
+        title: 'Use um ambiente isolado e descartável',
+        body: [
+          'Nunca visite pela máquina do trabalho nem pela sua máquina pessoal. Use uma máquina virtual com snapshot limpo, que você restaura ao fim de cada sessão.',
+        ],
+        list: [
+          'Whonix ou Tails para pesquisa contínua; Tor Browser dentro de uma VM para visitas pontuais.',
+          'No Tor Browser, use o nível de segurança "Safest", que desliga JavaScript.',
+          'Desligue pastas compartilhadas, área de transferência compartilhada e arrastar e soltar entre a VM e o host.',
+          'Não maximize a janela do Tor Browser; o tamanho da tela ajuda a identificar você.',
+        ],
+      },
+      {
+        id: 'identidade',
+        title: 'Separe a identidade de pesquisa',
+        body: [
+          'Contas em fóruns usam personas próprias, sem ligação com você ou com a empresa: e-mail, apelido, senha e chave PGP novos para cada uma.',
+        ],
+        list: [
+          'Não reuse apelidos de outros sites; ferramentas como o WhatsMyName ligam contas pelo nome.',
+          'Mantenha idioma, fuso horário e horários de acesso coerentes com a persona.',
+          'Anote as personas num cofre de senhas da equipe, não em arquivo solto.',
+        ],
+      },
+      {
+        id: 'coleta',
+        title: 'Colete sem se contaminar',
+        body: [
+          'Arquivos de vazamento trazem malware com frequência e quase sempre trazem dados pessoais de vítimas. Baixe só se a coleta estiver autorizada, só dentro da VM e nunca abra documentos fora dela.',
+        ],
+        list: [
+          'Registre data e hora em UTC, o endereço exato e um hash de cada arquivo coletado.',
+          'Faça capturas de tela para a evidência; para páginas da web comum, salve também no archive.today.',
+          'Confira endereços em mais de um rastreador. Clones de sites onion existem para roubar credenciais e pagamentos.',
+        ],
+      },
+      {
+        id: 'compartilhar',
+        title: 'Compartilhe com cuidado',
+        body: [
+          'Em relatórios e chats, escreva indicadores desarmados (hxxp, [.]) para ninguém abrir por engano, como fazem as páginas deste site. Marque o material com o TLP adequado.',
+          'Não republique dados pessoais das vítimas. Para avisar uma empresa citada num site de vazamento, use o CSIRT dela ou o CERT.br.',
+        ],
+      },
+    ] satisfies Section[],
+  },
+  en: {
+    title: 'OPSEC guide for dark web research | ThreatLinks',
+    description:
+      'How to visit ransomware leak sites and criminal forums without exposing yourself or your organization: authorization, isolated environment, identity, collection and sharing.',
+    h1: 'OPSEC before you open an onion address',
+    lead: 'Monitoring leak sites and forums is routine in CTI, but every visit leaves a trace and every downloaded file may be malware or other people’s personal data. This is the minimum for doing it safely.',
+    back: 'Back to the tools',
+    sections: [
+      {
+        id: 'authorization',
+        title: 'Get written authorization',
+        body: [
+          'Agree with your organization on what you may do: only observe, create accounts, talk to actors or download samples. Each step carries a different legal risk, and buying leaked data or access can be a crime even with good intentions.',
+          'Laws differ by country, and leaked personal data is usually still protected by privacy law. When in doubt, talk to legal before, not after.',
+        ],
+      },
+      {
+        id: 'environment',
+        title: 'Use an isolated, disposable environment',
+        body: [
+          'Never visit from your work machine or your personal machine. Use a virtual machine with a clean snapshot that you restore at the end of each session.',
+        ],
+        list: [
+          'Whonix or Tails for ongoing research; Tor Browser inside a VM for one-off visits.',
+          'In Tor Browser, use the "Safest" security level, which turns off JavaScript.',
+          'Turn off shared folders, shared clipboard and drag and drop between the VM and the host.',
+          'Do not maximize the Tor Browser window; screen size helps identify you.',
+        ],
+      },
+      {
+        id: 'identity',
+        title: 'Keep the research identity separate',
+        body: [
+          'Forum accounts use their own personas, with no link to you or the company: a new email, handle, password and PGP key for each one.',
+        ],
+        list: [
+          'Do not reuse handles from other sites; tools like WhatsMyName link accounts by name.',
+          'Keep language, time zone and access hours consistent with the persona.',
+          'Record personas in a team password vault, not in a loose file.',
+        ],
+      },
+      {
+        id: 'collection',
+        title: 'Collect without contaminating yourself',
+        body: [
+          'Leak archives often carry malware and almost always carry victims’ personal data. Download only if collection is authorized, only inside the VM, and never open documents outside it.',
+        ],
+        list: [
+          'Record the date and time in UTC, the exact address and a hash of every file you collect.',
+          'Take screenshots for evidence; for clear web pages, also save them to archive.today.',
+          'Check addresses against more than one tracker. Clones of onion sites exist to steal credentials and payments.',
+        ],
+      },
+      {
+        id: 'sharing',
+        title: 'Share with care',
+        body: [
+          'In reports and chats, write indicators defanged (hxxp, [.]) so nobody opens them by accident, as this site’s pages do. Mark the material with the right TLP.',
+          'Do not republish victims’ personal data. To warn a company named on a leak site, go through its CSIRT or your national CERT.',
+        ],
+      },
+    ] satisfies Section[],
+  },
+}[lang];
+---
+
+<BaseLayout title={T.title} description={T.description} lang={lang} route="opsec">
+  <article class="wrap prose">
+    <h1>{T.h1}</h1>
+    <p class="lead">{T.lead}</p>
+
+    {T.sections.map((s: Section, i: number) => (
+      <section id={s.id} aria-labelledby={`h-${s.id}`}>
+        <h2 id={`h-${s.id}`}>
+          <span class="step">{i + 1}.</span> {s.title}
+        </h2>
+        {s.body.map((p) => (
+          <p>{p}</p>
+        ))}
+        {s.list && (
+          <ul>
+            {s.list.map((li) => (
+              <li>{li}</li>
+            ))}
+          </ul>
+        )}
+      </section>
+    ))}
+
+    <p class="back">
+      <a href={url(ROUTES.home[lang])}>{T.back}</a>
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--space-6));
+    padding-block: var(--space-7) 0;
+    font-size: var(--type-prose);
+    line-height: 1.65;
+  }
+
+  h1 {
+    font-weight: var(--weight-display);
+    font-size: var(--type-h1);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  .lead {
+    margin-top: var(--space-5);
+    font-size: var(--type-h3);
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+
+  section {
+    margin-top: var(--space-7);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--rule);
+  }
+
+  h2 {
+    margin-bottom: var(--space-3);
+    font-weight: var(--weight-display);
+    font-size: var(--type-h2);
+    line-height: 1.25;
+  }
+
+  .step {
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+
+  p + p {
+    margin-top: var(--space-4);
+  }
+
+  ul {
+    margin: var(--space-4) 0 0;
+    padding-inline-start: var(--space-5);
+  }
+
+  li + li {
+    margin-top: var(--space-2);
+  }
+
+  .back {
+    margin-top: var(--space-7);
+  }
+</style>

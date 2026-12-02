@@ -1,0 +1,40 @@
+---
+/**
+ * A section heading set like a portion marking in an intelligence report: the discipline code in
+ * parentheses, then the plain-language title and a one-line scope note.
+ */
+interface Props {
+  id: string;
+  code: string;
+  title: string;
+  summary: string;
+}
+
+const { id, code, title, summary } = Astro.props;
+---
+
+<header class="head">
+  <h2 id={`h-${id}`}>
+    <span class="marking">({code})</span> <span class="title">{title}</span>
+  </h2>
+  <p>{summary}</p>
+</header>
+
+<style>
+  h2 {
+    font-size: var(--type-h2);
+    font-weight: var(--weight-display);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  .marking {
+    color: var(--ink-2);
+  }
+
+  p {
+    margin-top: var(--space-2);
+    max-width: var(--measure);
+    color: var(--ink-2);
+  }
+</style>

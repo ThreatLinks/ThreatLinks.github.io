@@ -1,0 +1,61 @@
+---
+import { COSTS, INPUTS, type Lang } from '../schemas/catalog';
+import { COST_LABEL, INPUT_LABEL, UI } from '../lib/i18n';
+
+interface Props {
+  total: number;
+  lang: Lang;
+}
+
+const { total, lang } = Astro.props;
+const t = UI[lang];
+---
+
+<form class="filters" role="search" aria-label={t.filtersLabel} data-filters>
+  <fieldset class="wide">
+    <legend>{t.input}</legend>
+    <div class="options">
+      <label>
+        <input type="radio" name="tenho" value="" checked />
+        <span>{t.all}</span>
+      </label>
+      {INPUTS.map((value) => (
+        <label>
+          <input type="radio" name="tenho" value={value} />
+          <span>{INPUT_LABEL[lang][value]}</span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>{t.cost}</legend>
+    <div class="options">
+      <label>
+        <input type="radio" name="custo" value="" checked />
+        <span>{t.all}</span>
+      </label>
+      {COSTS.map((value) => (
+        <label>
+          <input type="radio" name="custo" value={value} />
+          <span>{COST_LABEL[lang][value]}</span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>{t.access}</legend>
+    <div class="options">
+      <label>
+        <input type="checkbox" name="conta" value="nao" />
+        <span>{t.noAccount}</span>
+      </label>
+    </div>
+  </fieldset>
+  <label class="query">
+    <span class="sr-only">{t.query}</span>
+    <input type="search" name="q" placeholder={t.query} autocomplete="off" spellcheck="false" />
+  </label>
+  <p class="count" aria-live="polite" data-count>
+    {t.count(total)}
+  </p>
+</form>

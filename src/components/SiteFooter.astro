@@ -1,0 +1,123 @@
+---
+import BrandMark from './BrandMark.astro';
+import { url } from '../lib/paths';
+import { LANG_NAME, REPO_URL, ROUTES, UI } from '../lib/i18n';
+import { LANGS, type Lang } from '../schemas/catalog';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = UI[lang];
+---
+
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <BrandMark href={url(ROUTES.home[lang])} />
+      <p>{t.footerAbout}</p>
+    </div>
+    <nav aria-label={t.footerSite}>
+      <h2>{t.footerSite}</h2>
+      <ul>
+        <li>
+          <a href={url(ROUTES.home[lang])}>{t.navTools}</a>
+        </li>
+        <li>
+          <a href={url(ROUTES.ransomware[lang])}>{t.navRansomware}</a>
+        </li>
+        <li>
+          <a href={url(ROUTES.darkweb[lang])}>{t.navDarkweb}</a>
+        </li>
+        <li>
+          <a href={url(ROUTES.opsec[lang])}>{t.navOpsec}</a>
+        </li>
+        {LANGS.filter((l) => l !== lang).map((l) => (
+          <li>
+            <a href={url(ROUTES.home[l])} hreflang={l} lang={l}>
+              {LANG_NAME[l]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <nav aria-label={t.footerProject}>
+      <h2>{t.footerProject}</h2>
+      <ul>
+        <li>
+          <a href={REPO_URL}>{t.footerCode}</a>
+        </li>
+        <li>
+          <a href={`${REPO_URL}/issues/new?template=suggest-link.yml`}>{t.footerSuggest}</a>
+        </li>
+        <li>
+          <a href={`${REPO_URL}/issues/new?template=broken-link.yml`}>{t.footerReport}</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="note">
+      <p>{t.footerNote}</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: var(--space-8);
+    border-top: 1px solid var(--rule);
+    font-size: var(--type-data);
+    color: var(--ink-2);
+  }
+
+  .grid {
+    display: grid;
+    gap: var(--space-6);
+    padding-block: var(--space-7) var(--space-6);
+  }
+
+  .about p {
+    margin-top: var(--space-2);
+    max-width: 32ch;
+  }
+
+  h2 {
+    margin-bottom: var(--space-3);
+    font-size: var(--type-data);
+    font-weight: var(--weight-strong);
+    color: var(--ink);
+  }
+
+  ul {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  ul a {
+    text-decoration: none;
+  }
+
+  ul a:hover {
+    text-decoration: underline;
+  }
+
+  .note {
+    grid-column: 1 / -1;
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--rule);
+    font-size: var(--type-label);
+  }
+
+  .note p {
+    max-width: var(--measure);
+  }
+
+  @media (min-width: 48rem) {
+    .grid {
+      grid-template-columns: 2fr 1fr 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,22 @@
+The ThreatLinks content is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+This covers the curated catalog in data/catalog.json (category and resource
+descriptions, costs and groupings), the text of the OPSEC guide, and the
+interface copy in src/lib/i18n.ts.
+
+You may share and adapt it for any purpose, including commercially, as long as
+you give appropriate credit to ThreatLinks, link to the license, and indicate
+if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not covered by this license or by LICENSE:
+
+- data/ransomware.json, a snapshot of addresses and availability taken from
+  ransomware.live (https://www.ransomware.live/), credited on the page.
+- data/darkweb.json, a snapshot of names, addresses and status taken from
+  deepdarkCTI (https://github.com/fastfire/deepdarkCTI, GPL-3.0), credited on
+  the page.
+- The icons in public/, and the names, logos and content of the third-party
+  sites the catalog links to, which belong to their owners.

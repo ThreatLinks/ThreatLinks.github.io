@@ -1,0 +1,120 @@
+---
+import type { Lang } from '../schemas/catalog';
+import { defang } from '../lib/intel-filter';
+import { UI } from '../lib/i18n';
+
+interface Props {
+  url: string;
+  online: boolean;
+  /** Whose address it is, for the copy button's accessible name. */
+  owner: string;
+  /** What the address is for (leak site, negotiation), when a row has several. */
+  kind?: string | undefined;
+  lang: Lang;
+}
+
+const { url, online, owner, kind, lang } = Astro.props;
+const t = UI[lang];
+---
+
+<div class:list={['address', { 'has-kind': kind }]}>
+  {kind && <span class="kind">{kind}</span>}
+  <code translate="no">{defang(url)}</code>
+  <span class:list={['status', { up: online }]}>{online ? t.online : t.offline}</span>
+  <button type="button" data-copy={url} aria-label={t.copyLabel(owner)}>
+    {t.copy}
+  </button>
+</div>
+
+<style>
+  .address {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas: 'addr status copy';
+    align-items: center;
+    gap: var(--space-1) var(--space-3);
+    font-size: var(--type-data);
+  }
+
+  .has-kind {
+    grid-template-areas:
+      'kind kind kind'
+      'addr status copy';
+  }
+
+  .kind {
+    grid-area: kind;
+    font-size: var(--type-label);
+    color: var(--ink-2);
+  }
+
+  code {
+    grid-area: addr;
+    font-family: var(--font-addr);
+    font-size: var(--type-label);
+    overflow-wrap: anywhere;
+    user-select: all;
+  }
+
+  .status {
+    grid-area: status;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+
+  .status::before {
+    content: '';
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    border: 1px solid var(--rule-strong);
+  }
+
+  .status.up {
+    color: var(--ink);
+  }
+
+  .status.up::before {
+    background: var(--up);
+    border-color: var(--up);
+  }
+
+  button {
+    grid-area: copy;
+    min-width: 5.5rem;
+    padding: var(--space-1) var(--space-3);
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: var(--type-label);
+    cursor: pointer;
+    transition:
+      border-color var(--duration-ui) var(--ease-out),
+      background-color var(--duration-ui) var(--ease-out);
+  }
+
+  button:hover {
+    border-color: var(--ink);
+  }
+
+  button[data-done] {
+    background: var(--signal);
+    border-color: var(--signal);
+    color: var(--on-signal);
+  }
+
+  @media (min-width: 48rem) {
+    .address {
+      grid-template-columns: minmax(0, 1fr) 5rem auto;
+    }
+    .has-kind {
+      grid-template-columns: 6rem minmax(0, 1fr) 5rem auto;
+      grid-template-areas: 'kind addr status copy';
+    }
+  }
+</style>

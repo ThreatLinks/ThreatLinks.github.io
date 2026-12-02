@@ -1,0 +1,54 @@
+---
+import type { Lang } from '../schemas/catalog';
+import { ROUTES, UI } from '../lib/i18n';
+import { url } from '../lib/paths';
+
+interface Props {
+  lang: Lang;
+  checkedOn: string;
+  source: { label: string; href: string };
+  /** Path of the JSON export of this list. */
+  data: string;
+}
+
+const { lang, checkedOn, source, data } = Astro.props;
+const t = UI[lang];
+const date = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-US', {
+  dateStyle: 'long',
+  timeZone: 'UTC',
+}).format(new Date(checkedOn));
+const [before, after] = t.checked(date, '\u0000').split('\u0000');
+---
+
+<div class="note" role="note" data-copied-label={t.copied}>
+  <p>
+    {t.warn} <a href={url(ROUTES.opsec[lang])}>{t.navOpsec}</a>.
+  </p>
+  <p>
+    {before}
+    <a href={source.href} rel="noopener noreferrer">
+      {source.label}
+    </a>
+    {after} {t.export}: <a href={url(data)}>JSON</a>.
+  </p>
+</div>
+
+<style>
+  .note {
+    display: grid;
+    gap: var(--space-2);
+    margin-top: var(--space-5);
+    max-width: var(--measure);
+    padding: var(--space-3) var(--space-4);
+    background: var(--wash);
+    border-radius: var(--radius-control);
+    font-size: var(--type-data);
+  }
+
+  /* The page intro styles its paragraphs as lead text; the note stays at data size. */
+  .note p {
+    margin: 0;
+    font-size: inherit;
+    color: var(--ink);
+  }
+</style>
