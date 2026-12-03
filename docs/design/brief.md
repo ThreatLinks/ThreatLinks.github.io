@@ -12,27 +12,34 @@ Modos: **Operate** nas três listas, **Read** no guia de OPSEC. Nada vende.
 
 ## Plano
 
-Cores (OKLCH, temas compostos separadamente), tiradas da logo: o tema escuro usa o quase preto dela (`#121312`); o claro, papel frio e tinta grafite. O teal da logo (`--signal`) tem uma só função: ação, foco e item atual. O verde da logo (`--brand-green`) só aparece na marca. O verde de "no ar" é outro tom e sempre vem com texto. O símbolo é traço claro feito para fundo escuro; no tema claro ele é escurecido por filtro (`--symbol-filter`).
+Referências estudadas (prints em 2 de dezembro de 2026): farol.build (um conceito, uma cor tirada dele, título leve e grande), rauno.me (um único objeto como assinatura), thedfirreport.com (título leve, linha de conexão) e streia.com.br (compromisso total com o conceito). Ficou o método, não a aparência.
 
-Tipos: a fonte do sistema para interface e dados (zero download). IBM Plex Mono só para endereços, porque separa 0/O e 1/l numa string de 56 caracteres que o analista vai conferir. Escala de cerca de 1,2.
+Conceito: **Anúbis acorrentado**, da logo. O guardião da passagem para o submundo, que é a dark web; a corrente é o "Links" do nome. Tudo o que se escolhe na interface é um elo.
+
+Cores (OKLCH), tiradas da logo: o escuro é o padrão e usa o quase preto dela (`#121312`); o claro é opção persistida, para luz do dia e impressão. O teal (`--signal`) tem uma só função: ação, foco, seleção e seção atual. O verde (`--brand-green`) só aparece na marca. O verde de "no ar" é outro tom e sempre vem com texto. O símbolo é traço claro feito para fundo escuro; no tema claro ele é escurecido por filtro (`--symbol-filter`).
+
+Tipos: Lexend em peso 300 para títulos e 500 para nomes e marca, por ser a sans geométrica mais próxima do logotipo. Fonte do sistema para interface e dados. IBM Plex Mono só para endereços, porque separa 0/O e 1/l numa string de 56 caracteres.
 
 ```
-ThreatLinks                       Ferramentas  Ransomware  Dark web  OPSEC | English  ◐
-Links para inteligência de ameaças e OSINT
-Parágrafo curto
-Custo [Todos Grátis Freemium Pago]  Acesso [Sem cadastro]  [Filtrar…]   122 ferramentas
-RANSOM   7 │ (RANSOM) Ransomware
-TOR      7 │ Quem está extorquindo quem…
-IOC     17 │ ─────────────────────────────────────────────────────────
-…          │ ransomware.live        Rastreador   Sem cadastro   Freemium
+[símbolo] ThreatLinks              Ferramentas  Ransomware  Dark web  OPSEC | English  ◐
+Links para inteligência                                    ┌──────────────┐
+de ameaças e OSINT            (Lexend 300, 60 px)          │   Anúbis     │
+Parágrafo curto                                            │  acorrentado │
+Tenho um (Todos)(IP)(Domínio)(URL)(Hash)…   ← elos ovais   └──────────────┘
+Custo (Todos)(Grátis)(Freemium)(Pago)  Acesso (Sem cadastro)  (Filtrar… /)  136 ferramentas
+ 0 RANSOM  8 │ (RANSOM) Ransomware
+ ┃           │ ─────────────────────────────────────────────────────────
+ 0 TOR     7 │ ransomware.live        Rastreador   Sem cadastro   Freemium
+ ┃           │
+ ◉ IOC    17 │   ← o elo da seção lida acende em teal
 ```
 
-Assinatura: cada seção é uma marcação de parágrafo de relatório, `(FININT) Criptomoedas`, e o índice lateral lista os códigos. Nas páginas de ransomware e dark web, os endereços aparecem desarmados como num relatório, com botão de copiar e uma escala de exposição de três células: Aberto, Cautela, Isolar.
+Assinatura: a corrente. No desktop, o índice lateral é uma corrente vertical (elo oval de pé, elo de perfil entre eles) e o elo da seção em leitura acende. Filtros, busca e botões de copiar são ovais. O Anúbis grande aparece uma vez, na abertura das ferramentas. Nas páginas de ransomware e dark web, os endereços aparecem desarmados como num relatório, com escala de exposição de três células: Aberto, Cautela, Isolar.
 
-Raio de 3 px só em controles; sem sombras; separação por réguas de 1 px.
+Sem sombras; separação por réguas de 1 px; traço de 1,5 px nos elos, como o traço da logo.
 
 ## Ataque ao plano
 
-- Um prompt parecido para outro produto daria a mesma coisa? As marcações de disciplina, o desarme de endereços e a escala de exposição só fazem sentido em CTI.
-- O escuro quase preto com teal fica perto do clichê de "terminal hacker"; vale porque vem da marca, e o teal é dessaturado e restrito a ação. Evitado: verde ácido, monoespaçada como fantasia (ela só aparece em endereços), cards com ícone, rótulos em caixa alta espaçada.
-- Mudou na revisão: o nome do grupo deixou de linkar para o site de vazamento e passou a linkar para o perfil no rastreador; endereço adversário nunca é clicável.
+- Um prompt parecido para outro produto daria a mesma coisa? A corrente só faz sentido num site chamado ThreatLinks com essa logo; as marcações de disciplina e o desarme de endereços só fazem sentido em CTI.
+- O escuro quase preto com teal fica perto do clichê de "terminal hacker"; vale porque vem da marca. O teal é dessaturado e restrito a estado, e não há monoespaçada fora dos endereços.
+- Mudou na revisão: a primeira versão herdava a estrutura do englishmap (fonte do sistema em negrito, fichas quadradas, índice de texto) e não tinha identidade própria. O nome do grupo leva ao perfil no rastreador; endereço adversário nunca é clicável.

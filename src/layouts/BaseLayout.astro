@@ -42,8 +42,7 @@ const alternates = route
     )}
     <link rel="icon" href={url('/favicon.png')} type="image/png" />
     <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
-    <meta name="theme-color" content="#f9fafa" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121312" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#121312" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content={OG_LOCALE[lang]} />
@@ -60,7 +59,7 @@ const alternates = route
     <script is:inline>
       try {
         const t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+        if (t === 'light') document.documentElement.dataset.theme = t;
       } catch {}
     </script>
   </head>

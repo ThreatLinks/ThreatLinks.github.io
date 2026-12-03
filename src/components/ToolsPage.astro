@@ -46,6 +46,15 @@ const checked = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-US', {
     {t.toolsChecked(checked)} {t.export}: <a href={url('/data/catalog.json')}>JSON</a>,{' '}
     <a href={url('/data/catalog.csv')}>CSV</a>.
   </p>
+  <img
+    slot="art"
+    class="anubis"
+    src={url('/anubis.webp')}
+    alt=""
+    width="480"
+    height="480"
+    fetchpriority="high"
+  />
   <FilterBar slot="filters" total={total} lang={lang} />
   {entries.map((e) => (
     <CategoryEntry {...e} lang={lang} />
@@ -91,3 +100,19 @@ const checked = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-US', {
     },
   });
 </script>
+
+<style>
+  /* The brand's one large object: Anubis in chains, the guardian at the threshold. */
+  .anubis {
+    display: none;
+    width: 100%;
+    height: auto;
+    filter: var(--symbol-filter);
+  }
+
+  @media (min-width: 64rem) {
+    .anubis {
+      display: block;
+    }
+  }
+</style>

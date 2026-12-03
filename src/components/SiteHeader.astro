@@ -62,10 +62,10 @@ const other = LANGS.filter((l) => l !== lang);
   const btn = document.querySelector<HTMLButtonElement>('.theme');
   btn?.addEventListener('click', () => {
     const root = document.documentElement;
-    const current =
-      root.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    const next = current === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = next;
+    // Dark is the default; light is an opt-in kept in localStorage.
+    const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    if (next === 'light') root.dataset.theme = 'light';
+    else delete root.dataset.theme;
     try {
       localStorage.setItem('theme', next);
     } catch {
