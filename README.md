@@ -16,7 +16,7 @@ The site is available in Brazilian Portuguese (`/`) and English (`/en/`). It is 
 
 ## Features
 
-- 136 hand-picked tools in 14 disciplines, each with its format, cost (free, freemium or paid) and whether it needs an account.
+- 242 hand-picked tools in 19 disciplines, each with its format, the kinds of indicator it accepts and whether it needs an account. Paid tools are tagged.
 - Start from what you have: pick IP, domain, URL, hash, file, email, username, phone, wallet or CVE and see only the tools that accept it. Filters by indicator, cost, access and text are kept in the URL, and `/` jumps to the search box.
 - Every list can be downloaded: [`/data/catalog.json`](https://threatlinks.github.io/data/catalog.json), [`/data/catalog.csv`](https://threatlinks.github.io/data/catalog.csv), [`/data/ransomware.json`](https://threatlinks.github.io/data/ransomware.json) and [`/data/darkweb.json`](https://threatlinks.github.io/data/darkweb.json).
 - Ransomware group sites: leak sites, negotiation portals and file servers for 163 groups, with up or down status, from [ransomware.live](https://www.ransomware.live/).

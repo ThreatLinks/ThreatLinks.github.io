@@ -3,7 +3,7 @@
 ## Brief
 
 1. **Quem e qual tarefa.** Um analista de CTI ou OSINT no meio de uma investigação, que precisa achar rápido a ferramenta certa ou o endereço atual do site de vazamento de um grupo.
-2. **Conteúdo real.** 136 ferramentas em 14 disciplinas (6 a 17 por disciplina), cada uma marcada com os tipos de indicador que aceita; 163 grupos de ransomware com 1 a 10 endereços cada; 416 fóruns e buscadores. Endereços onion v3 têm 56 caracteres antes de `.onion`.
+2. **Conteúdo real.** 242 ferramentas em 19 disciplinas (6 a 26 por disciplina), cada uma marcada com os tipos de indicador que aceita; 163 grupos de ransomware com 1 a 10 endereços cada; 416 fóruns e buscadores. Endereços onion v3 têm 56 caracteres antes de `.onion`.
 3. **Elemento principal.** A linha: nome, o que é e como acessar com segurança.
 4. **Mundo do assunto.** O relatório de inteligência: marcações de seção como `(U//FOUO)` e indicadores desarmados (`hxxp`, `[.]`). A marca é Anúbis acorrentado, o guardião que pesa o que passa: traço fino em teal e verde sobre quase preto (`docs/brand/`).
 5. **Densidade e cena.** Consulta rápida, quase sempre no desktop, às vezes à noite. O tema segue o sistema, com alternância persistida.
@@ -26,7 +26,7 @@ Links para inteligência                                    ┌─────�
 de ameaças e OSINT            (Lexend 300, 60 px)          │   Anúbis     │
 Parágrafo curto                                            │  acorrentado │
 Tenho um (Todos)(IP)(Domínio)(URL)(Hash)…   ← elos ovais   └──────────────┘
-Custo (Todos)(Grátis)(Freemium)(Pago)  Acesso (Sem cadastro)  (Filtrar… /)  136 ferramentas
+Custo (Todos)(Grátis)(Freemium)(Pago)  Acesso (Sem cadastro)  (Filtrar… /)  242 ferramentas
  0 RANSOM  8 │ (RANSOM) Ransomware
  ┃           │ ─────────────────────────────────────────────────────────
  0 TOR     7 │ ransomware.live        Rastreador   Sem cadastro   Freemium

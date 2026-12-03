@@ -29,12 +29,24 @@
       "id": "ioc",
       "code": "IOC",
       "title": {
-        "pt": "Indicadores e infraestrutura",
-        "en": "Indicators and infrastructure"
+        "pt": "Reputação de indicadores",
+        "en": "Indicator reputation"
       },
       "summary": {
-        "pt": "Reputação de IP, domínio, URL e hash, DNS passivo e certificados. O primeiro passo para pivotar a partir de um indicador.",
-        "en": "Reputation for IPs, domains, URLs and hashes, passive DNS and certificates. The first step to pivot from an indicator."
+        "pt": "O que fornecedores e listas de bloqueio já sabem sobre um IP, domínio, URL ou hash. O primeiro passo antes de pivotar.",
+        "en": "What vendors and blocklists already know about an IP, domain, URL or hash. The first step before you pivot."
+      }
+    },
+    {
+      "id": "infra",
+      "code": "DNS",
+      "title": {
+        "pt": "Domínios, DNS e redes",
+        "en": "Domains, DNS and networks"
+      },
+      "summary": {
+        "pt": "WHOIS, DNS passivo, certificados, ASNs e tecnologias de um site. Para descobrir o que mais está na mesma infraestrutura.",
+        "en": "WHOIS, passive DNS, certificates, ASNs and site technologies. To find what else shares the same infrastructure."
       }
     },
     {
@@ -110,6 +122,18 @@
       }
     },
     {
+      "id": "email",
+      "code": "EMAIL",
+      "title": {
+        "pt": "E-mail e telefone",
+        "en": "Email and phone"
+      },
+      "summary": {
+        "pt": "Para validar e-mails, ler cabeçalhos de mensagens suspeitas, achar o padrão de e-mail de uma empresa e identificar números de telefone.",
+        "en": "To validate addresses, read the headers of suspicious messages, find a company's email pattern and identify phone numbers."
+      }
+    },
+    {
       "id": "dork",
       "code": "DORK",
       "title": {
@@ -119,6 +143,30 @@
       "summary": {
         "pt": "Operadores de busca, páginas que saíram do ar e código público. Onde aparecem painéis, chaves e documentos esquecidos.",
         "en": "Search operators, pages that went offline and public code. Where forgotten panels, keys and documents turn up."
+      }
+    },
+    {
+      "id": "image",
+      "code": "IMAGE",
+      "title": {
+        "pt": "Imagens e metadados",
+        "en": "Images and metadata"
+      },
+      "summary": {
+        "pt": "Busca reversa, metadados EXIF e análise de adulteração. Para saber de onde veio uma imagem ou documento e se foi editado.",
+        "en": "Reverse search, EXIF metadata and tampering analysis. To learn where an image or document came from and whether it was edited."
+      }
+    },
+    {
+      "id": "geo",
+      "code": "GEO",
+      "title": {
+        "pt": "Mapas e satélite",
+        "en": "Maps and satellite imagery"
+      },
+      "summary": {
+        "pt": "Mapas, imagens de satélite, fotos de rua e posição do sol para confirmar onde e quando algo aconteceu.",
+        "en": "Maps, satellite imagery, street-level photos and sun position to confirm where and when something happened."
       }
     },
     {
@@ -155,6 +203,18 @@
       "summary": {
         "pt": "Fontes primárias de inteligência: relatórios de intrusão, alertas de governo, blogs de pesquisa e arquivos de relatórios antigos.",
         "en": "Primary intelligence sources: intrusion reports, government alerts, research blogs and archives of older reports."
+      }
+    },
+    {
+      "id": "livemap",
+      "code": "LIVE",
+      "title": {
+        "pt": "Mapas de ataque ao vivo",
+        "en": "Live attack maps"
+      },
+      "summary": {
+        "pt": "Visualizações de telemetria de fornecedores. Servem para apresentações e para ter noção de volume, não para investigar um caso.",
+        "en": "Visualizations of vendor telemetry. Good for presentations and a sense of volume, not for working a case."
       }
     },
     {
@@ -539,7 +599,7 @@
       "id": "ipinfo",
       "name": "IPinfo",
       "url": "https://ipinfo.io/",
-      "category": "ioc",
+      "category": "infra",
       "format": "lookup",
       "summary": {
         "pt": "ASN, provedor, geolocalização e detecção de VPN, proxy e hospedagem para um IP.",
@@ -553,7 +613,7 @@
       "id": "securitytrails",
       "name": "SecurityTrails",
       "url": "https://securitytrails.com/",
-      "category": "ioc",
+      "category": "infra",
       "format": "database",
       "summary": {
         "pt": "Histórico de DNS e WHOIS, subdomínios e domínios no mesmo IP. Bom para ver para onde a infraestrutura se mudou.",
@@ -567,7 +627,7 @@
       "id": "crtsh",
       "name": "crt.sh",
       "url": "https://crt.sh/",
-      "category": "ioc",
+      "category": "infra",
       "format": "database",
       "summary": {
         "pt": "Busca nos logs de Certificate Transparency: todos os certificados emitidos para um domínio, inclusive subdomínios.",
@@ -581,7 +641,7 @@
       "id": "dnsdumpster",
       "name": "DNSDumpster",
       "url": "https://dnsdumpster.com/",
-      "category": "ioc",
+      "category": "infra",
       "format": "lookup",
       "summary": {
         "pt": "Mapa de registros DNS, servidores de e-mail e hosts de um domínio, em grafo.",
@@ -595,7 +655,7 @@
       "id": "viewdns",
       "name": "ViewDNS.info",
       "url": "https://viewdns.info/",
-      "category": "ioc",
+      "category": "infra",
       "format": "lookup",
       "summary": {
         "pt": "Reverse IP, reverse WHOIS, histórico de IP e outras consultas de DNS numa página só.",
@@ -2070,6 +2130,1490 @@
       "summary": {
         "pt": "Lista grande de fontes, formatos, plataformas e leituras de inteligência de ameaças.",
         "en": "A long list of threat intelligence sources, formats, platforms and reading."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "urlvoid",
+      "name": "URLVoid",
+      "url": "https://www.urlvoid.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Consulta a reputação de um site em dezenas de listas de bloqueio ao mesmo tempo.",
+        "en": "Checks a website's reputation against dozens of blocklists at once."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "ipvoid",
+      "name": "IPVoid",
+      "url": "https://www.ipvoid.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Reputação de IP em várias listas de bloqueio, além de WHOIS, DNS reverso e outras ferramentas de rede.",
+        "en": "IP reputation across many blocklists, plus WHOIS, reverse DNS and other network tools."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "opentip",
+      "name": "Kaspersky Threat Intelligence Portal",
+      "url": "https://opentip.kaspersky.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Veredito da Kaspersky para arquivo, hash, IP, domínio ou URL, com contexto de ameaças relacionadas.",
+        "en": "Kaspersky's verdict on a file, hash, IP, domain or URL, with related threat context."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip", "domain", "url", "hash", "file"]
+    },
+    {
+      "id": "threatbook",
+      "name": "ThreatBook",
+      "url": "https://threatbook.io/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Inteligência sobre IPs, domínios e arquivos com forte cobertura de ameaças na Ásia.",
+        "en": "Intelligence on IPs, domains and files with strong coverage of threats in Asia."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip", "domain", "hash"]
+    },
+    {
+      "id": "sitereview",
+      "name": "Symantec Site Review",
+      "url": "https://sitereview.bluecoat.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Mostra em que categoria o filtro web da Symantec coloca uma URL e permite pedir revisão.",
+        "en": "Shows how Symantec's web filter categorizes a URL and lets you request a review."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url", "domain"]
+    },
+    {
+      "id": "fortiguard-webfilter",
+      "name": "FortiGuard Web Filter Lookup",
+      "url": "https://www.fortiguard.com/webfilter",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Categoria de uma URL no filtro web da Fortinet, útil para saber se um domínio já está bloqueado.",
+        "en": "A URL's category in Fortinet's web filter, useful to know whether a domain is already blocked."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url", "domain"]
+    },
+    {
+      "id": "trellix-sitelookup",
+      "name": "Trellix URL Ticketing",
+      "url": "https://sitelookup.mcafee.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Categoria e reputação de uma URL na base que vinha da McAfee, hoje Trellix.",
+        "en": "A URL's category and reputation in the database that came from McAfee, now Trellix."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url", "domain"]
+    },
+    {
+      "id": "trendmicro-sitesafety",
+      "name": "Trend Micro Site Safety Center",
+      "url": "https://global.sitesafety.trendmicro.com/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Classificação de segurança e categoria de um site segundo a Trend Micro.",
+        "en": "A website's safety rating and category according to Trend Micro."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url", "domain"]
+    },
+    {
+      "id": "zscaler-zulu",
+      "name": "Zscaler Zulu",
+      "url": "https://zulu.zscaler.com/",
+      "category": "ioc",
+      "format": "scanner",
+      "summary": {
+        "pt": "Analisa uma URL em tempo real e mostra o que pesou no risco: conteúdo, domínio e hospedagem.",
+        "en": "Analyzes a URL live and shows what drove the risk score: content, domain and hosting."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "sucuri",
+      "name": "Sucuri SiteCheck",
+      "url": "https://sitecheck.sucuri.net/",
+      "category": "ioc",
+      "format": "scanner",
+      "summary": {
+        "pt": "Procura malware, injeções e listas de bloqueio num site a partir de fora.",
+        "en": "Looks for malware, injections and blocklist entries on a website from the outside."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url", "domain"]
+    },
+    {
+      "id": "quttera",
+      "name": "Quttera",
+      "url": "https://quttera.com/",
+      "category": "ioc",
+      "format": "scanner",
+      "summary": {
+        "pt": "Varredura de malware em sites, com detalhe de arquivos e scripts suspeitos.",
+        "en": "Website malware scan, with detail on suspicious files and scripts."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "isitphishing",
+      "name": "isitPhishing",
+      "url": "https://isitphishing.org/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Diz se uma URL é phishing conhecido, com base na análise da Vade.",
+        "en": "Tells whether a URL is known phishing, based on Vade's analysis."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "fraudguard",
+      "name": "FraudGuard",
+      "url": "https://fraudguard.io/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Risco de um IP com base em honeypots próprios, com API gratuita limitada.",
+        "en": "Risk for an IP based on its own honeypots, with a limited free API."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "blacklistalert",
+      "name": "BLACKLISTALERT.ORG",
+      "url": "https://www.blacklistalert.org/",
+      "category": "ioc",
+      "format": "lookup",
+      "summary": {
+        "pt": "Confere se um IP ou domínio está em listas de bloqueio de spam.",
+        "en": "Checks whether an IP or domain is on spam blocklists."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "robtex",
+      "name": "Robtex",
+      "url": "https://www.robtex.com/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Relações entre IPs, domínios, servidores de nome e ASNs, para ver o que mais está na mesma infraestrutura.",
+        "en": "Relationships between IPs, domains, name servers and ASNs, to see what else shares the infrastructure."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "bgp-he",
+      "name": "Hurricane Electric BGP Toolkit",
+      "url": "https://bgp.he.net/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "ASN, prefixos anunciados, peers e DNS de qualquer IP ou rede.",
+        "en": "ASN, announced prefixes, peers and DNS for any IP or network."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "ripestat",
+      "name": "RIPEstat",
+      "url": "https://stat.ripe.net/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Histórico de roteamento, registro e geolocalização de IPs e ASNs, do RIPE NCC.",
+        "en": "Routing history, registration and geolocation of IPs and ASNs, from RIPE NCC."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "cymru-asn",
+      "name": "Team Cymru IP to ASN",
+      "url": "https://www.team-cymru.com/ip-asn-mapping",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Converte listas de IPs em ASN e país, por whois ou DNS. Bom para agrupar indicadores em massa.",
+        "en": "Maps lists of IPs to ASN and country, over whois or DNS. Good for grouping indicators in bulk."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "bgpranking",
+      "name": "CIRCL BGP Ranking",
+      "url": "https://bgpranking.circl.lu/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Classifica ASNs pela quantidade de atividade maliciosa vista neles ao longo do tempo.",
+        "en": "Ranks ASNs by how much malicious activity has been seen in them over time."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "centralops",
+      "name": "CentralOps",
+      "url": "https://centralops.net/co/",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "WHOIS, DNS, traceroute e ping juntos numa consulta, feitos a partir do servidor deles.",
+        "en": "WHOIS, DNS, traceroute and ping together in one query, run from their server."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "dnslytics",
+      "name": "DNSlytics",
+      "url": "https://dnslytics.com/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "IP reverso, NS e MX reversos e IDs de Google Analytics compartilhados entre sites.",
+        "en": "Reverse IP, reverse NS and MX, and Google Analytics IDs shared between sites."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip", "domain"]
+    },
+    {
+      "id": "domaintools-whois",
+      "name": "DomainTools WHOIS",
+      "url": "https://whois.domaintools.com/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "WHOIS de domínio e IP. O histórico e a busca reversa ficam no plano pago.",
+        "en": "Domain and IP WHOIS. History and reverse search are in the paid plan."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "ip"]
+    },
+    {
+      "id": "whoxy",
+      "name": "WhoXY",
+      "url": "https://www.whoxy.com/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "WHOIS com busca reversa por nome, e-mail ou empresa do registrante.",
+        "en": "WHOIS with reverse search by registrant name, email or company."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "email"]
+    },
+    {
+      "id": "hostio",
+      "name": "host.io",
+      "url": "https://host.io/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Domínios que compartilham IP, servidor de nome ou redirecionamento, e quem aponta links para eles.",
+        "en": "Domains that share an IP, name server or redirect, and who links to them."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "ip"]
+    },
+    {
+      "id": "netcraft",
+      "name": "Netcraft site report",
+      "url": "https://sitereport.netcraft.com/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Hospedagem, histórico de IPs, tecnologias e risco de phishing de um site.",
+        "en": "Hosting, IP history, technologies and phishing risk for a website."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "builtwith",
+      "name": "BuiltWith",
+      "url": "https://builtwith.com/",
+      "category": "infra",
+      "format": "lookup",
+      "summary": {
+        "pt": "Tecnologias de um site e outros sites com os mesmos IDs de analytics e anúncios.",
+        "en": "A website's technologies and other sites with the same analytics and ad IDs."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "wappalyzer",
+      "name": "Wappalyzer",
+      "url": "https://www.wappalyzer.com/",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "Extensão que identifica CMS, frameworks e bibliotecas de qualquer site aberto.",
+        "en": "Extension that identifies the CMS, frameworks and libraries of any site you open."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "dnstwister",
+      "name": "dnstwister",
+      "url": "https://dnstwister.report/",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "Gera variações de um domínio e mostra quais estão registradas. Para achar typosquatting.",
+        "en": "Generates variations of a domain and shows which are registered. For finding typosquatting."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "dnstwist",
+      "name": "dnstwist",
+      "url": "https://github.com/elceef/dnstwist",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "Versão de linha de comando: permutações, homóglifos e checagem de DNS, MX e páginas parecidas.",
+        "en": "Command-line version: permutations, homoglyphs and checks for DNS, MX and look-alike pages."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "dnsrecon",
+      "name": "dnsrecon",
+      "url": "https://github.com/darkoperator/dnsrecon",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "Enumeração de DNS: transferência de zona, força bruta de subdomínios e registros SRV.",
+        "en": "DNS enumeration: zone transfers, subdomain brute force and SRV records."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "amass",
+      "name": "OWASP Amass",
+      "url": "https://github.com/owasp-amass/amass",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "Mapeia subdomínios e ativos de uma organização a partir de dezenas de fontes passivas e ativas.",
+        "en": "Maps an organization's subdomains and assets from dozens of passive and active sources."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "eyewitness",
+      "name": "EyeWitness",
+      "url": "https://github.com/RedSiege/EyeWitness",
+      "category": "infra",
+      "format": "tool",
+      "summary": {
+        "pt": "Tira screenshots de uma lista de URLs e agrupa por tipo de página. Para triar muitos hosts.",
+        "en": "Screenshots a list of URLs and groups them by page type. For triaging many hosts."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "majestic",
+      "name": "Majestic Million",
+      "url": "https://majestic.com/reports/majestic-million",
+      "category": "infra",
+      "format": "database",
+      "summary": {
+        "pt": "O milhão de domínios com mais links de entrada, para separar sites comuns de suspeitos.",
+        "en": "The million domains with the most inbound links, to tell common sites from suspicious ones."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "tranco",
+      "name": "Tranco",
+      "url": "https://tranco-list.eu/",
+      "category": "infra",
+      "format": "database",
+      "summary": {
+        "pt": "Ranking de sites mais acessados feito para pesquisa, resistente a manipulação. Substitui a lista da Alexa.",
+        "en": "A research-grade ranking of top sites, hardened against manipulation. Replaces the Alexa list."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "metadefender",
+      "name": "MetaDefender Cloud",
+      "url": "https://metadefender.com/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Arquivo varrido por mais de 20 antivírus, com sandbox e sanitização de documentos.",
+        "en": "A file scanned by more than 20 antivirus engines, with a sandbox and document sanitization."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["file", "hash", "ip", "domain", "url"]
+    },
+    {
+      "id": "intezer",
+      "name": "Intezer Analyze",
+      "url": "https://analyze.intezer.com/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Compara o código de um binário com famílias conhecidas para dizer de onde ele veio.",
+        "en": "Compares a binary's code with known families to tell where it came from."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["file", "hash"]
+    },
+    {
+      "id": "cape",
+      "name": "CAPE Sandbox",
+      "url": "https://capesandbox.com/",
+      "category": "malware",
+      "format": "sandbox",
+      "summary": {
+        "pt": "Sandbox que extrai configurações e payloads desempacotados. Sucessor mantido do Cuckoo.",
+        "en": "Sandbox that extracts configurations and unpacked payloads. The maintained successor to Cuckoo."
+      },
+      "cost": "free",
+      "account": true,
+      "inputs": ["file"]
+    },
+    {
+      "id": "exonerator",
+      "name": "ExoneraTor",
+      "url": "https://metrics.torproject.org/exonerator.html",
+      "category": "darkweb",
+      "format": "lookup",
+      "summary": {
+        "pt": "Diz se um IP era um relay do Tor numa data. Para saber se um acesso veio da rede Tor.",
+        "en": "Tells whether an IP was a Tor relay on a given date. To know whether a connection came from Tor."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "relay-search",
+      "name": "Tor Relay Search",
+      "url": "https://metrics.torproject.org/rs.html",
+      "category": "darkweb",
+      "format": "lookup",
+      "summary": {
+        "pt": "Busca relays do Tor ativos por IP, apelido ou impressão digital, com operador e banda.",
+        "en": "Searches active Tor relays by IP, nickname or fingerprint, with operator and bandwidth."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "tor-check",
+      "name": "Tor Check",
+      "url": "https://check.torproject.org/",
+      "category": "darkweb",
+      "format": "tool",
+      "summary": {
+        "pt": "Confirma que seu navegador está saindo pela rede Tor antes de visitar algo.",
+        "en": "Confirms your browser is going out through Tor before you visit anything."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "iaca",
+      "name": "IACA Dark Web Investigation Support",
+      "url": "https://iaca-darkweb-tools.com/",
+      "category": "darkweb",
+      "format": "search",
+      "summary": {
+        "pt": "Buscadores onion, ferramentas e guias reunidos pela International Anti-Crime Academy.",
+        "en": "Onion search engines, tools and guides gathered by the International Anti-Crime Academy."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "darknetlive",
+      "name": "DarknetLive",
+      "url": "https://darknetlive.com/",
+      "category": "darkweb",
+      "format": "blog",
+      "summary": {
+        "pt": "Notícias sobre mercados da dark web, prisões e operações policiais.",
+        "en": "News on dark web markets, arrests and police operations."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "aptmap",
+      "name": "APTmap",
+      "url": "https://andreacristaldi.github.io/APTmap/",
+      "category": "ttp",
+      "format": "database",
+      "summary": {
+        "pt": "Mapa interativo de grupos APT por país de origem e alvo, com aliases e ferramentas.",
+        "en": "Interactive map of APT groups by origin and target country, with aliases and tools."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "gcloud-apt",
+      "name": "APT groups (Google Cloud)",
+      "url": "https://cloud.google.com/security/resources/insights/apt-groups",
+      "category": "ttp",
+      "format": "database",
+      "summary": {
+        "pt": "Perfis dos grupos APT acompanhados pela Mandiant: alvos, vetores de ataque e malware.",
+        "en": "Profiles of the APT groups Mandiant tracks: targets, attack vectors and malware."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "lolol",
+      "name": "lolol.farm",
+      "url": "https://lolol.farm/",
+      "category": "ttp",
+      "format": "library",
+      "summary": {
+        "pt": "Índice dos projetos Living off the Land: binários, drivers, scripts e serviços que atacantes reaproveitam.",
+        "en": "Index of the Living off the Land projects: binaries, drivers, scripts and services attackers reuse."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ocsf",
+      "name": "OCSF",
+      "url": "https://schema.ocsf.io/",
+      "category": "ttp",
+      "format": "framework",
+      "summary": {
+        "pt": "Esquema aberto para normalizar eventos de segurança entre ferramentas diferentes.",
+        "en": "Open schema for normalizing security events across different tools."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "ransom-db",
+      "name": "Ransom-DB",
+      "url": "https://www.ransom-db.com/",
+      "category": "ransomware",
+      "format": "tracker",
+      "summary": {
+        "pt": "Vítimas publicadas em sites de vazamento, por grupo, setor e país.",
+        "en": "Victims posted on leak sites, by group, sector and country."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "cybernews-ransom",
+      "name": "Cybernews ransomware tracker",
+      "url": "https://cybernews.com/ransomware-attacks-tracker/",
+      "category": "ransomware",
+      "format": "tracker",
+      "summary": {
+        "pt": "Ataques de ransomware reivindicados, com gráficos por grupo, país e setor.",
+        "en": "Claimed ransomware attacks, with charts by group, country and sector."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "etopen",
+      "name": "ET Open",
+      "url": "https://rules.emergingthreats.net/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Regras abertas de Suricata e Snort da Proofpoint e listas de IPs comprometidos.",
+        "en": "Proofpoint's open Suricata and Snort rules and lists of compromised IPs."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "threatfeeds",
+      "name": "threatfeeds.io",
+      "url": "https://threatfeeds.io/",
+      "category": "feeds",
+      "format": "library",
+      "summary": {
+        "pt": "Catálogo de feeds gratuitos de inteligência de ameaças, com formato e link de cada um.",
+        "en": "Catalog of free threat intelligence feeds, with each one's format and link."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "botvrij",
+      "name": "botvrij.eu",
+      "url": "https://www.botvrij.eu/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Indicadores abertos em formato MISP e listas de texto.",
+        "en": "Open indicators in MISP format and plain text lists."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip", "domain", "hash"]
+    },
+    {
+      "id": "shadowserver",
+      "name": "Shadowserver Dashboard",
+      "url": "https://dashboard.shadowserver.org/",
+      "category": "feeds",
+      "format": "platform",
+      "summary": {
+        "pt": "Estatísticas públicas de serviços expostos, dispositivos comprometidos e ataques por país.",
+        "en": "Public statistics on exposed services, compromised devices and attacks by country."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "iblocklist",
+      "name": "I-BlockList",
+      "url": "https://www.iblocklist.com/",
+      "category": "feeds",
+      "format": "feed",
+      "summary": {
+        "pt": "Listas de faixas de IP para bloqueio, por categoria e país.",
+        "en": "IP range lists for blocking, by category and country."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "url": "https://isc.sans.edu/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Diário com análises curtas de ameaças atuais e dados do DShield sobre IPs e portas atacados.",
+        "en": "Daily diary with short analyses of current threats, and DShield data on attacked IPs and ports."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["ip"]
+    },
+    {
+      "id": "certcc-vuls",
+      "name": "CERT/CC Vulnerability Notes",
+      "url": "https://www.kb.cert.org/vuls/",
+      "category": "vuln",
+      "format": "database",
+      "summary": {
+        "pt": "Notas do CERT/CC sobre vulnerabilidades coordenadas, com fornecedores afetados.",
+        "en": "CERT/CC notes on coordinated vulnerabilities, with affected vendors."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "cis-advisories",
+      "name": "CIS Advisories",
+      "url": "https://www.cisecurity.org/advisory",
+      "category": "vuln",
+      "format": "feed",
+      "summary": {
+        "pt": "Alertas do Center for Internet Security sobre falhas críticas em produtos comuns, com risco por porte de organização.",
+        "en": "Center for Internet Security alerts on critical flaws in common products, with risk by organization size."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["cve"]
+    },
+    {
+      "id": "thehackernews",
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/",
+      "category": "reports",
+      "format": "blog",
+      "summary": {
+        "pt": "Notícias diárias de segurança: vulnerabilidades, campanhas e vazamentos.",
+        "en": "Daily security news: vulnerabilities, campaigns and breaches."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "vertex",
+      "name": "Synapse (The Vertex Project)",
+      "url": "https://vertex.link/",
+      "category": "platforms",
+      "format": "platform",
+      "summary": {
+        "pt": "Plataforma de análise em grafo para inteligência, com versão aberta.",
+        "en": "Graph analysis platform for intelligence work, with an open-source edition."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "gephi",
+      "name": "Gephi",
+      "url": "https://gephi.org/",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Visualiza e analisa grafos grandes, como relações entre infraestrutura ou contas.",
+        "en": "Visualizes and analyzes large graphs, such as links between infrastructure or accounts."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "yed",
+      "name": "yEd",
+      "url": "https://www.yworks.com/products/yed",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Editor de diagramas e grafos com layout automático, bom para mapas de ligação.",
+        "en": "Diagram and graph editor with automatic layout, good for link charts."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "drawio",
+      "name": "draw.io",
+      "url": "https://app.diagrams.net/",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Diagramas no navegador, com os arquivos salvos onde você escolher.",
+        "en": "Diagrams in the browser, with files saved wherever you choose."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "recon-ng",
+      "name": "recon-ng",
+      "url": "https://github.com/lanmaster53/recon-ng",
+      "category": "platforms",
+      "format": "framework",
+      "summary": {
+        "pt": "Framework modular de coleta OSINT em linha de comando, com banco local dos resultados.",
+        "en": "Modular command-line OSINT collection framework, with a local database of results."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "email"]
+    },
+    {
+      "id": "photon",
+      "name": "Photon",
+      "url": "https://github.com/s0md3v/Photon",
+      "category": "platforms",
+      "format": "tool",
+      "summary": {
+        "pt": "Crawler que extrai URLs, e-mails, arquivos, chaves e subdomínios de um site.",
+        "en": "Crawler that extracts URLs, emails, files, keys and subdomains from a site."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "namechk",
+      "name": "Namechk",
+      "url": "https://namechk.com/",
+      "category": "socmint",
+      "format": "search",
+      "summary": {
+        "pt": "Mostra em quais redes e domínios um nome de usuário está em uso.",
+        "en": "Shows which networks and domains a username is taken on."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "namecheckup",
+      "name": "NameCheckup",
+      "url": "https://namecheckup.com/",
+      "category": "socmint",
+      "format": "search",
+      "summary": {
+        "pt": "Confere um nome de usuário em centenas de sites.",
+        "en": "Checks a username across hundreds of sites."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "instantusername",
+      "name": "Instant Username Search",
+      "url": "https://instantusername.com/",
+      "category": "socmint",
+      "format": "search",
+      "summary": {
+        "pt": "Checagem rápida de um nome de usuário em redes sociais, com link para cada perfil.",
+        "en": "Quick check of a username across social networks, with a link to each profile."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["username"]
+    },
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "url": "https://hunter.io/",
+      "category": "email",
+      "format": "search",
+      "summary": {
+        "pt": "E-mails públicos de um domínio, padrão de endereço da empresa e verificação.",
+        "en": "Public emails for a domain, the company's address pattern and verification."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["email", "domain"]
+    },
+    {
+      "id": "email-format",
+      "name": "Email Format",
+      "url": "https://www.email-format.com/",
+      "category": "email",
+      "format": "database",
+      "summary": {
+        "pt": "Padrões de e-mail corporativo por empresa, como nome.sobrenome@.",
+        "en": "Corporate email patterns by company, such as first.last@."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "phonebook",
+      "name": "Phonebook.cz",
+      "url": "https://phonebook.cz/",
+      "category": "email",
+      "format": "search",
+      "summary": {
+        "pt": "Lista e-mails, subdomínios e URLs de um domínio a partir da base da Intelligence X.",
+        "en": "Lists emails, subdomains and URLs for a domain from the Intelligence X database."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["domain", "email"]
+    },
+    {
+      "id": "emailrep",
+      "name": "EmailRep",
+      "url": "https://emailrep.io/",
+      "category": "email",
+      "format": "lookup",
+      "summary": {
+        "pt": "Reputação de um e-mail: idade, presença em vazamentos, perfis e sinais de spam.",
+        "en": "Reputation of an email address: age, breach presence, profiles and spam signals."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["email"]
+    },
+    {
+      "id": "mxtoolbox",
+      "name": "MXToolbox",
+      "url": "https://mxtoolbox.com/",
+      "category": "email",
+      "format": "lookup",
+      "summary": {
+        "pt": "MX, SPF, DKIM, DMARC e listas de bloqueio de um domínio ou servidor de e-mail.",
+        "en": "MX, SPF, DKIM, DMARC and blocklists for a domain or mail server."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": ["domain", "ip"]
+    },
+    {
+      "id": "google-mha",
+      "name": "Google Admin Toolbox Messageheader",
+      "url": "https://toolbox.googleapps.com/apps/messageheader/",
+      "category": "email",
+      "format": "tool",
+      "summary": {
+        "pt": "Lê o cabeçalho de um e-mail e mostra o caminho, os atrasos e o resultado de SPF, DKIM e DMARC.",
+        "en": "Reads an email header and shows the path, delays and SPF, DKIM and DMARC results."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["email"]
+    },
+    {
+      "id": "ms-mha",
+      "name": "Message Header Analyzer",
+      "url": "https://mha.azurewebsites.net/",
+      "category": "email",
+      "format": "tool",
+      "summary": {
+        "pt": "Analisador de cabeçalhos da Microsoft, com os campos antispam do Exchange.",
+        "en": "Microsoft's header analyzer, including Exchange anti-spam fields."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["email"]
+    },
+    {
+      "id": "truecaller",
+      "name": "Truecaller",
+      "url": "https://www.truecaller.com/",
+      "category": "email",
+      "format": "lookup",
+      "summary": {
+        "pt": "Nome associado a um número de telefone, a partir das agendas dos usuários.",
+        "en": "The name tied to a phone number, from users' contact lists."
+      },
+      "cost": "freemium",
+      "account": true,
+      "inputs": ["phone"]
+    },
+    {
+      "id": "syncme",
+      "name": "Sync.ME",
+      "url": "https://sync.me/",
+      "category": "email",
+      "format": "lookup",
+      "summary": {
+        "pt": "Identificação de número de telefone e marcação de spam.",
+        "en": "Phone number identification and spam flags."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["phone"]
+    },
+    {
+      "id": "freecarrier",
+      "name": "Free Carrier Lookup",
+      "url": "https://freecarrierlookup.com/",
+      "category": "email",
+      "format": "lookup",
+      "summary": {
+        "pt": "Operadora e tipo de linha (móvel, fixa, VoIP) de um número.",
+        "en": "A number's carrier and line type (mobile, landline, VoIP)."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["phone"]
+    },
+    {
+      "id": "imeiinfo",
+      "name": "IMEI.info",
+      "url": "https://www.imei.info/",
+      "category": "email",
+      "format": "lookup",
+      "summary": {
+        "pt": "Modelo e dados de um aparelho a partir do IMEI.",
+        "en": "Device model and details from an IMEI."
+      },
+      "cost": "freemium",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "tineye",
+      "name": "TinEye",
+      "url": "https://tineye.com/",
+      "category": "image",
+      "format": "search",
+      "summary": {
+        "pt": "Busca reversa de imagem que mostra onde e quando uma imagem apareceu antes.",
+        "en": "Reverse image search that shows where and when an image appeared before."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file", "url"]
+    },
+    {
+      "id": "fotoforensics",
+      "name": "FotoForensics",
+      "url": "https://fotoforensics.com/",
+      "category": "image",
+      "format": "tool",
+      "summary": {
+        "pt": "Análise de nível de erro (ELA) e metadados para achar áreas editadas numa foto.",
+        "en": "Error level analysis (ELA) and metadata to find edited areas in a photo."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file", "url"]
+    },
+    {
+      "id": "forensically",
+      "name": "Forensically",
+      "url": "https://29a.ch/photo-forensics/",
+      "category": "image",
+      "format": "tool",
+      "summary": {
+        "pt": "Clonagem, ruído, ELA e metadados de uma imagem, tudo no navegador.",
+        "en": "Clone detection, noise, ELA and metadata for an image, all in the browser."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file"]
+    },
+    {
+      "id": "exiftool",
+      "name": "ExifTool",
+      "url": "https://exiftool.org/",
+      "category": "image",
+      "format": "tool",
+      "summary": {
+        "pt": "Lê e remove metadados de quase qualquer formato de imagem, vídeo e documento.",
+        "en": "Reads and strips metadata from almost any image, video and document format."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["file"]
+    },
+    {
+      "id": "invid",
+      "name": "InVID WeVerify",
+      "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
+      "category": "image",
+      "format": "tool",
+      "summary": {
+        "pt": "Extensão para checar vídeos e imagens: quadros-chave, busca reversa e metadados.",
+        "en": "Extension for checking videos and images: keyframes, reverse search and metadata."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url", "file"]
+    },
+    {
+      "id": "metagoofil",
+      "name": "metagoofil",
+      "url": "https://github.com/opsdisk/metagoofil",
+      "category": "image",
+      "format": "tool",
+      "summary": {
+        "pt": "Baixa documentos públicos de um domínio para extrair autores, usuários e softwares dos metadados.",
+        "en": "Downloads a domain's public documents to pull authors, usernames and software from metadata."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "foca",
+      "name": "FOCA",
+      "url": "https://github.com/ElevenPaths/FOCA",
+      "category": "image",
+      "format": "tool",
+      "summary": {
+        "pt": "Encontra documentos de uma organização e extrai metadados e informação oculta. Windows.",
+        "en": "Finds an organization's documents and extracts metadata and hidden information. Windows."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain"]
+    },
+    {
+      "id": "google-earth",
+      "name": "Google Earth",
+      "url": "https://earth.google.com/web/",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Imagens de satélite em 3D, com imagens históricas na versão para desktop.",
+        "en": "3D satellite imagery, with historical imagery in the desktop version."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "sentinel-eo",
+      "name": "Copernicus Browser (EO Browser)",
+      "url": "https://apps.sentinel-hub.com/eo-browser/",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Imagens recentes dos satélites Sentinel e Landsat, com datas, para ver mudanças num lugar.",
+        "en": "Recent Sentinel and Landsat satellite imagery, with dates, to see changes at a place."
+      },
+      "cost": "free",
+      "account": true,
+      "inputs": []
+    },
+    {
+      "id": "planet",
+      "name": "Planet",
+      "url": "https://www.planet.com/",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Imagens de satélite diárias e de alta resolução. Contas para pesquisa e jornalismo sob pedido.",
+        "en": "Daily, high-resolution satellite imagery. Research and journalism accounts on request."
+      },
+      "cost": "paid",
+      "account": true,
+      "inputs": []
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Mapa colaborativo com detalhes que mapas comerciais não têm, consultável com Overpass.",
+        "en": "Collaborative map with details commercial maps lack, queryable with Overpass."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "mapillary",
+      "name": "Mapillary",
+      "url": "https://www.mapillary.com/",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Fotos de rua enviadas por usuários, onde o Street View não chega.",
+        "en": "Street-level photos uploaded by users, where Street View does not reach."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "dualmaps",
+      "name": "Dual Maps",
+      "url": "https://data.mashedworld.com/dualmaps/map.htm",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Mapa, vista aérea e Street View do mesmo ponto lado a lado.",
+        "en": "Map, aerial view and Street View of the same spot side by side."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "geohack",
+      "name": "GeoHack",
+      "url": "https://geohack.toolforge.org/",
+      "category": "geo",
+      "format": "tool",
+      "summary": {
+        "pt": "Abre uma coordenada em dezenas de serviços de mapa de uma vez.",
+        "en": "Opens a coordinate in dozens of map services at once."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "suncalc",
+      "name": "SunCalc",
+      "url": "https://www.suncalc.org/",
+      "category": "geo",
+      "format": "tool",
+      "summary": {
+        "pt": "Posição do sol e comprimento das sombras num lugar e horário, para datar fotos.",
+        "en": "Sun position and shadow length at a place and time, to date photos."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "windy",
+      "name": "Windy",
+      "url": "https://www.windy.com/",
+      "category": "geo",
+      "format": "explorer",
+      "summary": {
+        "pt": "Clima atual e passado em mapa, para conferir a condição do tempo numa foto.",
+        "en": "Current and past weather on a map, to check the conditions in a photo."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "eyesonrussia",
+      "name": "Eyes on Russia map",
+      "url": "https://www.info-res.org/eyes-on-russia/maps/eyes-on-russia-map/",
+      "category": "geo",
+      "format": "database",
+      "summary": {
+        "pt": "Mapa de eventos verificados da guerra na Ucrânia, do Centre for Information Resilience.",
+        "en": "Map of verified events from the war in Ukraine, by the Centre for Information Resilience."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "kaspersky-map",
+      "name": "Kaspersky Cyberthreat Map",
+      "url": "https://cybermap.kaspersky.com/",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Detecções dos produtos Kaspersky por tipo e país, em tempo real.",
+        "en": "Detections from Kaspersky products by type and country, in real time."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "checkpoint-map",
+      "name": "Check Point Live Cyber Threat Map",
+      "url": "https://threatmap.checkpoint.com/",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Ataques vistos pela Check Point, com origem, destino e tipo.",
+        "en": "Attacks seen by Check Point, with source, target and type."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "fortinet-map",
+      "name": "FortiGuard Outbreak Threat Map",
+      "url": "https://fortiguard.fortinet.com/threat-map",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Ataques e surtos detectados pelos sensores da Fortinet.",
+        "en": "Attacks and outbreaks detected by Fortinet's sensors."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "bitdefender-map",
+      "name": "Bitdefender Threat Map",
+      "url": "https://threatmap.bitdefender.com/",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Infecções, ataques e spam vistos pela Bitdefender.",
+        "en": "Infections, attacks and spam seen by Bitdefender."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "spamhaus-map",
+      "name": "Spamhaus botnet threat map",
+      "url": "https://www.spamhaus.com/threat-map/",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Infecções de botnet e servidores de controle por país, nos dados da Spamhaus.",
+        "en": "Botnet infections and command servers by country, from Spamhaus data."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "netscout-horizon",
+      "name": "NETSCOUT Cyber Threat Horizon",
+      "url": "https://horizon.netscout.com/",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Ataques DDoS em tempo real, com tamanho e vetor.",
+        "en": "DDoS attacks in real time, with size and vector."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "digitalattackmap",
+      "name": "Digital Attack Map",
+      "url": "https://www.digitalattackmap.com/",
+      "category": "livemap",
+      "format": "tracker",
+      "summary": {
+        "pt": "Ataques DDoS diários com dados da NETSCOUT, com histórico por data.",
+        "en": "Daily DDoS attacks with NETSCOUT data, with history by date."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": []
+    },
+    {
+      "id": "cachedview",
+      "name": "CachedView",
+      "url": "https://cachedview.nl/",
+      "category": "dork",
+      "format": "search",
+      "summary": {
+        "pt": "Abre a versão em cache de uma página no Wayback Machine, archive.today e outros de uma vez.",
+        "en": "Opens the cached version of a page in the Wayback Machine, archive.today and others at once."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "commoncrawl",
+      "name": "Common Crawl",
+      "url": "https://commoncrawl.org/",
+      "category": "dork",
+      "format": "database",
+      "summary": {
+        "pt": "Arquivo aberto de bilhões de páginas, pesquisável pelo índice de URLs.",
+        "en": "Open archive of billions of pages, searchable through the URL index."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["domain", "url"]
+    },
+    {
+      "id": "webrecorder",
+      "name": "Webrecorder",
+      "url": "https://webrecorder.net/",
+      "category": "dork",
+      "format": "tool",
+      "summary": {
+        "pt": "Arquiva páginas dinâmicas como você as navegou, em WACZ, para guardar evidência.",
+        "en": "Archives dynamic pages as you browsed them, in WACZ, to preserve evidence."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "httrack",
+      "name": "HTTrack",
+      "url": "https://www.httrack.com/",
+      "category": "dork",
+      "format": "tool",
+      "summary": {
+        "pt": "Copia um site inteiro para o disco para analisar offline.",
+        "en": "Copies a whole website to disk for offline analysis."
+      },
+      "cost": "free",
+      "account": false,
+      "inputs": ["url"]
+    },
+    {
+      "id": "yandex",
+      "name": "Yandex",
+      "url": "https://yandex.com/",
+      "category": "dork",
+      "format": "search",
+      "summary": {
+        "pt": "Buscador com cobertura de sites russos e do Leste Europeu e uma busca reversa de imagem forte.",
+        "en": "Search engine with coverage of Russian and Eastern European sites and strong reverse image search."
       },
       "cost": "free",
       "account": false,
