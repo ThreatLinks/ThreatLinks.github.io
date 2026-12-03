@@ -1,6 +1,5 @@
 ---
-/** The Anubis symbol and the two-tone wordmark, as in docs/brand/logo.webp. */
-import { url } from '../lib/paths';
+/** The two-tone wordmark, as in docs/brand/logo.webp. The symbol appears once, large, on the tools page. */
 
 interface Props {
   href: string;
@@ -10,7 +9,6 @@ const { href } = Astro.props;
 ---
 
 <a class="brand" href={href}>
-  <img src={url('/symbol.webp')} alt="" width="128" height="128" />
   <span class="word">
     Threat<span class="links">Links</span>
   </span>
@@ -31,12 +29,6 @@ const { href } = Astro.props;
 
   .brand:hover {
     color: var(--brand-teal);
-  }
-
-  img {
-    width: 2.25rem;
-    height: 2.25rem;
-    filter: var(--symbol-filter);
   }
 
   .links {

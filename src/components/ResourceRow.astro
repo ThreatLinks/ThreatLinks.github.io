@@ -1,6 +1,6 @@
 ---
 import type { Lang, Resource } from '../schemas/catalog';
-import { COST_LABEL, COST_TITLE, FORMAT_LABEL, UI } from '../lib/i18n';
+import { FORMAT_LABEL, UI } from '../lib/i18n';
 
 interface Props {
   resource: Resource;
@@ -22,9 +22,12 @@ const summary = r.summary[lang];
   data-summary={summary}
 >
   <div class="what">
-    <a class="name" href={r.url} rel="noopener noreferrer">
-      {r.name}
-    </a>
+    <p class="title">
+      <a class="name" href={r.url} rel="noopener noreferrer">
+        {r.name}
+      </a>
+      {r.cost === 'paid' && <span class="paid">{t.paidTag}</span>}
+    </p>
     <p class="summary">{summary}</p>
   </div>
   <dl class="facts">
@@ -35,12 +38,6 @@ const summary = r.summary[lang];
     <div>
       <dt class="sr-only">{t.access}</dt>
       <dd class:list={{ muted: !r.account }}>{r.account ? t.account : t.noAccount}</dd>
-    </div>
-    <div>
-      <dt class="sr-only">{t.cost}</dt>
-      <dd class:list={['cost', r.cost]} title={COST_TITLE[lang][r.cost]}>
-        {COST_LABEL[lang][r.cost]}
-      </dd>
     </div>
   </dl>
 </li>
@@ -87,13 +84,26 @@ const summary = r.summary[lang];
     margin: 0;
   }
 
-  .muted,
-  .cost.freemium {
+  .muted {
     color: var(--ink-2);
   }
 
-  .cost.paid::before {
-    content: '$ ';
+  .title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-1) var(--space-3);
+  }
+
+  /* Only tools with no free use get a label; free and freemium need none. */
+  .paid {
+    padding: 0 var(--space-2);
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius-link);
+    background: var(--wash);
+    font-size: var(--type-label);
+    color: var(--ink);
+    white-space: nowrap;
   }
 
   @media (min-width: 56rem) {
@@ -104,7 +114,7 @@ const summary = r.summary[lang];
     }
     .facts {
       display: grid;
-      grid-template-columns: 7.5rem 7rem 5rem;
+      grid-template-columns: 7.5rem 7rem;
       gap: var(--space-4);
     }
   }

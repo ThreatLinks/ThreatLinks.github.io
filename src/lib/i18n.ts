@@ -26,11 +26,6 @@ export const COST_LABEL: Record<Lang, Record<Cost, string>> = {
   en: { free: 'Free', freemium: 'Freemium', paid: 'Paid' },
 };
 
-export const COST_TITLE: Record<Lang, Record<Cost, string>> = {
-  pt: { free: 'Grátis', freemium: 'Grátis com plano pago', paid: 'Pago' },
-  en: { free: 'Free', freemium: 'Free with a paid plan', paid: 'Paid' },
-};
-
 export const FORMAT_LABEL: Record<Lang, Record<Format, string>> = {
   pt: {
     tracker: 'Rastreador',
@@ -165,6 +160,7 @@ export const UI = {
     access: 'Acesso',
     noAccount: 'Sem cadastro',
     account: 'Pede conta',
+    paidTag: 'Conteúdo pago',
     format: 'Formato',
     all: 'Todos',
     query: 'Filtrar por nome ou descrição (atalho /)',
@@ -237,6 +233,7 @@ export const UI = {
     access: 'Access',
     noAccount: 'No account',
     account: 'Needs account',
+    paidTag: 'Paid content',
     format: 'Format',
     all: 'All',
     query: 'Filter by name or description (shortcut /)',

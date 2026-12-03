@@ -105,9 +105,20 @@ const t = UI[lang];
     color: var(--ink);
   }
 
-  @media (min-width: 64rem) {
+  /* Phones: the art sits above the heading, small. From tablets up it moves beside the text
+     and grows with the viewport. */
+  .has-art :global(> img) {
+    order: -1;
+    width: clamp(7rem, 32vw, 10rem);
+  }
+
+  @media (min-width: 40rem) {
     .has-art {
-      grid-template-columns: minmax(0, 1fr) 22rem;
+      grid-template-columns: minmax(0, 1fr) clamp(11rem, 30vw, 22rem);
+    }
+    .has-art :global(> img) {
+      order: 0;
+      width: 100%;
     }
   }
 
@@ -125,10 +136,9 @@ const t = UI[lang];
     display: flex;
     gap: var(--space-2);
     margin: 0;
+    flex-wrap: wrap;
     padding: var(--space-4) 0 var(--space-1);
     list-style: none;
-    overflow-x: auto;
-    scrollbar-width: thin;
   }
 
   .side-index a {
